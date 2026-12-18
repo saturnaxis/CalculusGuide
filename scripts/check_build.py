@@ -1,0 +1,79 @@
+"""Check public HTML and relative resources after Jupyter Book build."""
+from pathlib import Path
+from urllib.parse import urlsplit, unquote
+from html.parser import HTMLParser
+import sys
+import yaml
+from bs4 import BeautifulSoup
+from release_metadata import ROOT, read_version
+
+class Links(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.urls=[]
+    def handle_starttag(self, tag, attrs):
+        for name, val in attrs:
+            if name in ("href", "src", "poster") and val:
+                self.urls.append(val)
+
+def main():
+    base = Path(sys.argv[1]).resolve() if len(sys.argv)>1 else ROOT / "book/_build/html"
+    for name in ("index.html", "home.html", "Preamble/Foundations/index.html", "Preamble/Foundations/numbers.html", "Preamble/Foundations/algebra.html", "Preamble/Foundations/equations.html", "Preamble/Foundations/functions.html", "Preamble/Foundations/polynomials-rationals.html", 'Preamble/Foundations/exponentials-logarithms.html', 'Preamble/Foundations/trigonometric-functions.html', 'Preamble/Foundations/trigonometric-identities.html', 'Preamble/Foundations/trigonometric-applications.html', 'Preamble/Foundations/analytic-geometry.html', "_static/custom.css", "_static/calculus.css", "_static/figures.css", "_static/media.css", "_static/frame-size.js", "_static/interactives/interactive.css", "_static/interactives/measure-frame.js", "_static/interactives/secant-tangent.html", "_static/interactives/secant-tangent.js", "_static/interactives/function-transform.html", "_static/interactives/function-transform.css", "_static/interactives/function-transform.js", "_static/figures/polynomial-rational.png", '_static/interactives/unit-circle.html', '_static/interactives/sinusoid.html', '_static/interactives/beats.html', '_static/interactives/trigonometry.js', '_static/interactives/trigonometry.css', '_static/figures/exp-log.png', '_static/figures/trig-six-functions.png', '_static/figures/trig-rotations.png', '_static/figures/conic-sections.png'):
+        assert (base / name).is_file(), f"Missing build output: {name}"
+    if int(read_version().split(".")[1]) < 2:
+        assert not (base / "Chapter02/derivatives.html").exists(), "Chapter 2 draft published before its chapter"
+    assert not (base / "Design").exists(), "Design documents leaked to public site"
+    # Verify actual rendered chapter/section numbering, including future parts.
+    toc = yaml.safe_load((ROOT / "book/_toc.yml").read_text(encoding="utf-8"))
+    chapter = 0
+    def verify_number(entry, expected=None):
+        page = base / (entry["file"] + ".html")
+        soup = BeautifulSoup(page.read_text(encoding="utf-8"), "html.parser")
+        h1 = soup.select_one("article.bd-article h1")
+        assert h1 is not None, f"Missing article H1: {page}"
+        num = h1.select_one(".section-number")
+        actual = num.get_text(strip=True).rstrip(".") if num else None
+        assert actual == expected, f"Unexpected numbering in {page}: {actual} != {expected}"
+        for i, section in enumerate(entry.get("sections", []), 1):
+            verify_number(section, f"{expected}.{i}" if expected else None)
+    for part in toc["parts"]:
+        for entry in part["chapters"]:
+            if part.get("numbered"):
+                chapter += 1
+                verify_number(entry, str(chapter))
+            else:
+                verify_number(entry)
+    identities = BeautifulSoup((base / "Preamble/Foundations/trigonometric-identities.html").read_text(encoding="utf-8"), "html.parser")
+    article = identities.select_one("article.bd-article")
+    for label in ("reciprocal","pythagorean","symmetry","cofunction","addition","double","power","half","products","sums","harmonics","tangent-half","derivations","practice"):
+        anchor = "trig-id-" + label
+        assert article.find(id=anchor), f"Missing canonical identity reference: {anchor}"
+        assert article.find("a", href="#" + anchor), f"Missing formula index link: {anchor}"
+    # Standalone iframe scripts and styles must not leak into ordinary pages.
+    for page in base.rglob("*.html"):
+        if "_static" in page.relative_to(base).parts or "_downloads" in page.relative_to(base).parts:
+            continue
+        soup = BeautifulSoup(page.read_text(encoding="utf-8"), "html.parser")
+        for node in soup.select("script[src], link[rel=stylesheet]"):
+            url = node.get("src") or node.get("href") or ""
+            assert "/interactives/" not in url, f"Interactive asset loaded globally: {page} -> {url}"
+        assert page.read_text(encoding="utf-8").count("const THEBE_JS_URL") <= 1, f"Duplicate Thebe script in {page}"
+    errors=[]
+    # Check actual book pages and standalone interactives; skip Sphinx source copies.
+    pages=[p for p in base.rglob("*.html") if "_static" not in p.relative_to(base).parts and "_downloads" not in p.relative_to(base).parts]
+    pages += list((base / "_static/interactives").rglob("*.html"))
+    for page in pages:
+        parser=Links()
+        parser.feed(page.read_text(encoding="utf-8"))
+        for url in parser.urls:
+            parsed=urlsplit(url)
+            if parsed.scheme or parsed.netloc or not parsed.path: continue
+            # Sphinx/project-relative resources should not be root-relative.
+            if parsed.path.startswith("/"): continue  # may be an intentional host route
+            path=(page.parent / unquote(parsed.path)).resolve()
+            if not path.exists(): errors.append(f"{page.relative_to(base)} -> {url}")
+    assert not errors, "Missing local resource(s):\n" + "\n".join(errors)
+    print(f"Checked {len(pages)} built HTML pages/interactive files; relative resources resolve.")
+
+if __name__ == "__main__":
+    main()

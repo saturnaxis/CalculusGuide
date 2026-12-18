@@ -1,0 +1,100 @@
+name: Build, deploy and release Calculus Guide
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      milestone: ${{ steps.metadata.outputs.milestone }}
+      tag: ${{ steps.metadata.outputs.tag }}
+      title: ${{ steps.metadata.outputs.title }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python scripts/check_repo.py
+      - run: python -m unittest discover -s scripts -p 'test_*.py'
+      - run: node scripts/test_interactive.js
+      - run: node scripts/test_frame_size.js
+      - run: node scripts/test_function_transform.js
+      - run: node scripts/test_trigonometry.js
+      - name: Read version and milestone metadata
+        id: metadata
+        run: python scripts/release_metadata.py --github-output
+      - name: Build with warnings as errors
+        run: jupyter-book build book --all -W --keep-going
+      - name: Check built public resources
+        run: python scripts/check_build.py
+      - name: Prepare Pages artifact
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: book/_build/html
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: calculus-guide-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+  milestone-release:
+    needs: [build, deploy]
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && needs.build.outputs.milestone == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: release-${{ needs.build.outputs.tag }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Create milestone GitHub release from reviewed narrative
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ needs.build.outputs.tag }}
+          TITLE: ${{ needs.build.outputs.title }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python scripts/release_metadata.py --notes "$RUNNER_TEMP/milestone-notes.md"
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release $TAG already exists; no duplicate created."
+            exit 0
+          fi
+          archive="$RUNNER_TEMP/CalculusGuide-${TAG#v}-source.zip"
+          python scripts/package_source.py --output "$archive"
+          if git show-ref --verify --quiet "refs/tags/$TAG"; then
+            if [ "$(git rev-parse "$TAG^{commit}")" != "$GITHUB_SHA" ]; then
+              echo "Existing milestone tag points to a different commit." >&2
+              exit 1
+            fi
+            gh release create "$TAG" "$archive" --repo "$GITHUB_REPOSITORY" --verify-tag --title "$TITLE" --notes-file "$RUNNER_TEMP/milestone-notes.md"
+          else
+            gh release create "$TAG" "$archive" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "$TITLE" --notes-file "$RUNNER_TEMP/milestone-notes.md"
+          fi

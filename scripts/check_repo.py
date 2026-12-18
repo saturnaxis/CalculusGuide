@@ -1,0 +1,47 @@
+"""Fail fast on invalid version metadata, missing TOC pages or absent assets."""
+from pathlib import Path
+import re
+import yaml
+from release_metadata import ROOT, read_version, is_milestone, milestone_notes
+
+def main():
+    version = read_version()
+    changelog = (ROOT / "Design/CHANGELOG.md").read_text(encoding="utf-8")
+    headings = re.findall(r"^## (\d+\.\d+\.\d{2}) — ", changelog, re.M)
+    assert headings and headings[0] == version, f"Newest changelog entry must match VERSION: {version}"
+    assert len(headings) == len(set(headings)), "Duplicate changelog release"
+    if is_milestone(version):
+        title, _ = milestone_notes(version)
+        print(f"Milestone metadata valid: {title}")
+    book = ROOT / "book"
+    toc = yaml.safe_load((book / "_toc.yml").read_text(encoding="utf-8"))
+    parts = toc["parts"]
+    assert parts[0]["caption"] == "Preamble" and parts[0]["numbered"] is False
+    assert parts[-1]["caption"] == "Reference" and parts[-1]["numbered"] is False
+    for part in parts[1:-1]:
+        assert part.get("numbered") is True, "Main parts must use automatic numbering"
+    seen = set()
+    def visit(node):
+        if isinstance(node, list):
+            for item in node: visit(item)
+        elif isinstance(node, dict):
+            for key, val in node.items():
+                if key in ("file", "root"):
+                    assert isinstance(val, str) and not val.startswith("Design/"), "Invalid TOC entry"
+                    path = book / val
+                    assert any(path.with_suffix(s).is_file() for s in (".md", ".ipynb")), f"Missing TOC page: {val}"
+                    assert val not in seen, f"Duplicate TOC page: {val}"
+                    seen.add(val)
+                else: visit(val)
+    visit(toc)
+    if int(version.split(".")[1]) < 2:
+        assert "Chapter02/derivatives" not in seen, "Chapter 2 draft must remain unpublished"
+    for page in ("index", "numbers", "algebra", "equations", "functions", "polynomials-rationals", 'exponentials-logarithms', 'trigonometric-functions', 'trigonometric-identities', 'trigonometric-applications', 'analytic-geometry'):
+        assert f"Preamble/Foundations/{page}" in seen, f"Missing Foundations page: {page}"
+    for name in ("custom.css", "calculus.css", "figures.css", "media.css", "frame-size.js", "interactives/interactive.css", "interactives/measure-frame.js", "calculus-icon.svg", "interactives/secant-tangent.html", "interactives/secant-tangent.js", "interactives/function-transform.html", "interactives/function-transform.js", "interactives/function-transform.css", "figures/polynomial-rational.png", 'interactives/unit-circle.html', 'interactives/sinusoid.html', 'interactives/beats.html', 'interactives/trigonometry.js', 'interactives/trigonometry.css', 'figures/exp-log.png', 'figures/trig-six-functions.png', 'figures/trig-rotations.png', 'figures/conic-sections.png'):
+        assert ((book / "_extras" / "_static" if name.startswith("interactives/") else book / "_static") / name).is_file(), f"Missing static asset: {name}"
+    assert not any(p.suffix.lower() == ".pdf" for p in book.rglob("*.pdf")), "Do not bundle reference PDFs in the book"
+    print(f"Repository metadata valid: {version}; {len(seen)} TOC pages.")
+
+if __name__ == "__main__":
+    main()

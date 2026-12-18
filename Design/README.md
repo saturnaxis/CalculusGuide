@@ -1,0 +1,27 @@
+# Design directory
+
+This directory is the internal editorial and development reference for the Calculus Guide. It is not part of the published book.
+
+| Document | Purpose |
+|---|---|
+| [DESIGN_PRINCIPLES.md](DESIGN_PRINCIPLES.md) | Standing editorial decisions |
+| [STYLE_GUIDE.md](STYLE_GUIDE.md) | Typography, math, layout, PHYS 2425 reuse |
+| [TABLE_OF_CONTENTS.md](TABLE_OF_CONTENTS.md) | Proposed full chapter and section organization |
+| [TEXTBOOK_CROSSWALK.md](TEXTBOOK_CROSSWALK.md) | Source alignment by chapter and topic |
+| [CURRICULUM_MAP.md](CURRICULUM_MAP.md) | Local calculus calendar and course-boundary context |
+| [PHYSICS_DEPENDENCIES.md](PHYSICS_DEPENDENCIES.md) | Physics-topic-to-math map |
+| [MULTIMEDIA_GUIDE.md](MULTIMEDIA_GUIDE.md) | JS, animations, video, and assets |
+| [SECTION_TEMPLATE.md](SECTION_TEMPLATE.md) | Copyable authoring pattern |
+| [REFERENCES.md](REFERENCES.md) | Reference sources, licensing, provenance |
+| [DEVELOPMENT_MAP.md](DEVELOPMENT_MAP.md) | Build order, minor-release backlog, chapter milestones |
+| [DEVELOPMENT_NARRATIVE.md](DEVELOPMENT_NARRATIVE.md) | Durable history of milestone decisions and results |
+| [CHANGELOG.md](CHANGELOG.md) | Version-specific changes; newest first |
+| [RELEASE_PROTOCOL.md](RELEASE_PROTOCOL.md) | Version rules, chapter acceptance, automatic releases |
+| [CONTINUITY.md](CONTINUITY.md) | Handoff instructions and current state |
+| [VERIFICATION.md](VERIFICATION.md) | Initial technical checks and remaining limitations |
+
+Update the specific source-of-truth document when a decision changes. Never silently reinterpret syllabus dates or claim partial work as a completed chapter.
+
+## Repository publication
+
+Publish the CalculusGuide folder to saturnaxis/CalculusGuide on main; enable Settings → Pages → GitHub Actions. Run scripts/check_repo.py, unit tests and strict Jupyter Book build before pushing. Root README remains reader-facing.

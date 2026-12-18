@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Function transformations</title>
+<link rel="stylesheet" href="interactive.css">
+<link rel="stylesheet" href="function-transform.css">
+<script defer src="measure-frame.js"></script>
+<script defer src="function-transform.js"></script>
+</head>
+<body>
+<h1>Function transformations</h1>
+<p>Compare the original and transformed curve on fixed axes.</p>
+<div class="legend"><span class="base">Original (dashed)</span><span class="transformed">Transformed (solid)</span></div>
+<svg id="graph" viewBox="0 0 600 320" role="img" aria-label="Graph of original and transformed functions">
+ <defs><clipPath id="plot-clip"><rect x="45" y="15" width="530" height="265"/></clipPath></defs>
+ <g id="grid"></g>
+ <g clip-path="url(#plot-clip)">
+   <path id="base-curve" fill="none" stroke="var(--blue)" stroke-width="2.5" stroke-dasharray="7 5"/>
+   <path id="new-curve" fill="none" stroke="var(--gold)" stroke-width="3"/>
+   <circle id="mapped-point" r="5" fill="var(--gold)" stroke="var(--fg)" stroke-width="1"/>
+ </g>
+</svg>
+<div class="controls transform-controls">
+ <label for="family">Reference function</label>
+ <select id="family"><option value="square">u²</option><option value="abs">|u|</option><option value="cube">u³</option></select>
+ <label for="amp">Vertical factor A</label>
+ <select id="amp"><option value="-2">−2</option><option value="-1">−1</option><option value="-0.5">−0.5</option><option value="0.5">0.5</option><option value="1" selected>1</option><option value="2">2</option></select>
+ <label for="freq">Horizontal factor B</label>
+ <select id="freq"><option value="-2">−2</option><option value="-1">−1</option><option value="-0.5">−0.5</option><option value="0.5">0.5</option><option value="1" selected>1</option><option value="2">2</option></select>
+ <label for="shift">Horizontal shift h</label>
+ <div class="control"><input id="shift" type="range" min="-3" max="3" step="0.25" value="0"><output for="shift" id="shift-out">0</output></div>
+ <label for="lift">Vertical shift k</label>
+ <div class="control"><input id="lift" type="range" min="-3" max="3" step="0.25" value="0"><output for="lift" id="lift-out">0</output></div>
+</div>
+<div class="stats" aria-live="polite"><span id="formula"></span><span id="point"></span></div>
+<p>The marked point corresponds to u = 1 on the original curve and may lie outside the visible graph.</p>
+<button type="button" id="reset">Reset</button>
+</body>
+</html>

@@ -1,0 +1,55 @@
+title: A Physicist's Guide to Calculus
+author: Billy Quarles
+copyright: "2026"
+logo: _static/calculus-icon.svg
+only_build_toc_files: true
+exclude_patterns: ["_build", "**/.ipynb_checkpoints", "media/**"]
+execute:
+  execute_notebooks: "off"
+parse:
+  myst_enable_extensions:
+    - amsmath
+    - dollarmath
+    - html_image
+    - html_admonition
+    - colon_fence
+    - deflist
+repository:
+  url: https://github.com/saturnaxis/CalculusGuide
+  path_to_book: book
+  branch: main
+html:
+  use_repository_button: true
+  use_issues_button: true
+  use_edit_page_button: false
+  home_page_in_navbar: true
+  favicon: _static/calculus-icon.svg
+  baseurl: https://saturnaxis.github.io/CalculusGuide/
+  extra_navbar: 'Powered by <a href="https://jupyterbook.org">Jupyter Book</a>'
+  extra_footer: 'Original text and figures: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> unless otherwise noted.'
+sphinx:
+  config:
+    language: en
+    html_css_files:
+      - custom.css
+      - calculus.css
+      - figures.css
+      - media.css
+    html_js_files:
+      - frame-size.js
+    # Jupyter Book auto-loads every CSS/JS under _static. Copy standalone
+    # interactive assets through html_extra_path to keep their code isolated.
+    html_extra_path:
+      - _extras
+    # Jupyter Book 1.x otherwise initializes unused Thebe scripts twice.
+    # Keep the normal extensions except Thebe (no kernel launch in this book).
+    extensions:
+      - sphinx_togglebutton
+      - sphinx_copybutton
+      - myst_nb
+      - jupyter_book
+      - sphinx_comments
+      - sphinx_external_toc
+      - sphinx.ext.intersphinx
+      - sphinx_design
+      - sphinx_book_theme

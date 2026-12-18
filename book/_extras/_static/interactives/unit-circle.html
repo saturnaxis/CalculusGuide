@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit circle and periodic functions</title>
+<link rel="stylesheet" href="interactive.css">
+<link rel="stylesheet" href="trigonometry.css">
+<script defer src="measure-frame.js"></script>
+<script defer src="trigonometry.js"></script>
+</head>
+<body data-trig="circle">
+<h1>Unit circle and periodic functions</h1>
+<div class="trig-legend"><span>Cosine (horizontal)</span><span class="gold">Sine (vertical)</span></div>
+<div class="trig-plots">
+ <svg id="circle" class="trig-svg" viewBox="0 0 300 300" role="img" aria-label="Unit circle with horizontal and vertical projections"></svg>
+ <svg id="wave" class="trig-svg" viewBox="0 0 480 275" role="img" aria-label="Cosine and sine plotted through two revolutions"></svg>
+</div>
+<div class="trig-controls">
+ <label for="angle">Angle θ</label>
+ <div class="control"><input id="angle" type="range" min="-360" max="360" step="5" value="45"><output id="angle-out" for="angle">45°</output></div>
+</div>
+<div class="trig-stats" aria-live="polite">
+ <div>Radians<strong id="radians">π/4</strong></div>
+ <div>cos θ<strong id="cosine">0.7071</strong></div>
+ <div>sin θ<strong id="sine">0.7071</strong></div>
+ <div>tan θ<strong id="tangent">1</strong></div>
+</div>
+<p class="trig-note">At a vertical ray, tangent is undefined. Negative angles rotate clockwise; adding a full revolution preserves both coordinates.</p>
+<button type="button" id="reset">Reset</button>
+<noscript><p>JavaScript is required for the controls. At θ = 45°, cosine and sine both equal √2/2 and tangent equals 1.</p></noscript>
+</body>
+</html>

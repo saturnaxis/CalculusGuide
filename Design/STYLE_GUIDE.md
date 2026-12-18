@@ -1,0 +1,41 @@
+# Style guide
+
+## Inherited presentation
+
+Baseline: [PHYS 2425 IntroPhysics](https://github.com/saturnaxis/IntroPhysics), classic Jupyter Book 1 / Sphinx Book Theme. The inherited stylesheet is `book/_static/custom.css`; preserve it as upstream. Source: `_static/custom.css` at repository commit 30fb18b3bbdafc4510046008706cc67171fefcd4 (snapshot accessed 2026-12-18). Upstream color tokens ETAMU blue #0033A0, gold #F2A900. It defines the exercise, ETAMU dropdown, numeric table, figure/caption, and responsive video patterns.
+
+Put extensions/overrides in `book/_static/calculus.css`. No institution analytics ID, PHYS 2425 icon, personal TTS assets, or course-only functionality is inherited. This book adopts the same visual language, not its course exercise workflow. Jupyter Book 2 is not a drop-in upgrade.
+
+## Markup
+
+- Prefer MyST Markdown with one H1 per section page; H2 for major divisions and H3 for local structure. Preamble/Foundations and references are unnumbered. Do not put manual chapter or section numbers in H1 headings; main calculus parts use native continuous Jupyter Book numbering.
+- Use inline dollar math and display double-dollar math; align lengthy derivations with aligned environments. Add explicit labels and MyST references for equations repeatedly cited.
+- Definition, theorem, formula, example and exercise boxes use the standard admonition with the respective class (see template). Blue distinguishes definitions/theorems/examples, gold exercises/reference formulas. Reserve highlighting for reference value, not every paragraph.
+- Use `{dropdown}` with `:class-container: etamu-dropdown` for solutions. Never hide the initial problem or principal mathematical derivation in a required dropdown.
+- Tables fit the page. Use `etamu-table` for numeric lookup tables only. Avoid wide tables of long equations; break them into groups. Use figures with alt text and nearby captions.
+- Use the existing theme's light/dark mode; test both including manual mode switch, and tablet/mobile. Do not use color as the only identifier.
+- When a chapter grows beyond one page split it into named files within `ChapterNN/`, and leave a chapter landing page if useful.
+
+## Reference-friendly presentation
+
+For a substantial formula collection, use a dedicated page with a topic index, explicit MyST reference labels for each family, grouped display math, and domain restrictions alongside each group. Keep the mathematical explanation and selected derivations separate from the primary lookup blocks. Avoid turning a quick-reference page into a wide table of dense equations. Cross-link applications and the landing page directly to the canonical formulas. The trigonometric identities page is the example to follow for later derivative, integral, series, coordinate, and vector-calculus references.
+
+## Mathematics and physics
+
+Use standard notation (see public notation page). State independent variables and domains. Avoid unexplained symbols. Use bold vectors and hats for unit vectors; distinguish vector-valued functions and magnitudes. Use upright unit symbols and a space between value and unit. Use radians for trig differentiation, and state sign and coordinate conventions. Avoid gratuitous decimal approximations.
+
+Use plain worked-example titles ("Find a derivative from the definition", "Motion with a variable force"), not prescriptive workflow labels. A derivation or worked example should identify the question, show the mathematical reasoning in prose/equations, and interpret results. Physics applications may use a diagram or optional Python check. Label optional advanced material and do not require it as a prerequisite to a preceding chapter.
+
+## Media
+
+Use the standard responsive frame class, accessible names, fallback text, and logical heading order. Keep JS and CSS local and namespaced. Static fallback or printed derivation must convey the mathematical result.
+
+## Authorship pattern
+
+Start from SECTION_TEMPLATE.md. Verify references using the crosswalk, write original content, run mathematical checks, add appropriate practice problems and selected answers, then render and inspect. Test special cases and endpoints, especially in interactives.
+
+## Unified style (0.0.02)
+
+Keep original PHYS 2425 custom.css unchanged. figures.css adds ModernPhysics-inspired wide/tall figures and SPOCK-inspired equation overflow and layout refinements. media.css separates teal interactive and purple video/animation callouts from blue/gold mathematics. Shared interactive.css is loaded only inside standalone frames. See STYLE_DEMO.md for a private presentation fixture; the unpublished derivative prototype demonstrates the original media pattern. The Foundations functions page demonstrates live responsive media.
+
+In 0.0.03 standalone interactive assets move to book/_extras/_static/interactives and are copied via html_extra_path. This retains their public URLs while preventing Jupyter Book from injecting iframe-specific CSS/JS into the main page.

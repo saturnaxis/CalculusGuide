@@ -1,0 +1,10 @@
+/* Optional media callouts, distinct from formal mathematics. */
+.bd-content .admonition.watch-video, .bd-content .admonition.animation { border-left:5px solid #6943af; }
+.bd-content .admonition.watch-video > .admonition-title, .bd-content .admonition.animation > .admonition-title { background:#6943af; color:white; }
+.bd-content .admonition.interactive { border-left:5px solid #006966; }
+.bd-content .admonition.interactive > .admonition-title { background:#006966; color:white; }
+.bd-content .media-ratio { width:100%; max-width:720px; aspect-ratio:16/9; margin:1rem auto; }
+.bd-content .media-ratio iframe { width:100%; height:100%; border:0; }
+.bd-content .media-video { display:block; width:100%; max-width:900px; margin:1rem auto; }
+.bd-content iframe.interactive-frame[data-auto-size] { min-height:0; height:600px; max-width:100%; }
+@media print { .media-ratio,.media-video { display:none!important; } }

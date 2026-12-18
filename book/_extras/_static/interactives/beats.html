@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beat patterns</title>
+<link rel="stylesheet" href="interactive.css">
+<link rel="stylesheet" href="trigonometry.css">
+<script defer src="measure-frame.js"></script>
+<script defer src="trigonometry.js"></script>
+</head>
+<body data-trig="beats">
+<h1>Beat patterns</h1>
+<div class="trig-legend"><span>Component f₁</span><span class="gold">Component f₂</span></div>
+<svg id="components" class="trig-svg" viewBox="0 0 560 210" role="img" aria-label="Two component oscillations"></svg>
+<div class="trig-legend"><span class="teal">Sum</span><span class="envelope">Magnitude envelopes</span></div>
+<svg id="wave" class="trig-svg" viewBox="0 0 560 245" role="img" aria-label="Sum of two equal-amplitude cosines and upper and lower envelopes"></svg>
+<div class="trig-controls">
+ <label for="f1">Frequency f₁</label>
+ <div class="control"><input id="f1" type="range" min="3" max="6" step="0.25" value="4"><output id="f1-out" for="f1">4 Hz</output></div>
+ <label for="f2">Frequency f₂</label>
+ <div class="control"><input id="f2" type="range" min="3" max="6" step="0.25" value="5"><output id="f2-out" for="f2">5 Hz</output></div>
+</div>
+<div class="trig-stats" aria-live="polite">
+ <div>Mean frequency<strong id="mean"></strong></div>
+ <div>Beat frequency<strong id="beat"></strong></div>
+ <div>Time between peaks<strong id="beat-period"></strong></div>
+</div>
+<p class="trig-note" id="beat-note"></p>
+<button type="button" id="reset">Reset</button>
+<noscript><p>JavaScript is required for the controls. For 4 Hz and 5 Hz, the beat frequency is 1 Hz and the magnitude envelope repeats every second.</p></noscript>
+</body>
+</html>

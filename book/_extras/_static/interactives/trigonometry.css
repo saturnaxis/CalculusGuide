@@ -1,0 +1,25 @@
+/* Only loaded inside the three trigonometry interactives. */
+:root[data-theme="light"]{color-scheme:light;--bg:#fff;--fg:#17233b;--grid:#d6deeb;--blue:#0033a0;--gold:#9a5900;--curve:#16715c;--panel:#f3f6fa}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1c2028;--fg:#e8eef7;--grid:#475267;--blue:#8bb7ff;--gold:#f2a900;--curve:#83dcbd;--panel:#29313e}
+.trig-plots{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:12px;align-items:center}
+.trig-plots svg{max-height:none}
+.trig-svg{width:100%;height:auto;max-height:none;display:block}
+.trig-legend{display:flex;gap:8px 16px;flex-wrap:wrap;margin:0 0 6px;font-size:.85rem}
+.trig-legend span::before{content:"";display:inline-block;width:20px;border-top:3px solid var(--blue);margin-right:5px;vertical-align:middle}
+.trig-legend .gold::before{border-color:var(--gold);border-top-style:dashed}
+.trig-legend .teal::before{border-color:var(--curve)}
+.trig-legend .envelope::before{border-color:var(--gold);border-top-style:dashed}
+.trig-legend .ref::before{border-color:var(--blue);border-top-style:dashed}
+.trig-controls{display:grid;grid-template-columns:minmax(100px,1fr) minmax(0,2.5fr);align-items:center;gap:8px 14px;margin:10px 0}
+.trig-controls .control{flex-wrap:nowrap;min-width:0;gap:8px}
+.trig-controls input{width:100%;min-width:0;flex:1}
+.trig-controls output{min-width:7ch;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.trig-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,115px),1fr));gap:9px;background:var(--panel);padding:9px;border-radius:6px;margin:8px 0;font-size:.88rem}
+.trig-stats div{min-width:0;overflow-wrap:anywhere}
+.trig-stats strong{display:block;font-size:1rem;font-variant-numeric:tabular-nums}
+#formula{line-height:1.45}
+.trig-note{font-size:.88rem;margin:8px 0}
+@media(max-width:620px){.trig-plots{grid-template-columns:1fr}.trig-plots #circle{max-width:370px;margin:auto}}
+@media(max-width:430px){.trig-controls{grid-template-columns:1fr;gap:4px}.trig-controls label{margin-top:5px}}
+
+@media(max-width:430px){.trig-svg:not(#circle) text{font-size:20px}}

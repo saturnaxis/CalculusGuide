@@ -1,0 +1,46 @@
+/* Additions to the PHYS 2425 stylesheet. The original custom.css remains unchanged. */
+.bd-content .admonition-title { text-align: left; }
+.bd-content .admonition p, .bd-content .sd-card-body p { text-align: left; }
+.bd-content .admonition.definition,
+.bd-content .admonition.theorem { border-left: 5px solid var(--etamu-blue); }
+.bd-content .admonition.definition > .admonition-title,
+.bd-content .admonition.theorem > .admonition-title {
+  background: var(--etamu-blue); color: #fff;
+}
+.bd-content .admonition.example { border-left: 5px solid var(--etamu-blue); }
+.bd-content .admonition.example > .admonition-title {
+  background: var(--etamu-blue); color: #fff;
+}
+.bd-content .admonition.exercise > .admonition-title { color: #222; }
+.bd-content .admonition.formula { border-left: 5px solid var(--etamu-gold); }
+.bd-content .admonition.formula > .admonition-title { background: var(--etamu-gold); color: #222; }
+.bd-content .interactive-frame {
+  width: 100%; min-height: 530px; border: 1px solid var(--pst-color-border, #9da7b4);
+  border-radius: 8px; margin: 1rem auto; display: block;
+}
+.bd-content .video-container { max-width: 720px; }
+.bd-content .video-container video { width:100%; height:100%; display:block; }
+html[data-theme="dark"] details.sd-dropdown.etamu-dropdown > div.sd-summary-content,
+html[data-theme="dark"] details.sd-dropdown.etamu-dropdown > .sd-card-body {
+  background: var(--pst-color-surface, #1e1e1e) !important; color: var(--pst-color-text-base, #eee) !important;
+}
+html[data-theme="light"] details.sd-dropdown.etamu-dropdown > div.sd-summary-content,
+html[data-theme="light"] details.sd-dropdown.etamu-dropdown > .sd-card-body {
+  background: #fff !important; color: #222 !important;
+}
+html[data-theme="light"] figure figcaption, html[data-theme="light"] figure figcaption p,
+html[data-theme="dark"] figure figcaption, html[data-theme="dark"] figure figcaption p {
+  color: var(--pst-color-text-base) !important;
+}
+@media (max-width: 720px) {
+  .bd-content p { text-align: left; }
+  .etamu-table table th:nth-child(n+2), .etamu-table table td:nth-child(n+2) { min-width: 0; }
+  .bd-content .interactive-frame { min-height: 600px; }
+}
+@media print {
+  .interactive-frame, .video-container { display:none !important; }
+  .bd-content .admonition { break-inside: avoid; }
+}
+@media (prefers-reduced-motion: reduce) {
+  details.sd-dropdown.etamu-dropdown[open] > div.sd-summary-content { animation: none; }
+}

@@ -1,0 +1,9 @@
+/* Responsive figures and equation overflow; adapted conventions from ModernPhysics and SPOCK. */
+.bd-content figure.custom-wide-figure { width:100%; max-width:900px; margin-inline:auto; }
+.bd-content figure.custom-wide-figure img, .bd-content img.custom-wide-figure { width:100%; max-width:900px; height:auto; max-height:none !important; object-fit:contain; }
+.bd-content figure.custom-tall-figure img, .bd-content img.custom-tall-figure { width:auto; max-width:100%; height:auto; max-height:650px !important; object-fit:contain; }
+.bd-content mjx-container[display="true"], .bd-content .math.display { max-width:100%; overflow-x:auto; overflow-y:hidden; padding-block:.35em; }
+.bd-content .math { min-width:0; }
+@media(min-width:1200px){ .bd-main .bd-content .bd-article-container { max-width: 1000px; } }
+.bd-sidebar-primary .navbar-brand img { max-height:100px; width:auto; max-width:100%; object-fit:contain; }
+.bd-sidebar-primary .search-button-field { max-width:100%; min-width:0; }

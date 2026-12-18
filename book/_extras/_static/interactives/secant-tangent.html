@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Secant and tangent</title>
+<link rel="stylesheet" href="interactive.css">
+<script defer src="secant-tangent.js"></script>
+<script defer src="measure-frame.js"></script>
+</head>
+<body>
+<h1>Secant to tangent: f(x) = x²</h1>
+<p>The base point is (1, 1). Change the second point using h.</p>
+<svg id="graph" viewBox="0 0 520 300" role="img" aria-label="Graph of y equals x squared, with a secant line and a tangent line through (1,1)"><text x="15" y="25" fill="currentColor">Enable JavaScript to draw the interactive graph.</text></svg>
+<div class="legend"><span class="curve">f(x)</span><span class="secant">Secant</span><span class="tangent">Tangent</span></div>
+<div class="controls">
+  <label for="h">Increment h (negative or positive)</label>
+  <div class="control"><input type="range" id="h" min="-1.5" max="1.5" step="0.05" value="1"><button id="reset" type="button">Reset</button></div>
+</div>
+<div class="stats" aria-live="polite"><span>h = <strong id="increment">1.00</strong></span><span>Secant slope = <strong id="sec">3.00</strong></span><span>Tangent slope = <strong>2.00</strong></span></div>
+<noscript><p>For h ≠ 0, the secant slope is 2 + h. At h = 0 the quotient is undefined, but its limit is 2.</p></noscript>
+</body></html>

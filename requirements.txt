@@ -1,0 +1,2 @@
+# Classic Sphinx-based Jupyter Book, compatible with PHYS 2425.
+jupyter-book==1.0.4.post1

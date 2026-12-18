@@ -1,0 +1,38 @@
+# Changelog
+
+Newest release first. Every minor and milestone version receives a concise titled entry; chapter-transition milestones also receive a development narrative entry. Version format: X.Y.ZZ (two-digit minor).
+
+## 0.0.04 — Mathematical Foundations: transcendental functions and geometry (2026-12-18)
+
+- Added five reference pages: exponential/logarithmic functions, trigonometric functions, trigonometric identities, applications of trigonometry, and analytic geometry (75 exercises with answers; 122 cumulatively).
+- Established a reference-friendly formula pattern: twelve directly linkable identity families, domain restrictions, selected derivations, and canonical links from the public home and Foundations pages.
+- Added original interactive unit-circle projections, sinusoidal transformations and beats; four original Matplotlib figures with source; maintained existing style and unnumbered Preamble.
+- Updated crosswalk, physics dependency map, authoring conventions, roadmap and release metadata. No milestone or remote release.
+- See VERIFICATION.md for mathematical, build, and browser checks.
+
+- Packaging correction: flat repository-root source ZIP, reusable packager and regression test; anchored default build-check path to repository root and attached custom flat ZIPs to future milestone releases. No content changes or version increment for this archive correction.
+
+## 0.0.03 — Mathematical Foundations: numbers, algebra and functions (2026-12-18)
+
+- Restructured public TOC into unnumbered Preamble and Reference; retained derivative prototype as unpublished source.
+- Added Foundations landing page and five reference sections (numbers/notation, algebra, equations/inequalities, functions, polynomials/rationals) with original examples, 47 exercises and answers, and a plotted comparison of polynomial roots and rational singularities.
+- Added a local function transformation interactive with keyboard controls, fixed axes, point mapping, responsive sizing, and theme synchronization, plus parameter tests.
+- Reconciled chapter-aligned versioning, roadmap, crosswalk, style guide and transition narrative format; release metadata requires completed chapter Y−1 and entering chapter Y, with Preamble = 0. Milestone workflow now waits for successful deployment.
+- Corrected upstream Jupyter Book auto-loading of iframe CSS/JS by isolating assets through html_extra_path; removed unused Thebe extension to avoid duplicate script declarations.
+- Strict build and local resource checks completed; see VERIFICATION.md for full math and browser checks. This is not a milestone.
+
+## 0.0.02 — Unified style and multimedia foundation (2026-12-18)
+
+- Added responsive figure and equation styles, shared interactive CSS and same-origin frame resizing.
+- Added optional media callouts and private style fixture.
+- Standardized title/subtitle and reader-facing README; documented no-PhET policy and milestone cleanup audit.
+- No chapter milestone; offline MathJax, reusable directives and visual browser checks pending.
+
+## 0.0.01 — Initial Jupyter Book repository (2026-12-18)
+
+- **Added:** Classic Jupyter Book configuration and navigation, preamble and notation, reference page, initial derivative example section and practice.
+- **Style:** Imported original PHYS 2425 custom.css; added separate calculus visual language and responsive embed tweaks; provisional icon.
+- **Media:** Local secant/tangent JavaScript interactive, optional official 3Blue1Brown embed, and an unrendered original Manim authoring source.
+- **Design:** All planning, source crosswalk, local curricula, physics dependencies, style decisions, milestone history, roadmap and handoff documentation in Design/.
+- **Automation:** Strict build/validation, Pages deployment on main, and automatic GitHub releases for completed-chapter milestones.
+- **Status:** Repository foundation; no complete chapter milestone. No remote repository or GitHub release has been created from this starter.

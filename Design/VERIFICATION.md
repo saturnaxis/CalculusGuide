@@ -1,0 +1,66 @@
+# Verification — 0.0.01
+
+Date: 2026-12-18.
+
+| Check | Result |
+|---|---|
+| Original CSS provenance | Retrieved directly from PHYS 2425 source commit 30fb18b3bbdafc4510046008706cc67171fefcd4; byte-for-byte copy. SHA-256 d383cb3b0a91633167d6c3c01d9fcf55fc018d491543092b335d485cd9a2f98e. |
+| Jupyter Book | Installed 1.0.4.post1, built all five public content pages under Sphinx 7.4.7 with warnings as errors; successful. |
+| Repository | VERSION, latest changelog entry, TOC and asset existence validated. |
+| Milestone metadata | Python unit tests for milestone/minor classification, malformed versions, extraction of correct narrative, and mismatch rejection pass. |
+| HTML resources | Post-build checker validates relative links/files on nine HTML pages including the standalone interactive. Design is not in site output. |
+| JS interactive | Node syntax check and dependency-free DOM smoke test for positive/negative increments, h=0, finite plot coordinates, and reset passed. |
+| Manim | Python compilation passed; optional animation is not rendered or embedded. |
+| Workflow | YAML parses; release logic reviewed. Actual GitHub-hosted CI, Pages deployment and authenticated release creation require repository setup. |
+| Media | Official 3Blue1Brown video title and link confirmed; actual embedded playback not exercised here. |
+| Visual inspection | Browser runtime in this execution environment lacked a working local Chromium executable; headless browser download failed. Full responsive and dark/light visual inspection remains for the next update or local browser. |
+
+Mathematical checks: for f(x)=x² at x=1, secant slope = 2+h (h ≠ 0) and tangent slope = 2; at h=0 the quotient is reported undefined rather than silently replaced. The constant-acceleration example gives 1 m/s velocity at 2 s; practice answers were independently checked algebraically.
+
+Proposed repository name, version and icon are initial author-review choices. This starter represents partial Chapter 2 plus preamble/reference pages, not any completed chapter. No remote publication was performed. The syllabus/source map is a planning reference that should be refined at section granularity during chapter production.
+
+# Verification — 0.0.02
+
+Repository metadata, Python release tests, existing Node interactive tests, new frame-message tests and JavaScript syntax checks passed. Original CSS unchanged. Full Jupyter Book build could not be rerun: the pinned package is absent and package installation failed due to network/DNS access. Browser visual checks, actual media playback, offline MathJax, reusable media directives and remote deployment remain pending. Style changes are independent implementations based on the previously reviewed conventions, not byte-for-byte imports from ModernPhysics or SPOCK. No milestone claimed.
+
+# Verification — 0.0.03
+
+Date: 2026-12-18.
+
+| Check | Result |
+|---|---|
+| Source and version | Authoritative 0.0.02 source extracted and compared to the handoff copy; repository file contents matched. VERSION and changelog are 0.0.03. |
+| Content | Five substantive Foundations sections plus landing page; 47 exercises with answers, checked manually and with independent symbolic/numerical checks where applicable. Original polynomial/rational-function figure generated and visually inspected. |
+| Build | Clean Jupyter Book 1.0.4.post1 / Sphinx 7.4.7 build with warnings treated as errors passed. HTML resource checker passed on 15 pages. Ten public content pages; derivative prototype excluded from public navigation. |
+| Numbering | A temporary three-part test book verified automatic sequential chapter and subsection numbering across calculus parts, with Preamble and Reference unnumbered. No placeholder numbered chapters published in 0.0.03. |
+| CSS and isolation | Inherited PHYS 2425 custom.css unchanged (SHA-256 as recorded above). Isolated iframe assets via html_extra_path preserve deployed URL paths without injecting child scripts or styles into book pages. Unused Thebe removed from enabled extensions to prevent duplicate script declarations. |
+| Interactive | New function transformation tests cover 972 combinations of family, scale and shift, plus invalid parameter rejection; prior secant and frame-sizing tests pass. JS syntax checks pass. |
+| Browser | Headless Chromium at 1440×900, 820×1180, and 390×844: functions and algebra pages checked; transformations, keyboard controls, reset, frame fitting, dark mode, answer toggles, and layout tested. No page horizontal overflow or uncaught page errors in these checks. Screenshots visually inspected at representative sizes. All 91 math nodes on the algebra page typeset at each viewport. |
+| MathJax limitation | Browser test served the same MathJax 3.2.2 package locally in place of its CDN URL because external CDN access is restricted in this environment. Production CDN delivery and offline MathJax packaging still need verification; no local MathJax distribution was added to the repository. |
+| Release automation | Release metadata tests cover chapter transition markers, version/header mismatches, duplicate entries and missing/invalid narrative fields. Workflows parse; actual authenticated GitHub deployment and release creation not exercised. |
+| Multimedia | New figure and interactive verified; prior optional Manim and video prototype playback not exercised, and prototype is not published. |
+
+Remaining Foundations sections are scheduled for 0.0.04–0.0.06, followed by a comprehensive audit. This is a minor release, not a completed Preamble or chapter transition. No milestone narrative entry, tag, remote push, or GitHub release created.
+
+# Verification — 0.0.04
+
+Date: 2026-12-18.
+
+| Check | Result |
+|---|---|
+| Baseline | Every file of the authoritative 0.0.03 source archive matched the starting worktree; SHA-256 of that archive was 48c062462ecb25d3af495483c66da0d00182cc81c1ee81a8fbe9bc06c883503c. |
+| Version and continuity | VERSION and newest changelog entry are 0.0.04. Ten authored Foundations reference sections plus the landing page are included in the unnumbered Preamble; 15 total public content pages. The derivative prototype is still excluded. Root README, original PHYS 2425 custom.css, milestone narrative, and global book configuration are unchanged. |
+| Mathematics and exercises | Five new sections with 75 individually numbered exercises and corresponding answers (122 cumulatively). Manual review checked definitions, exact values, domains, sign choices, units, examples and answers. Independent standard-library numerical tests cover angle sums/differences, product/sum identities, powers, half-angle formulas, exponential equations, RMS calculations, rotations, conic focal properties and representative examples. Six Python unittest methods passed (including release metadata tests). |
+| Formula navigation | Twelve stable identity-family anchors plus derivation and practice anchors verified in built HTML; links from home and the Foundations index lead to the canonical reference. Grouped aligned displays improve narrow-screen lookup. |
+| Original media | Four independently generated, visually inspected Matplotlib illustrations (exponential/logarithm, six trig functions, rotations, conics) with reproducible authoring source. Three new local JS interactives share isolated CSS/JS. No PhET, external simulation dependency, or new third-party media. |
+| Interactive models | Node tests passed on 145 angle settings, 19,800 sinusoid parameter combinations, and 17,069 beat samples, including quadrantal tangent poles, equal frequencies, periodicity, envelope bounds, range/phase checks, and invalid parameters. Prior secant, iframe resize, and transformation tests passed. |
+| Build | Clean Jupyter Book 1.0.4.post1 / Sphinx 7.4.7 build with warnings treated as errors passed. Repository metadata and HTML checker passed on 23 built pages/standalone interactive HTML files. Required anchors/assets exist; no premature Chapter 2, leaked Design docs, or globally injected iframe scripts. CI workflow YAML parsed with new Node regression test. |
+| Rendered browser | Headless Chromium 158 at 1440×900, 820×1180, and 390×844. All five new book pages loaded; all 961 math nodes per viewport typeset (149 exponential, 222 trig functions, 150 identities, 229 applications, 211 geometry), no MathJax error nodes or uncaught page errors. No page-level or child horizontal overflow in tested layouts. All three new interactive frames auto-fit; keyboard changes, reset, tangent at 90 degrees, equal-frequency and quarter-hertz beat cases, phase/range values, solution dropdowns, direct anchor navigation, and the host theme synchronization on the sinusoid frame were tested. Representative screenshots inspected; compact formula grouping and larger mobile graph labels were applied, then clean build and browser checks rerun. |
+| MathJax limitation | Browser tests routed the production MathJax CDN URL to the locally installed MathJax 3.2.2 package; the book's production CDN delivery and offline packaging were not tested. Browser test dependencies and screenshots are not bundled. |
+| Release and multimedia | GitHub Actions/Pages deployment and remote release creation were not executed; this is a local minor source release. No new Manim scene or video embed was required for these reference sections; the earlier unpublished prototype still awaits its chapter. |
+
+Next: 0.0.05 (coordinates and vector algebra, complex numbers and Euler form connected to trigonometric identities and phase, finite sums and products). Foundations remains in 0.0.ZZ. The complete-Preamble audit and milestone narrative are reserved for the verified transition to 0.1.00.
+
+## 0.0.04 archive layout correction (2026-12-18)
+
+User-requested packaging correction only; VERSION remains 0.0.04. The custom packager places repository files directly at the ZIP root, including hidden .github/ workflows and .gitignore, excluding generated products and prior archives. Python packager regression test passed (seven total unittest methods); all prior Node tests passed. Extracted a source ZIP into an arbitrarily named checkout, verified repository metadata and version from its parent directory, ran all Python tests there, performed a strict clean Jupyter Book build, and verified all 23 HTML pages/interactive resources using the root-anchored build checker from outside the checkout. Workflow YAML parses. Future milestone release jobs attach a custom flat source ZIP; actual remote GitHub deployment/release was not executed. Book content, style and original media are unchanged.

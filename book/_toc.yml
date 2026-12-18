@@ -1,0 +1,24 @@
+format: jb-book
+root: home
+parts:
+  - caption: Preamble
+    numbered: false
+    chapters:
+      - file: Preamble/reference
+      - file: Preamble/notation
+      - file: Preamble/Foundations/index
+        sections:
+          - file: Preamble/Foundations/numbers
+          - file: Preamble/Foundations/algebra
+          - file: Preamble/Foundations/equations
+          - file: Preamble/Foundations/functions
+          - file: Preamble/Foundations/polynomials-rationals
+          - file: Preamble/Foundations/exponentials-logarithms
+          - file: Preamble/Foundations/trigonometric-functions
+          - file: Preamble/Foundations/trigonometric-identities
+          - file: Preamble/Foundations/trigonometric-applications
+          - file: Preamble/Foundations/analytic-geometry
+  - caption: Reference
+    numbered: false
+    chapters:
+      - file: references

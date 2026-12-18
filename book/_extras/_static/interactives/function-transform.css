@@ -1,0 +1,10 @@
+/* Scoped to this standalone interactive. */
+#graph {max-height: none;}
+.transform-controls {grid-template-columns: minmax(100px, 1fr) minmax(120px, 2fr); align-items:center; gap:8px 14px}
+.transform-controls select {font:inherit;padding:.35em;color:var(--fg);background:var(--panel);border:1px solid var(--grid);border-radius:5px;min-width:0;max-width:100%}
+.transform-controls output {min-width:3ch;text-align:right;font-variant-numeric:tabular-nums}
+.transform-controls select:focus-visible {outline:3px solid var(--blue);outline-offset:2px}
+.base:before{color:var(--blue);border-top-style:dashed!important}.transformed:before{color:var(--gold)}
+:root[data-theme="light"]{color-scheme:light;--bg:#fff;--fg:#17233b;--grid:#d6deeb;--blue:#0033a0;--gold:#9a5900;--panel:#f3f6fa}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1c2028;--fg:#e8eef7;--grid:#475267;--blue:#8bb7ff;--gold:#f2a900;--panel:#29313e}
+@media(max-width:360px){.transform-controls{grid-template-columns:1fr;gap:4px}.transform-controls label{margin-top:5px}}

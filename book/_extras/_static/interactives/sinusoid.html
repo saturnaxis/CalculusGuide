@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amplitude, frequency and phase</title>
+<link rel="stylesheet" href="interactive.css">
+<link rel="stylesheet" href="trigonometry.css">
+<script defer src="measure-frame.js"></script>
+<script defer src="trigonometry.js"></script>
+</head>
+<body data-trig="sinusoid">
+<h1>Amplitude, frequency and phase</h1>
+<div class="trig-legend"><span class="ref">Reference (A = 1, f = 1 Hz)</span><span class="teal">Adjusted sinusoid</span><span class="gold">Equilibrium</span></div>
+<svg id="wave" class="trig-svg" viewBox="0 0 560 290" role="img" aria-label="Time plot of a reference cosine and adjusted sinusoid"></svg>
+<div class="trig-controls">
+ <label for="amplitude">Amplitude A</label>
+ <div class="control"><input id="amplitude" type="range" min="0.5" max="3" step="0.25" value="1.5"><output id="amplitude-out" for="amplitude">1.5</output></div>
+ <label for="frequency">Frequency f</label>
+ <div class="control"><input id="frequency" type="range" min="0.25" max="2" step="0.25" value="0.5"><output id="frequency-out" for="frequency">0.5 Hz</output></div>
+ <label for="phase">Phase φ</label>
+ <div class="control"><input id="phase" type="range" min="-180" max="180" step="15" value="45"><output id="phase-out" for="phase">45°</output></div>
+ <label for="offset">Equilibrium q<sub>c</sub></label>
+ <div class="control"><input id="offset" type="range" min="-1" max="1" step="0.25" value="0"><output id="offset-out" for="offset">0</output></div>
+</div>
+<p id="formula" class="trig-note"></p>
+<div class="trig-stats" aria-live="polite">
+ <div>Period<strong id="period"></strong></div>
+ <div>Angular freq.<strong id="omega"></strong></div>
+ <div>q(0)<strong id="initial"></strong></div>
+ <div>Range<strong id="extent"></strong></div>
+</div>
+<button type="button" id="reset">Reset</button>
+<noscript><p>JavaScript is required for the controls. The period is 1/f; phase in radians is obtained from degrees by multiplying by π/180.</p></noscript>
+</body>
+</html>
