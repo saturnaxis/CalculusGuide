@@ -18,7 +18,7 @@ Put extensions/overrides in `_static/calculus.css`. No institution analytics ID,
 
 ## Reference-friendly presentation
 
-For a substantial formula collection, use a dedicated page with a topic index, explicit MyST reference labels for each family, grouped display math, and domain restrictions alongside each group. Keep the mathematical explanation and selected derivations separate from the primary lookup blocks. Avoid turning a quick-reference page into a wide table of dense equations. Cross-link applications and the landing page directly to the canonical formulas. The trigonometric identities page is the example to follow for later derivative, integral, series, coordinate, and vector-calculus references.
+For a substantial formula collection, use a dedicated page with native Contents navigation, explicit MyST reference labels for each family, grouped display math, and domain restrictions alongside each group. Keep the mathematical explanation and selected derivations separate from the primary lookup blocks. Avoid turning a quick-reference page into a wide table of dense equations. Cross-link applications and the landing page directly to the canonical formulas. The trigonometric identities page is the example to follow for later derivative, integral, series, coordinate, and vector-calculus references.
 
 ## Mathematics and physics
 
@@ -32,10 +32,18 @@ Use the standard responsive frame class, accessible names, fallback text, and lo
 
 ## Authorship pattern
 
-Start from SECTION_TEMPLATE.md. Verify references using the crosswalk, write original content, run mathematical checks, add appropriate practice problems and selected answers, then render and inspect. Test special cases and endpoints, especially in interactives.
+Start from SECTION_TEMPLATE.md. Verify references using the crosswalk, write original content, run mathematical checks, add appropriate practice problems and individual worked solutions, then render and inspect. Test special cases and endpoints, especially in interactives.
 
 ## Unified style (0.0.02)
 
 Keep original PHYS 2425 custom.css unchanged. figures.css adds ModernPhysics-inspired wide/tall figures and SPOCK-inspired equation overflow and layout refinements. media.css separates teal interactive and purple video/animation callouts from blue/gold mathematics. Shared interactive.css is loaded only inside standalone frames. See STYLE_DEMO.md for a private presentation fixture; the unpublished derivative prototype demonstrates the original media pattern. The Foundations functions page demonstrates live responsive media.
 
 In 0.0.03 standalone interactive assets move to _extras/_static/interactives and are copied via html_extra_path. This retains their public URLs while preventing Jupyter Book from injecting iframe-specific CSS/JS into the main page.
+
+## Functions and trigonometry pattern (0.0.06)
+
+Introduce each group of equations with a question, geometric argument or reason to use it. Interpret the result and state restrictions. Group reciprocal pairs or comparable formulas in a standalone AMS align environment. Keep long expressions on separate lines. Inspect on a narrow screen. Use the native Contents menu and stable subsection labels, without a duplicate formula index.
+
+Keep the full prompt visible in an exercise practice admonition. Place one collapsed Solution dropdown inside it. Explain the choice of method, show the essential step and interpret the answer with domains, signs or units as appropriate. Give local problem numbers in admonition titles, never section headings. Check each toggle independently.
+
+Use gold bells on blue headers and blue bells on gold headers. Keep guide overrides in calculus.css. Use short figure captions and meaningful alt text. Run python scripts/figures_foundations_06.py with Matplotlib and NumPy to regenerate this release's eight illustrations.

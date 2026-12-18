@@ -42,31 +42,27 @@ Key formulas with conditions and symbol meanings.
 
 ## Practice problems
 
-:::{admonition} Exercises
-:class: exercise
+::::{admonition} Practice problem 1 — Descriptive title
+:class: exercise practice
 
-1. Direct technique.
-2. More involved calculation.
-3. Conceptual or geometric reasoning.
-4. Physics application.
-5. Synthesis or optional challenge.
-:::
+State one self-contained problem here.
 
-```{dropdown} Selected answers and solutions
+```{dropdown} Solution
 :class-container: etamu-dropdown
 
-Number answers to match exercises. Include enough derivation for selected problems.
+Explain the method, work through the decisive step and interpret the result.
 ```
+::::
 ````
 
 For optional media insert near the mathematical passage it illustrates, following MULTIMEDIA_GUIDE.md. Use link targets and explanatory text. Before release check the crosswalk, mathematics, example solutions, relevant course timing and dependency coverage, source attribution, and rendered page.
 
 ## Dedicated reference pages
 
-A formula-heavy section may instead start with a linked index and concise formula groups under stable topic labels. Put conditions beside formulas, then give selected derivations, examples, and exercises below or adjacent. Keep the canonical formula reference directly linked from relevant applications. Follow the trigonometric identities page as the current model.
+A formula-heavy section may instead start with concise formula groups under stable topic labels. Put conditions beside formulas, then give selected derivations, examples, and exercises below or adjacent. Keep the canonical formula reference directly linked from relevant applications. Follow the trigonometric identities page as the current model.
 
 ## Media conventions
 
 Optional media uses interactive, watch-video or animation callouts, with a static equivalent and direct link. No PhET; use local JS or permitted oPhysics embeds. Wide and tall figures use custom-wide-figure and custom-tall-figure.
 
-Foundations lives in Preamble/Foundations and uses unnumbered headings. Main chapters use automatic heading numbering; do not manually duplicate it. Use descriptive worked-example titles and locally numbered practice lists.
+Foundations lives in Preamble/Foundations and uses unnumbered headings. Main chapters use automatic heading numbering; do not manually duplicate it. Use descriptive worked-example titles and locally numbered problem boxes.

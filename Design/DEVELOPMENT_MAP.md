@@ -1,6 +1,6 @@
 # Development roadmap
 
-## Current release: 0.0.05 — Coordinates, vectors, complex numbers and sums
+## Current release: 0.0.06 — Functions and trigonometry revision
 
 The Preamble remains unnumbered. Fourteen reference sections now cover real numbers through algebra, transcendental functions, geometry, coordinates, vectors, complex numbers and finite sums/products. Euler form links back to trigonometric identities. Six local JS interactives are available. The repository and Jupyter Book now share the same root; the derivative prototype remains unpublished.
 
@@ -13,8 +13,11 @@ The Preamble remains unnumbered. Fourteen reference sections now cover real numb
 | 0.0.03 | Preamble structure; five initial reference sections; version migration |
 | 0.0.04 | Exponential/logarithmic functions; trig functions, dedicated identities, applications; analytic geometry |
 | 0.0.05 | Root-level book migration; coordinates/vectors, complex numbers (Euler form and trig connections), finite sums and products |
-| 0.0.06 | Mathematical modeling, cumulative exercises/answers, fill gaps |
-| 0.0.07+ | Mathematical verification, browser/media and accessibility polish, repository audit |
+| 0.0.06 | Functions and all three trigonometry pages, 57 worked solutions and eight diagrams |
+| 0.0.07 | Numbers, algebra, equations, polynomials and rational functions, exponentials and logarithms, analytic geometry (65 problems) |
+| 0.0.08 | Coordinate systems, vectors, complex numbers and finite sums and products (54 problems), followed by a 14-section consistency review |
+| 0.0.09 | Modeling, approximations, cumulative practice and gaps |
+| 0.0.10 if needed | Mathematical verification, browser/media and accessibility polish, repository audit |
 | 0.1.00 | Only after Preamble is verified complete; begin Chapter 1 and create new chat handoff |
 
 Minor release scope is flexible; do not skip verification. X.Y.ZZ uses Y = chapter currently under development (0 for Preamble). Every chapter transition certifies the preceding chapter as complete and advances Y with ZZ reset to 00.

@@ -6,6 +6,8 @@ A large fraction of the trigonometry used in physics can be reduced to geometry,
 (trig-components)=
 ## Components and directions
 
+Before choosing a sine or a cosine, sketch the reference axis from which the angle is measured. The component along that axis is the adjacent projection. A bearing measured from north therefore puts cosine on the north component.
+
 Take the positive $x$-axis as the reference direction and measure angles counterclockwise. A directed quantity of magnitude $R\ge0$ and angle $\theta$ has components
 
 $$
@@ -40,6 +42,15 @@ The negative horizontal component is consistent with quadrant II. Conversely, a 
 Full vector addition and products will be developed in the Foundations section on vectors and later in spatial geometry.
 
 ## Non-right triangles
+
+Drop a perpendicular from a vertex to the line containing the opposite side. This construction recovers right triangles even when the foot of the perpendicular falls outside the original triangle.
+
+:::{figure} ../../_static/figures/outside-altitude.png
+:alt: Altitude h from the upper vertex lands beyond the right end of base c.
+:width: 450px
+
+The height $h=b\sin A$ gives area $ch/2$. Extending the baseline leaves the length $c$ unchanged.
+:::
 
 For a triangle with sides $a,b,c$ opposite angles $A,B,C$, respectively, $A+B+C=\pi$.
 
@@ -79,6 +90,8 @@ If the two paths were perpendicular, the cross term would vanish and the formula
 
 (trig-rotation)=
 ## Rotating a direction or the coordinate axes
+
+Turn a sheet of graph paper under a stationary pencil. The pencil seems to turn clockwise relative to the grid as the paper turns counterclockwise. This reversal distinguishes a change of coordinates from a rotation of the point.
 
 Suppose a point $(x,y)$ rotates counterclockwise through $\alpha$ about the origin, while the original coordinate axes remain fixed. Writing $x=r\cos\theta$, $y=r\sin\theta$ and applying the angle-addition formulas gives
 
@@ -122,6 +135,8 @@ This is the origin of the familiar $mg\sin\alpha$ and $mg\cos\alpha$ magnitudes.
 
 ## Projectile range and double angles
 
+A steeper launch buys time in the air at the cost of horizontal speed. The range depends on their product. To see how the two effects balance, use the vertical motion to determine the flight time first.
+
 For launch speed $v_0$, elevation angle $0<\theta<\pi/2$, constant downward gravitational acceleration of magnitude $g$, no air resistance, and equal launch and landing heights, the constant-acceleration model is
 
 $$
@@ -156,6 +171,15 @@ Using $g=9.81\,\mathrm{m\,s^{-2}}$, the range is about $29\,\mathrm m$. The corr
 
 (trig-phase)=
 ## Phase and combining sinusoids
+
+Two oscillations at the same frequency keep a fixed phase difference. Represent each by an arrow of length equal to its amplitude. As the arrows turn together, the projection of their sum gives the combined signal.
+
+:::{figure} ../../_static/figures/phase-sum.png
+:alt: Two blue arrows separated by 120 degrees and their translated copies form a parallelogram with horizontal diagonal.
+:width: 390px
+
+For a $120^\circ$ separation the vertical parts cancel. The horizontal parts add to $2A\cos60^\circ=A$. The dashed line joins the tips of the original arrows.
+:::
 
 For real constants $C,D$, consider
 
@@ -198,6 +222,8 @@ For $A>0$, the resultant amplitude is $2A|\cos(\Delta\phi/2)|$. When $\Delta\phi
 (trig-beats)=
 ## Beats and sum-to-product
 
+When the frequencies differ slightly, the relative phase drifts. Starting together, the two tones reinforce each other, then cancel as one gains half a cycle, then reinforce again when it gains a full cycle.
+
 For two equal-amplitude components of frequencies $f_1,f_2>0$ and zero initial phase,
 
 $$
@@ -234,6 +260,8 @@ For $f_1=4\,\mathrm{Hz}$ and $f_2=5\,\mathrm{Hz}$ the mean carrier frequency is 
 
 ## Mean-square sinusoidal quantities
 
+A resistor heats whether the current flows one way or the other. Since the instantaneous power is $I^2R$, averaging the current before squaring would miss this heating. Square first and average over the cycle.
+
 The power-reduction identity
 
 $$
@@ -269,6 +297,8 @@ The voltage's signed average is zero, but its RMS value is $10/\sqrt2\,\mathrm V
 (trig-small-angle)=
 ## Small-angle approximations
 
+On a unit circle, the arc length is the angle in radians. Near the horizontal axis, a short arc is nearly vertical, so its length is close to the magnitude of its vertical projection. The agreement deteriorates as the arc bends farther away from the vertical.
+
 For an angle $\theta$ measured in **radians**, near zero,
 
 $$
@@ -302,44 +332,194 @@ Using $5$ instead of $\pi/36$ in $L\theta$ would be a unit-conversion error, not
 
 ## Practice problems
 
-:::{admonition} Exercises
-:class: exercise
+::::{admonition} Practice problem 1 — Force components
+:class: exercise practice
 
-1. A $16\,\mathrm N$ force points $210^\circ$ counterclockwise from positive $x$. Find its components.
-2. A displacement has components $(-3,4)\,\mathrm m$. Find magnitude and direction measured counterclockwise from positive $x$, to the nearest degree.
-3. A ship travels $10\,\mathrm{km}$ at bearing $30^\circ$ east of north. Find the east and north components.
-4. Two sides of a triangle are $8$ and $12$ with included angle $120^\circ$. Find the opposite side.
-5. A triangle has sides $b=6$, $c=10$ and included angle $A=30^\circ$. Find its area.
-6. Rotate $(2,-1)$ actively through $\pi/2$. Find the new coordinates in the original axes.
-7. Instead rotate the axes through $\pi/2$, holding $(2,-1)$ fixed. Find the new coordinates.
-8. For an incline of $30^\circ$, express the gravitational components along uphill and outward normal in terms of $mg$.
-9. An ideal projectile with speed $v_0$ launches at $20^\circ$. What other angle in $(0,90^\circ)$ gives the same range?
-10. Combine $-5\cos\theta+5\sin\theta$ into a cosine with positive amplitude in the form $R\cos(\theta-\delta)$.
-11. Two equal-amplitude sinusoids have phase difference $2\pi/3$. What is the resultant amplitude in terms of the individual amplitude $A>0$?
-12. Two equal-amplitude tones have frequencies $398\,\mathrm{Hz}$ and $402\,\mathrm{Hz}$. Find the carrier and beat frequencies, and the beat period.
-13. A sinusoidal current has peak magnitude $6\,\mathrm A$. What is its RMS value?
-14. Find the whole-period mean square of $q(t)=3+4\cos\omega t$, with nonzero $\omega$.
-15. For $\theta=0.20\,\mathrm{rad}$, find the absolute error of approximating $\sin\theta$ by $\theta$.
-16. A ray reaching a screen at distance $3\,\mathrm m$ has a small angle of $2^\circ$. Find the approximate displacement from the optical axis.
-:::
+A $16\,\mathrm N$ force points $210^\circ$ counterclockwise from positive $x$. Find its components.
 
-```{dropdown} Answers and selected solutions
+```{dropdown} Solution
 :class-container: etamu-dropdown
 
-1. $(-8\sqrt3,-8)\,\mathrm N$.
-2. $5\,\mathrm m$, $\theta\approx127^\circ$ (quadrant II).
-3. East $5\,\mathrm{km}$; north $5\sqrt3\,\mathrm{km}$.
-4. $\sqrt{8^2+12^2-2(8)(12)\cos120^\circ}=\sqrt{304}=4\sqrt{19}$.
-5. $\tfrac12(6)(10)\sin30^\circ=15$ square units.
-6. $(1,2)$.
-7. $(-1,-2)$.
-8. $F_{x'}=-mg/2$, $F_{y'}=-\sqrt3mg/2$.
-9. $70^\circ$.
-10. $R=5\sqrt2$, $\delta=3\pi/4$.
-11. $2A|\cos(\pi/3)|=A$.
-12. $\bar f=400\,\mathrm{Hz}$, $f_b=4\,\mathrm{Hz}$, $T_b=0.25\,\mathrm s$.
-13. $6/\sqrt2=3\sqrt2\,\mathrm A$.
-14. $3^2+4^2/2=17$ (in squared units of $q$).
-15. $|0.20-\sin0.20|\approx0.001331$.
-16. $y\approx(3\,\mathrm m)(2\pi/180)\approx0.105\,\mathrm m$.
+The force points into quadrant III with reference angle $30^\circ$, so both components are negative. Multiply the magnitude by $(-\sqrt3/2,-1/2)$ to get $(F_x,F_y)=(-8\sqrt3,-8)\,\mathrm N$.
 ```
+::::
+
+::::{admonition} Practice problem 2 — Recovering a direction
+:class: exercise practice
+
+A displacement has components $(-3,4)\,\mathrm m$. Find magnitude and direction measured counterclockwise from positive $x$, to the nearest degree.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+The magnitude is $\sqrt{(-3)^2+4^2}\,\mathrm m=5\,\mathrm m$. The vector points left and up. Subtract the reference angle from a half turn to get $180^\circ-\arctan(4/3)\approx127^\circ$.
+```
+::::
+
+::::{admonition} Practice problem 3 — A bearing from north
+:class: exercise practice
+
+A ship travels $10\,\mathrm{km}$ at bearing $30^\circ$ east of north. Find the east and north components.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+The angle starts at the north axis, so north is the adjacent leg. East is $(10\,\mathrm{km})\sin30^\circ=5\,\mathrm{km}$ and north is $(10\,\mathrm{km})\cos30^\circ=5\sqrt3\,\mathrm{km}$.
+```
+::::
+
+::::{admonition} Practice problem 4 — An obtuse triangle
+:class: exercise practice
+
+Two sides of a triangle are $8$ and $12$ with included angle $120^\circ$. Find the opposite side.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Two sides and their included angle call for the cosine law. Since $\cos120^\circ=-1/2$, the opposite side satisfies $a^2=8^2+12^2+96=304$. Take the positive length $a=4\sqrt{19}$.
+```
+::::
+
+::::{admonition} Practice problem 5 — Height and area
+:class: exercise practice
+
+A triangle has sides $b=6$, $c=10$ and included angle $A=30^\circ$. Find its area.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Choose $c=10$ as the base. The perpendicular height is $b\sin A=6/2=3$. Half the base times the height gives $15$ square units.
+```
+::::
+
+::::{admonition} Practice problem 6 — Turning the point
+:class: exercise practice
+
+Rotate $(2,-1)$ actively through $\pi/2$. Find the new coordinates in the original axes.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+A counterclockwise quarter turn sends the positive horizontal direction up and the positive vertical direction left. Thus $(x,y)$ becomes $(-y,x)$, taking $(2,-1)$ to $(1,2)$.
+```
+::::
+
+::::{admonition} Practice problem 7 — Turning the axes
+:class: exercise practice
+
+Instead rotate the axes through $\pi/2$, holding $(2,-1)$ fixed. Find the new coordinates.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+The new horizontal axis points up, and the new vertical axis points left. Project the fixed point onto these axes to obtain $(y,-x)=(-1,-2)$. This reverses the sign of the angle used for the active rotation.
+```
+::::
+
+::::{admonition} Practice problem 8 — Weight on a slope
+:class: exercise practice
+
+For an incline of $30^\circ$, express the gravitational components along uphill and outward normal in terms of $mg$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Weight points downhill and into the surface relative to the chosen axes. Its downhill magnitude is $mg\sin30^\circ$ and its inward magnitude is $mg\cos30^\circ$. Both chosen components are negative, giving $F_{x'}=-mg/2$ and $F_{y'}=-\sqrt3mg/2$.
+```
+::::
+
+::::{admonition} Practice problem 9 — Equal ranges
+:class: exercise practice
+
+An ideal projectile with speed $v_0$ launches at $20^\circ$. What other angle in $(0,90^\circ)$ gives the same range?
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+At equal launch and landing heights the range is proportional to $\sin(2\theta)$. The supplementary angle to $40^\circ$ is $140^\circ$ and has the same sine. Divide by two to obtain $70^\circ$.
+```
+::::
+
+::::{admonition} Practice problem 10 — Quadrant of a phase
+:class: exercise practice
+
+Combine $-5\cos\theta+5\sin\theta$ into a cosine with positive amplitude in the form $R\cos(\theta-\delta)$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Expanding the shifted cosine gives $R\cos\delta=-5$ and $R\sin\delta=5$. The length of this coefficient pair is $5\sqrt2$ and its direction is in quadrant II. The result is $5\sqrt2\cos(\theta-3\pi/4)$.
+```
+::::
+
+::::{admonition} Practice problem 11 — Partial cancellation
+:class: exercise practice
+
+Two equal-amplitude sinusoids have phase difference $2\pi/3$. What is the resultant amplitude in terms of the individual amplitude $A>0$?
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Two equal contributions combine with amplitude $2A|\cos(\Delta\phi/2)|$. The half-difference is $\pi/3$, so the resultant amplitude is $2A(1/2)=A$.
+```
+::::
+
+::::{admonition} Practice problem 12 — Beats between nearby tones
+:class: exercise practice
+
+Two equal-amplitude tones have frequencies $398\,\mathrm{Hz}$ and $402\,\mathrm{Hz}$. Find the carrier and beat frequencies, and the beat period.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Average the frequencies to obtain the carrier, $400\,\mathrm{Hz}$. The beat frequency is the absolute difference, $4\,\mathrm{Hz}$, since both signs of the envelope produce loud peaks. Their spacing is $1/(4\,\mathrm{Hz})=0.25\,\mathrm s$.
+```
+::::
+
+::::{admonition} Practice problem 13 — Effective current
+:class: exercise practice
+
+A sinusoidal current has peak magnitude $6\,\mathrm A$. What is its RMS value?
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Over a cycle the mean of the squared sine is $1/2$. The mean square current is therefore $36\,\mathrm{A^2}/2=18\,\mathrm{A^2}$. Taking its positive square root gives $3\sqrt2\,\mathrm A$.
+```
+::::
+
+::::{admonition} Practice problem 14 — An oscillation with an offset
+:class: exercise practice
+
+Find the whole-period mean square of $q(t)=3+4\cos\omega t$, with nonzero $\omega$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Expand the square to get $9+24\cos\omega t+16\cos^2\omega t$. Over a period the middle term averages to zero and the last averages to eight. The mean square is $17$ in squared units of $q$.
+```
+::::
+
+::::{admonition} Practice problem 15 — Checking an approximation
+:class: exercise practice
+
+For $\theta=0.20\,\mathrm{rad}$, find the absolute error of approximating $\sin\theta$ by $\theta$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Evaluate the sine in radians before rounding. Since $\sin(0.20)\approx0.19866933$, the absolute difference $|0.20-\sin(0.20)|$ is about $0.001331$. Here the linear approximation is slightly high.
+```
+::::
+
+::::{admonition} Practice problem 16 — A spot on a screen
+:class: exercise practice
+
+A ray reaching a screen at distance $3\,\mathrm m$ has a small angle of $2^\circ$. Find the approximate displacement from the optical axis.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+The right triangle gives $y=L\tan\theta$. Convert the angle to $\pi/90$ radians before using $\tan\theta\approx\theta$. The displacement is approximately $(3\,\mathrm m)(\pi/90)\approx0.105\,\mathrm m$.
+```
+::::

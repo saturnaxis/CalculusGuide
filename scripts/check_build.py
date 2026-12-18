@@ -49,7 +49,23 @@ def main():
     for label in ("reciprocal","pythagorean","symmetry","cofunction","addition","double","power","half","products","sums","harmonics","tangent-half","derivations","practice"):
         anchor = "trig-id-" + label
         assert article.find(id=anchor), f"Missing canonical identity reference: {anchor}"
-        assert article.find("a", href="#" + anchor), f"Missing formula index link: {anchor}"
+        section = article.find(id=anchor).find_parent("section")
+        assert identities.select_one(f'.toc-entry a[href="#{section["id"]}"]'), anchor
+    assert not article.select_one("#formula-index")
+    for name, count in {"functions":10, "trigonometric-functions":13,
+                        "trigonometric-identities":18, "trigonometric-applications":16}.items():
+        path = base / "Preamble/Foundations" / (name + ".html")
+        content = BeautifulSoup(path.read_text(encoding="utf-8"), "html.parser")
+        boxes = content.select("article .exercise.practice")
+        assert len(boxes) == count, name
+        for i, box in enumerate(boxes, 1):
+            assert box.select_one(".admonition-title").get_text().startswith(f"Practice problem {i} —")
+            solution, = box.select("details.etamu-dropdown")
+            assert not solution.has_attr("open") and solution.summary.get_text(strip=True) == "Solution"
+            assert solution.select_one(".sd-summary-content p").get_text(strip=True)
+        assert len(content.select("article figure img")) >= 2, name
+        if name == "trigonometric-functions":
+            assert len(content.select("article .amsmath")) >= 2
     # Standalone iframe scripts and styles must not leak into ordinary pages.
     for page in base.rglob("*.html"):
         if "_static" in page.relative_to(base).parts or "_downloads" in page.relative_to(base).parts:

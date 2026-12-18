@@ -44,3 +44,26 @@ html[data-theme="dark"] figure figcaption, html[data-theme="dark"] figure figcap
 @media (prefers-reduced-motion: reduce) {
   details.sd-dropdown.etamu-dropdown[open] > div.sd-summary-content { animation: none; }
 }
+
+/* Keep the theme's bell glyph and contrast it against each title bar. */
+.bd-content .admonition:is(.example,.definition,.theorem,.interactive,.watch-video,.animation) > .admonition-title::after {
+  color:var(--etamu-gold) !important;
+}
+.bd-content .admonition:is(.exercise,.formula) > .admonition-title,
+.bd-content .admonition:is(.exercise,.formula) > .admonition-title::after {
+  color:var(--etamu-blue) !important;
+}
+.bd-content .admonition.practice {margin-block:1.4rem; break-inside:avoid;}
+.bd-content .practice > details.etamu-dropdown {margin: .85rem 0 0 !important; width:100%; box-shadow:none;}
+.bd-content .practice > details.etamu-dropdown > summary.sd-summary-title {padding:.45rem .8rem !important; font-size:.96rem !important;}
+.bd-content .practice summary:focus-visible {outline:3px solid white;outline-offset:-3px;}
+@media(max-width:540px){
+ .bd-content .practice .sd-card-body {padding:.65rem;}
+ .bd-content .amsmath {font-size:.88em;}
+}
+.bd-content .admonition:is(.exercise,.formula,.example,.definition,.theorem,.interactive,.watch-video,.animation) > .admonition-title::after {
+  filter:none !important; opacity:1; text-shadow:none !important;
+}
+/* These unreferenced lookup grids use align with notag. Suppress Sphinx's
+   separate block counter without affecting numbered derivations elsewhere. */
+#trigonometric-functions .amsmath > .eqno {display:none;}

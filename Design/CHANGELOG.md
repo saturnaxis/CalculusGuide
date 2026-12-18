@@ -2,6 +2,13 @@
 
 Newest release first. Every minor and milestone version receives a concise titled entry; chapter-transition milestones also receive a development narrative entry. Version format: X.Y.ZZ (two-digit minor).
 
+## 0.0.06 — Functions and trigonometry revision (2026-12-18)
+
+- Expanded explanations and added eight reproducible diagrams across four Foundations sections. Grouped trigonometric relations in align grids.
+- Preserved the 57 prompts and their order. Each has an individual problem box and a collapsed worked solution.
+- Removed the duplicate formula index, retained stable labels and added navigation and exercise checks. Improved bell contrast in the guide stylesheet.
+- Updated authoring conventions and rescheduled modeling for 0.0.09. See VERIFICATION.md for local checks.
+
 ## 0.0.05 — Additional mathematical tools and root-level book (2026-12-18)
 
 - Move _config.yml, _toc.yml, public pages, _static, _extras and media from book/ to repository root. Build with jupyter-book build .; Pages serves _build/html. Existing public URLs are unchanged.

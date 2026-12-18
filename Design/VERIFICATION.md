@@ -80,3 +80,12 @@ Date: 2026-12-18.
 | Limitations | MathJax was served locally at the same version (3.2.2) in place of the production CDN URL; production CDN delivery and offline packaging not verified. GitHub-hosted workflow, Pages deployment, and release creation not executed. No new video or Manim scene added in this reference-content release. |
 
 Next: 0.0.06 modeling, approximation, and remaining reference material; comprehensive Foundations audit before advancing to 0.1.00. No milestone narrative entry or GitHub release created.
+
+# Verification — 0.0.06
+
+2026-12-18. Minor editorial release based on the flat 0.0.05 source. All 57 original prompts were matched against the baseline across Functions (10), Trigonometric functions (13), Identities (18) and Applications (16). Solutions were reviewed for the mathematical method and result. Other Foundations problem sets await the next two revisions.
+
+- Strict root build and HTML checks passed for 19 TOC entries and 29 built HTML files, including standalone interactives. Canonical labels and the corresponding native Contents links are checked for all twelve identity families, derivations and practice. All eleven Python tests and five Node test scripts passed.
+- Eight Matplotlib illustrations generated and reviewed. Four AMS align grids in Trigonometric functions. Inherited custom.css and the student README are unchanged.
+- Headless Chromium using locally served build resources at 390×844, 820×1180 and 1440×900 in light and dark themes. Tested independent opening and closing of every new solution, checked for MathJax errors and page overflow, inspected representative phone views and checked the computed colors of the title bell glyphs. The browser test substituted local MathJax 3.2.2 for its CDN URL.
+- No live CDN, GitHub deployment or milestone release was exercised. No new external media.
