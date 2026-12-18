@@ -13,7 +13,7 @@ def main():
     if is_milestone(version):
         title, _ = milestone_notes(version)
         print(f"Milestone metadata valid: {title}")
-    book = ROOT / "book"
+    book = ROOT
     toc = yaml.safe_load((book / "_toc.yml").read_text(encoding="utf-8"))
     parts = toc["parts"]
     assert parts[0]["caption"] == "Preamble" and parts[0]["numbered"] is False
@@ -36,11 +36,14 @@ def main():
     visit(toc)
     if int(version.split(".")[1]) < 2:
         assert "Chapter02/derivatives" not in seen, "Chapter 2 draft must remain unpublished"
-    for page in ("index", "numbers", "algebra", "equations", "functions", "polynomials-rationals", 'exponentials-logarithms', 'trigonometric-functions', 'trigonometric-identities', 'trigonometric-applications', 'analytic-geometry'):
+    for page in ("index", "numbers", "algebra", "equations", "functions", "polynomials-rationals", 'exponentials-logarithms', 'trigonometric-functions', 'trigonometric-identities', 'trigonometric-applications', 'analytic-geometry', 'coordinate-systems', 'vectors', 'complex-numbers', 'sums-products'):
         assert f"Preamble/Foundations/{page}" in seen, f"Missing Foundations page: {page}"
-    for name in ("custom.css", "calculus.css", "figures.css", "media.css", "frame-size.js", "interactives/interactive.css", "interactives/measure-frame.js", "calculus-icon.svg", "interactives/secant-tangent.html", "interactives/secant-tangent.js", "interactives/function-transform.html", "interactives/function-transform.js", "interactives/function-transform.css", "figures/polynomial-rational.png", 'interactives/unit-circle.html', 'interactives/sinusoid.html', 'interactives/beats.html', 'interactives/trigonometry.js', 'interactives/trigonometry.css', 'figures/exp-log.png', 'figures/trig-six-functions.png', 'figures/trig-rotations.png', 'figures/conic-sections.png'):
+    for name in ("custom.css", "calculus.css", "figures.css", "media.css", "frame-size.js", "interactives/interactive.css", "interactives/measure-frame.js", "calculus-icon.svg", "interactives/secant-tangent.html", "interactives/secant-tangent.js", "interactives/function-transform.html", "interactives/function-transform.js", "interactives/function-transform.css", "figures/polynomial-rational.png", 'interactives/unit-circle.html', 'interactives/sinusoid.html', 'interactives/beats.html', 'interactives/trigonometry.js', 'interactives/trigonometry.css', 'figures/exp-log.png', 'figures/trig-six-functions.png', 'figures/trig-rotations.png', 'figures/conic-sections.png', 'interactives/vector-addition.html', 'interactives/complex-product.html', 'interactives/algebra-planes.js', 'interactives/algebra-planes.css'):
         assert ((book / "_extras" / "_static" if name.startswith("interactives/") else book / "_static") / name).is_file(), f"Missing static asset: {name}"
-    assert not any(p.suffix.lower() == ".pdf" for p in book.rglob("*.pdf")), "Do not bundle reference PDFs in the book"
+    content_dirs = [book / name for name in ("Preamble", "_static", "_extras", "media")]
+    content_dirs.extend(p for p in book.glob("Chapter*") if p.is_dir())
+    assert not any(p.is_file() and p.suffix.lower() == ".pdf"
+                   for directory in content_dirs for p in directory.rglob("*")), "Do not bundle reference PDFs in the book"
     print(f"Repository metadata valid: {version}; {len(seen)} TOC pages.")
 
 if __name__ == "__main__":

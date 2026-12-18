@@ -1,5 +1,5 @@
 const assert=require("node:assert/strict");
-const {evaluate,mapPoint}=require("../book/_extras/_static/interactives/function-transform.js");
+const {evaluate,mapPoint}=require("../_extras/_static/interactives/function-transform.js");
 const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-10,`${a} != ${b}`);
 near(evaluate("square",1,-1,2,1,3),3);
 near(evaluate("square",2,-1,2,1,3),-1);

@@ -31,4 +31,4 @@ Differentiate $x^3+2x$.
 $3x^2+2$.
 ```
 
-See [the derivative](../book/Chapter02/derivatives.md) for a responsive interactive and supplementary video.
+See [the derivative](../Chapter02/derivatives.md) for a responsive interactive and supplementary video.

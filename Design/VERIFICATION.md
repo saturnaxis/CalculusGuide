@@ -64,3 +64,19 @@ Next: 0.0.05 (coordinates and vector algebra, complex numbers and Euler form con
 ## 0.0.04 archive layout correction (2026-12-18)
 
 User-requested packaging correction only; VERSION remains 0.0.04. The custom packager places repository files directly at the ZIP root, including hidden .github/ workflows and .gitignore, excluding generated products and prior archives. Python packager regression test passed (seven total unittest methods); all prior Node tests passed. Extracted a source ZIP into an arbitrarily named checkout, verified repository metadata and version from its parent directory, ran all Python tests there, performed a strict clean Jupyter Book build, and verified all 23 HTML pages/interactive resources using the root-anchored build checker from outside the checkout. Workflow YAML parses. Future milestone release jobs attach a custom flat source ZIP; actual remote GitHub deployment/release was not executed. Book content, style and original media are unchanged.
+
+# Verification — 0.0.05
+
+Date: 2026-12-18.
+
+| Check | Result |
+|---|---|
+| Repository and archive layout | Migrated all book content to the repo root. Candidate archive extracted into an arbitrarily named temporary checkout; ran repository checker and tests from outside that directory, then performed a clean root-level strict build. Required files, hidden CI files and all assets are present without a parent wrapper; stale book/, build products, cache files, PDFs and archives excluded. See MIGRATION-0.0.05.md for existing checkouts. |
+| Version and content | VERSION and newest changelog match 0.0.05. Four new Foundations sections, 54 new practice problems and corresponding answers (176 cumulative; 14 authored sections plus landing page). Nineteen public TOC pages; Preamble and Reference remain unnumbered; prototype remains unpublished. |
+| Mathematics | Manual review and independent Python numerical checks of coordinate transformations and conventions, vectors, complex numbers, Euler form, geometric sums and binomial expansion. Eleven Python unittest methods pass, including release and packager checks. |
+| Interactive tests | Original vector addition and complex multiplication models pass 83,521 vector combinations and 50,625 complex products, plus zero and invalid input checks. All previous Node regression tests pass; new JS syntax checks pass. |
+| Build | Jupyter Book 1.0.4.post1 / Sphinx 7.4.7 strict clean build from repository root passed, including from the extracted candidate archive. Post-build checker confirmed relative resources on 29 built HTML pages/standalone interactive files. Workflow and book YAML parse. Original PHYS 2425 custom.css remains byte-identical. |
+| Browser | Headless Chromium at 1440×900, 820×1180, 390×844: all four new sections loaded, 438 math nodes per viewport typeset, no uncaught page errors or horizontal overflow in tested layouts; vector and complex control changes, reset, zero cases, auto-fit and theme checks passed. Representative screenshots reviewed. |
+| Limitations | MathJax was served locally at the same version (3.2.2) in place of the production CDN URL; production CDN delivery and offline packaging not verified. GitHub-hosted workflow, Pages deployment, and release creation not executed. No new video or Manim scene added in this reference-content release. |
+
+Next: 0.0.06 modeling, approximation, and remaining reference material; comprehensive Foundations audit before advancing to 0.1.00. No milestone narrative entry or GitHub release created.

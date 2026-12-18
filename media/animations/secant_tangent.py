@@ -1,5 +1,5 @@
 """Original Manim scene (optional production source, not built by Jupyter Book).
-Run from repository root: manim -qm --media_dir manim_media book/media/animations/secant_tangent.py SecantTangent
+Run from repository root: manim -qm --media_dir manim_media media/animations/secant_tangent.py SecantTangent
 """
 from manim import *
 

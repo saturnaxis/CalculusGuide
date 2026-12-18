@@ -9,11 +9,11 @@ REQUIRED = {
     "README.md", "VERSION", "LICENSE.md", "requirements.txt",
     ".gitignore", ".github/workflows/ci.yml",
     "Design/CHANGELOG.md", "Design/RELEASE_PROTOCOL.md",
-    "book/_config.yml", "book/_toc.yml", "scripts/check_repo.py",
+    "_config.yml", "_toc.yml", "home.md", "scripts/check_repo.py",
 }
 EXCLUDED_DIRS = {
     ".git", ".venv", ".codex", ".pytest_cache", "__pycache__",
-    ".ipynb_checkpoints", "_build", "dist", "manim_media",
+    ".ipynb_checkpoints", "_build", "dist", "manim_media", "book",
 }
 EXCLUDED_NAMES = {".env", ".DS_Store", "Thumbs.db"}
 

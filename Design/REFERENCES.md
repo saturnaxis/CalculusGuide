@@ -19,8 +19,8 @@
 
 | Asset | Author/source | License / status |
 |---|---|---|
-| book/_static/custom.css | Billy Quarles, IntroPhysics commit 30fb18b3bbdafc4510046008706cc67171fefcd4 | Original upstream file, CC BY 4.0; retained byte-for-byte |
-| book/_static/calculus.css, calculus-icon.svg | Original for Calculus Guide | CC BY 4.0; icon provisional |
+| _static/custom.css | Billy Quarles, IntroPhysics commit 30fb18b3bbdafc4510046008706cc67171fefcd4 | Original upstream file, CC BY 4.0; retained byte-for-byte |
+| _static/calculus.css, calculus-icon.svg | Original for Calculus Guide | CC BY 4.0; icon provisional |
 | Polynomial/rational graph (PNG and Matplotlib source) | Original for Calculus Guide | CC BY 4.0 |
 | Exponential/logarithm, six trig functions, rotations, conic section figures (PNG and Matplotlib source) | Original for Calculus Guide | CC BY 4.0 |
 | Unit-circle, sinusoid, and beats interactives (HTML/shared CSS/JS) | Original for Calculus Guide | CC BY 4.0 |
@@ -30,3 +30,5 @@
 | Jupyter Book, Sphinx Book Theme and dependencies | Upstream packages | Retain upstream licenses; installed rather than vendored |
 
 Maintain item-specific attributions (title, author, source, license, changes if any). No proprietary book PDFs, downloaded videos, or unreviewed third-party images in source or published output. Link to accessible source where possible.
+
+Vector addition and complex multiplication interactives (HTML/shared CSS/JS): original for Calculus Guide, CC BY 4.0.

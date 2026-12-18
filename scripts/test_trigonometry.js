@@ -1,6 +1,6 @@
 "use strict";
 const assert=require("node:assert/strict");
-const {circleValues,radText,sinusoid,sinusoidStats,beats}=require("../book/_extras/_static/interactives/trigonometry.js");
+const {circleValues,radText,sinusoid,sinusoidStats,beats}=require("../_extras/_static/interactives/trigonometry.js");
 const near=(a,b,tol=1e-10)=>assert.ok(Number.isFinite(a)&&Math.abs(a-b)<tol,`${a} != ${b}`);
 let angleCases=0,sinusoidCases=0,beatCases=0;
 for(let deg=-360;deg<=360;deg+=5){

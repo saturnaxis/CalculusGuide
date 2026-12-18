@@ -2,9 +2,9 @@
 
 ## Inherited presentation
 
-Baseline: [PHYS 2425 IntroPhysics](https://github.com/saturnaxis/IntroPhysics), classic Jupyter Book 1 / Sphinx Book Theme. The inherited stylesheet is `book/_static/custom.css`; preserve it as upstream. Source: `_static/custom.css` at repository commit 30fb18b3bbdafc4510046008706cc67171fefcd4 (snapshot accessed 2026-12-18). Upstream color tokens ETAMU blue #0033A0, gold #F2A900. It defines the exercise, ETAMU dropdown, numeric table, figure/caption, and responsive video patterns.
+Baseline: [PHYS 2425 IntroPhysics](https://github.com/saturnaxis/IntroPhysics), classic Jupyter Book 1 / Sphinx Book Theme. The inherited stylesheet is `_static/custom.css`; preserve it as upstream. Source: `_static/custom.css` at repository commit 30fb18b3bbdafc4510046008706cc67171fefcd4 (snapshot accessed 2026-12-18). Upstream color tokens ETAMU blue #0033A0, gold #F2A900. It defines the exercise, ETAMU dropdown, numeric table, figure/caption, and responsive video patterns.
 
-Put extensions/overrides in `book/_static/calculus.css`. No institution analytics ID, PHYS 2425 icon, personal TTS assets, or course-only functionality is inherited. This book adopts the same visual language, not its course exercise workflow. Jupyter Book 2 is not a drop-in upgrade.
+Put extensions/overrides in `_static/calculus.css`. No institution analytics ID, PHYS 2425 icon, personal TTS assets, or course-only functionality is inherited. This book adopts the same visual language, not its course exercise workflow. Jupyter Book 2 is not a drop-in upgrade.
 
 ## Markup
 
@@ -38,4 +38,4 @@ Start from SECTION_TEMPLATE.md. Verify references using the crosswalk, write ori
 
 Keep original PHYS 2425 custom.css unchanged. figures.css adds ModernPhysics-inspired wide/tall figures and SPOCK-inspired equation overflow and layout refinements. media.css separates teal interactive and purple video/animation callouts from blue/gold mathematics. Shared interactive.css is loaded only inside standalone frames. See STYLE_DEMO.md for a private presentation fixture; the unpublished derivative prototype demonstrates the original media pattern. The Foundations functions page demonstrates live responsive media.
 
-In 0.0.03 standalone interactive assets move to book/_extras/_static/interactives and are copied via html_extra_path. This retains their public URLs while preventing Jupyter Book from injecting iframe-specific CSS/JS into the main page.
+In 0.0.03 standalone interactive assets move to _extras/_static/interactives and are copied via html_extra_path. This retains their public URLs while preventing Jupyter Book from injecting iframe-specific CSS/JS into the main page.

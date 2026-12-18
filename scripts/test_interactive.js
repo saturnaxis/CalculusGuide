@@ -15,7 +15,7 @@ function element(){
 }
 const ids=Object.fromEntries(["graph","h","increment","sec","reset"].map(k=>[k,element()]));
 const document={getElementById:id=>ids[id],createElementNS:()=>element()};
-const code=fs.readFileSync(path.join(__dirname,"../book/_extras/_static/interactives/secant-tangent.js"),"utf8");
+const code=fs.readFileSync(path.join(__dirname,"../_extras/_static/interactives/secant-tangent.js"),"utf8");
 vm.runInNewContext(code,{document});
 assert.equal(ids.sec.textContent,"3.00");
 for(const [h,expected] of [[-1.5,"0.50"],[-0.5,"1.50"],[-0.05,"1.95"],[0,"undefined"],[0.05,"2.05"],[1.5,"3.50"]]){

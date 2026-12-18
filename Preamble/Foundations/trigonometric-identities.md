@@ -350,6 +350,8 @@ $$
 
 The first two formulas follow by substituting $\sin(\theta/2)=u\cos(\theta/2)$ into the double-angle formulas and using $\cos^2(\theta/2)=1/(1+u^2)$. The substitution excludes $\theta=(2n+1)\pi$; it turns trigonometric expressions into rational expressions and will be useful in integration techniques.
 
+Euler form provides another derivation of angle-addition and product-to-sum identities; see {ref}`euler-form`.
+
 (trig-id-derivations)=
 ## Selected derivations
 

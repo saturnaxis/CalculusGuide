@@ -100,3 +100,7 @@ Foundations 0.0.03 now provides stable reference pages for numbers/notation (uni
 | Analytic geometry | PHYS 2425 trajectory shapes and gravitation; PHYS 333 reflector geometry; orbital geometry for later physics/astronomy |
 
 These are algebraic previews: formal averaging/integration, calculus-based approximations, vector operations and dynamics remain in their corresponding chapters.
+
+## Added Foundations links in 0.0.05
+
+Coordinate conversions support mechanics, radial electric fields, orbit geometry and atomic coordinates. Vector components, dot and cross products support PHYS 2425 displacement/work/torque and PHYS 2426 force/field geometry. Complex Euler form and phasors support PHYS 333 waves and PHYS 321 quantum amplitudes; real phasor conventions are distinct from complex quantum amplitudes. Finite sum/product notation supports discrete systems, center of mass, numerical work estimates and the eventual integration and series chapters.

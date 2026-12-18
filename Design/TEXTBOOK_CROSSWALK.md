@@ -52,3 +52,14 @@ These are topic locators, not reproduced text. OpenStax V1 chapter 1 and Appendi
 | Analytic geometry | V1 Ch. 1 functions and graph transformations; V2 Ch. 7 conic sections | trajectories, reflectors, and orbital geometry (2425, 333) |
 
 Author decision: expand the Preamble trigonometry into three pages, including a canonical, directly linkable formula reference and separate physics applications. Treat the above as topic locators rather than verbatim reproduction or edition-specific page numbers. In 0.0.05, connect Euler form and complex arithmetic back to the identities/phase treatment; defer formal series and calculus of trig/exp/log to their numbered chapters.
+
+## Foundations section-level scope, 0.0.05
+
+| Guide section | Topic locator | Physics uses |
+|---|---|---|
+| Coordinate systems | OpenStax V2 parametric/polar coordinates; V3 spatial coordinates | radial fields, orbit geometry, symmetry |
+| Vector algebra | OpenStax V3 vectors and geometry; Larson vectors/spatial geometry | displacement, force, work, torque, magnetic force |
+| Complex numbers and Euler form | Algebraic bridge to V2 power series and V1 trig; physics supplement | phase, AC signals, quantum amplitudes |
+| Finite sums and products | OpenStax V1 integration sums and V2 sequences/series (finite algebra preview) | discrete center of mass, work, samples |
+
+Topical locators only; formal limits, integration, series and spatial vector calculus are deferred to the numbered chapters. Physics spherical convention is explicitly defined; do not assume other texts use the same angle notation.

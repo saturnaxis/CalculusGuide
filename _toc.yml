@@ -18,6 +18,10 @@ parts:
           - file: Preamble/Foundations/trigonometric-identities
           - file: Preamble/Foundations/trigonometric-applications
           - file: Preamble/Foundations/analytic-geometry
+          - file: Preamble/Foundations/coordinate-systems
+          - file: Preamble/Foundations/vectors
+          - file: Preamble/Foundations/complex-numbers
+          - file: Preamble/Foundations/sums-products
   - caption: Reference
     numbered: false
     chapters:

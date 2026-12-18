@@ -3,7 +3,7 @@ const vm = require('node:vm');
 const fs = require('node:fs');
 let listener;
 const source = {}, frame = {contentWindow:source,style:{}};
-vm.runInNewContext(fs.readFileSync('book/_static/frame-size.js','utf8'),{window:{addEventListener:(_,fn)=>listener=fn},location:{origin:'https://example.org'},document:{querySelectorAll:()=>[frame]}});
+vm.runInNewContext(fs.readFileSync(require('path').join(__dirname,'../_static/frame-size.js'),'utf8'),{window:{addEventListener:(_,fn)=>listener=fn},location:{origin:'https://example.org'},document:{querySelectorAll:()=>[frame]}});
 const send=(height,origin='https://example.org',sender=source)=>listener({origin,source:sender,data:{type:'calculus-frame-height',height}});
 send(320); assert.equal(frame.style.height,'324px');
 send(400,'https://other.org'); send(400,'https://example.org',{}); send(Infinity); send(-1); send(10001); assert.equal(frame.style.height,'324px');

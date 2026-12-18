@@ -2,6 +2,14 @@
 
 Newest release first. Every minor and milestone version receives a concise titled entry; chapter-transition milestones also receive a development narrative entry. Version format: X.Y.ZZ (two-digit minor).
 
+## 0.0.05 — Additional mathematical tools and root-level book (2026-12-18)
+
+- Move _config.yml, _toc.yml, public pages, _static, _extras and media from book/ to repository root. Build with jupyter-book build .; Pages serves _build/html. Existing public URLs are unchanged.
+- Update CI, source packager, checks, tests, README local instructions, and development path references; add migration guidance for retiring the old book/ directory.
+- Add four Foundations sections on coordinate systems, vector algebra, complex numbers and Euler form, and finite sums/products; 54 new exercises with answers (176 cumulative).
+- Add isolated vector addition and complex multiplication interactives; link Euler form and trig identities; preserve original PHYS 2425 CSS.
+- Minor release only; see VERIFICATION.md. No GitHub deployment or remote release performed.
+
 ## 0.0.04 — Mathematical Foundations: transcendental functions and geometry (2026-12-18)
 
 - Added five reference pages: exponential/logarithmic functions, trigonometric functions, trigonometric identities, applications of trigonometry, and analytic geometry (75 exercises with answers; 122 cumulatively).

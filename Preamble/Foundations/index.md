@@ -3,7 +3,7 @@
 
 The algebra and geometry used by calculus are worth keeping close at hand. This part of the Preamble collects the definitions, identities, and methods needed to manipulate expressions and interpret functions in mathematics and physics. It is a reference rather than a prerequisite course: consult the relevant section whenever a calculation calls for it.
 
-The initial topics cover real numbers, algebra, equations, functions, and graphs. Exponentials, logarithms, trigonometry, and geometry extend the review to the mathematical language of physical models. For a formula lookup, go directly to the [trigonometric identities](trigonometric-identities.md) reference. Later topics will cover vectors, complex numbers, sums, and mathematical modeling as they become available.
+The initial topics cover real numbers, algebra, equations, functions, and graphs. Exponentials, logarithms, trigonometry, and geometry extend the review to the mathematical language of physical models. For a formula lookup, go directly to the [trigonometric identities](trigonometric-identities.md) reference. Coordinate systems, vectors, complex numbers and finite sums provide the algebra for spatial geometry, phase and discrete models.
 
 ## Contents
 
@@ -22,5 +22,12 @@ The initial topics cover real numbers, algebra, equations, functions, and graphs
 - [Trigonometric identities](trigonometric-identities.md)
 - [Applications of trigonometry](trigonometric-applications.md)
 - [Analytic geometry](analytic-geometry.md)
+
+### Additional mathematical tools
+
+- [Coordinate systems](coordinate-systems.md)
+- [Vector algebra](vectors.md)
+- [Complex numbers and Euler form](complex-numbers.md)
+- [Finite sums and products](sums-products.md)
 
 The [notation and conventions](../notation.md) page summarizes the symbols used throughout the book. The discussion here concentrates on finite algebraic operations; derivatives, limits, and integration will receive their own mathematical development.

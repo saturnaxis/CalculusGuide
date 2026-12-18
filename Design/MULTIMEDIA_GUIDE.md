@@ -6,7 +6,7 @@ Prefer static text/equations when sufficient. Use JS for adjustable parameters, 
 
 ## JavaScript interactives
 
-Store each interactive as `book/_extras/_static/interactives/<topic>.html` plus a local JS/CSS file as needed. Use vanilla JS or an explicitly justified, locally vendored and attributed library (no unnecessary CDN). Standalone iframes isolate interactive code from Sphinx and are safe for project Pages subpaths. Use a raw MyST block; adjust the relative path for nested pages (e.g., ../../_static/ from Preamble/Foundations):
+Store each interactive as `_extras/_static/interactives/<topic>.html` plus a local JS/CSS file as needed. Use vanilla JS or an explicitly justified, locally vendored and attributed library (no unnecessary CDN). Standalone iframes isolate interactive code from Sphinx and are safe for project Pages subpaths. Use a raw MyST block; adjust the relative path for nested pages (e.g., ../../_static/ from Preamble/Foundations):
 
 ````md
 ```{raw} html
@@ -19,7 +19,7 @@ Always state the governing equation, range/units, assumptions, and useful static
 
 ## Manim
 
-Source goes under `book/media/animations/` using descriptive filenames and isolated scenes. Render offline and inspect; ship final MP4 and poster in `book/_static/animations/` only. Default 720p/1080p depending on text legibility; choose meaningful pauses. Limit colors, use consistent axes and units, maintain equation legibility and labels. No exact copying of video artwork or animation choreography; produce independently. Provide a written equivalent or captions/transcript for narration. Use native video controls not autoplay:
+Source goes under `media/animations/` using descriptive filenames and isolated scenes. Render offline and inspect; ship final MP4 and poster in `_static/animations/` only. Default 720p/1080p depending on text legibility; choose meaningful pauses. Limit colors, use consistent axes and units, maintain equation legibility and labels. No exact copying of video artwork or animation choreography; produce independently. Provide a written equivalent or captions/transcript for narration. Use native video controls not autoplay:
 
 ````md
 ```{raw} html
@@ -30,7 +30,7 @@ Source goes under `book/media/animations/` using descriptive filenames and isola
 ```
 ````
 
-Render the starter scene from the repository root using `manim -qm --media_dir manim_media book/media/animations/secant_tangent.py SecantTangent` after installing requirements-media.txt and Manim's system prerequisites (including FFmpeg and LaTeX). The initial scene is source only until rendered and inspected.
+Render the starter scene from the repository root using `manim -qm --media_dir manim_media media/animations/secant_tangent.py SecantTangent` after installing requirements-media.txt and Manim's system prerequisites (including FFmpeg and LaTeX). The initial scene is source only until rendered and inspected.
 
 Include the track only if it exists; give a direct link or text equivalent. Keep media render environment optional and cache directory untracked. For very large media prefer an author-controlled host; keep stable links in book.
 
@@ -58,6 +58,6 @@ No PhET. Prefer local JavaScript; use oPhysics (https://ophysics.com/) when rele
 
 The Foundations function-transform interactive is the first live Preamble asset. It uses the shared CSS plus scoped additions, fixed axes, accessible native controls, formula and mapped-point text, and same-origin theme synchronization.
 
-Jupyter Book 1.x scans CSS/JS recursively under _static. To prevent styles and event handlers from leaking into the textbook page, store standalone frames under book/_extras/_static/interactives; html_extra_path copies them to the same public _static/interactives URL. Only book-global frame-size.js belongs under book/_static. Thebe is disabled because no kernel launch is required.
+Jupyter Book 1.x scans CSS/JS recursively under _static. To prevent styles and event handlers from leaking into the textbook page, store standalone frames under _extras/_static/interactives; html_extra_path copies them to the same public _static/interactives URL. Only book-global frame-size.js belongs under _static. Thebe is disabled because no kernel launch is required.
 
-In 0.0.04, the three trigonometric interactives share one standalone JS/CSS pair, with static text examples and formula references. Use the unit-circle singularity and equal-frequency beat cases as regression checks. Static mathematical figures have their reproducible Matplotlib source in book/media/figures/. No third-party animation/video is required in this release.
+In 0.0.04, the three trigonometric interactives share one standalone JS/CSS pair, with static text examples and formula references. Use the unit-circle singularity and equal-frequency beat cases as regression checks. Static mathematical figures have their reproducible Matplotlib source in media/figures/. No third-party animation/video is required in this release.

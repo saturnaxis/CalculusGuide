@@ -16,8 +16,8 @@ With Python 3.11 or 3.12, install the requirements and build the book:
 
 ```bash
 python -m pip install -r requirements.txt
-jupyter-book build book
-python -m http.server 8000 --directory book/_build/html
+jupyter-book build .
+python -m http.server 8000 --directory _build/html
 ```
 
 Open http://localhost:8000/home.html. Interactive figures run in the browser without a Python kernel. External videos require internet access.

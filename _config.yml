@@ -3,7 +3,7 @@ author: Billy Quarles
 copyright: "2026"
 logo: _static/calculus-icon.svg
 only_build_toc_files: true
-exclude_patterns: ["_build", "**/.ipynb_checkpoints", "media/**"]
+exclude_patterns: ["_build", "**/.ipynb_checkpoints", "media/**", "Design/**", "scripts/**", "README.md", "LICENSE.md", "book/**", ".github/**", ".venv/**", "dist/**", "manim_media/**"]
 execute:
   execute_notebooks: "off"
 parse:
@@ -16,7 +16,7 @@ parse:
     - deflist
 repository:
   url: https://github.com/saturnaxis/CalculusGuide
-  path_to_book: book
+  path_to_book: ""
   branch: main
 html:
   use_repository_button: true

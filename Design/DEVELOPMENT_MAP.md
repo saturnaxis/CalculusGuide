@@ -1,8 +1,8 @@
 # Development roadmap
 
-## Current release: 0.0.04 — Exponentials, trigonometry and analytic geometry
+## Current release: 0.0.05 — Coordinates, vectors, complex numbers and sums
 
-The Preamble is unnumbered. Ten reference sections now cover real numbers through algebra, functions, exponential/logarithmic functions, trigonometric functions, identities, applications, and analytic geometry. The trigonometric identities page is a canonical quick reference, with 12 linked formula families. Three new local JS interactives illustrate unit-circle projections, sinusoidal parameters, and beats. The derivative prototype remains in source, not public navigation.
+The Preamble remains unnumbered. Fourteen reference sections now cover real numbers through algebra, transcendental functions, geometry, coordinates, vectors, complex numbers and finite sums/products. Euler form links back to trigonometric identities. Six local JS interactives are available. The repository and Jupyter Book now share the same root; the derivative prototype remains unpublished.
 
 ## Foundations minor releases
 
@@ -12,7 +12,7 @@ The Preamble is unnumbered. Ten reference sections now cover real numbers throug
 | 0.0.02 | Unified style and multimedia foundation |
 | 0.0.03 | Preamble structure; five initial reference sections; version migration |
 | 0.0.04 | Exponential/logarithmic functions; trig functions, dedicated identities, applications; analytic geometry |
-| 0.0.05 | Coordinates/vectors, complex numbers (Euler form and trig connections), finite sums and products |
+| 0.0.05 | Root-level book migration; coordinates/vectors, complex numbers (Euler form and trig connections), finite sums and products |
 | 0.0.06 | Mathematical modeling, cumulative exercises/answers, fill gaps |
 | 0.0.07+ | Mathematical verification, browser/media and accessibility polish, repository audit |
 | 0.1.00 | Only after Preamble is verified complete; begin Chapter 1 and create new chat handoff |
