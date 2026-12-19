@@ -73,7 +73,7 @@ class PracticeChecks(unittest.TestCase):
                     self.assertTrue((ROOT / "_static/figures" / filename).is_file())
 
     def test_counts(self):
-        self.assertEqual(sum(count for count, _ in PRACTICE_PAGES.values()), 176)
+        self.assertEqual(sum(count for count, _ in PRACTICE_PAGES.values()), 202)
         with self.assertRaisesRegex(AssertionError, 'expected 1 practice problems'):
             self.check(box='')
 

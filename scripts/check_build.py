@@ -18,10 +18,15 @@ class Links(HTMLParser):
 
 # Expected practice and illustration inventory for all Foundations pages.
 PRACTICE_PAGES = {
+    'mathematical-modeling': (6, ()),
+    'dimensional-analysis': (6, ()),
+    'approximations': (6, ()),
+    'cumulative-practice': (8, ()),
+
     'algebra': (10, ('algebra-factoring-area.png', 'algebra-completing-square.png')),
     'analytic-geometry': (15, ('conic-sections.png',)),
-    'complex-numbers': (14, ()),
-    'coordinate-systems': (12, ()),
+    'complex-numbers': (14, ('complex-polar.png', 'complex-rotation.png')),
+    'coordinate-systems': (12, ('polar-coordinates.png', 'spatial-coordinates.png')),
     'equations': (10, ('equations-sign-chart.png', 'equations-line-intersection.png')),
     'exponentials-logarithms': (13, ('exp-log.png',)),
     'functions': (10, ('composition-paths.png', 'inverse-reflection.png')),
@@ -31,7 +36,7 @@ PRACTICE_PAGES = {
     'trigonometric-applications': (16, ('outside-altitude.png', 'trig-rotations.png', 'phase-sum.png')),
     'trigonometric-functions': (13, ('one-radian.png', 'unit-projections.png', 'trig-six-functions.png')),
     'trigonometric-identities': (18, ('angle-reflection.png', 'complements.png')),
-    'vectors': (14, ()),
+    'vectors': (14, ('vector-components.png', 'vector-projection.png', 'vector-cross-product.png')),
 }
 
 

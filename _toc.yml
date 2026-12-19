@@ -22,6 +22,10 @@ parts:
           - file: Preamble/Foundations/vectors
           - file: Preamble/Foundations/complex-numbers
           - file: Preamble/Foundations/sums-products
+          - file: Preamble/Foundations/mathematical-modeling
+          - file: Preamble/Foundations/dimensional-analysis
+          - file: Preamble/Foundations/approximations
+          - file: Preamble/Foundations/cumulative-practice
   - caption: Reference
     numbered: false
     chapters:

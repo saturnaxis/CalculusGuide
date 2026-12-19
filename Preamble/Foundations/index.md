@@ -30,4 +30,11 @@ The initial topics cover real numbers, algebra, equations, functions, and graphs
 - [Complex numbers and Euler form](complex-numbers.md)
 - [Finite sums and products](sums-products.md)
 
+### Mathematical methods for physical models
+
+- [Mathematical modeling](mathematical-modeling.md)
+- [Dimensional analysis](dimensional-analysis.md)
+- [Approximations and limiting behavior](approximations.md)
+- [Cumulative practice](cumulative-practice.md)
+
 The [notation and conventions](../notation.md) page summarizes the symbols used throughout the book. The discussion here concentrates on finite algebraic operations; derivatives, limits, and integration will receive their own mathematical development.

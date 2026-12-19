@@ -105,3 +105,7 @@ GitHub Actions passed the strict book build but failed the obsolete two-amsmath-
 - Task 08.17 reviewed practice solutions and clarified four items; this was not a formal proof of every explanatory equation.
 - Strict build attempted in 08.18; Jupyter Book executable unavailable. Rendered HTML, browser accessibility and responsive/dark-mode checks remain pending. No remote deployment performed.
 - Full source and changed-files archives use repository-root paths; changed files compared against v0.0.07 plus corrective patch.
+
+# Verification — 0.0.09
+
+Local checks: 19 Python tests, five JavaScript suites, repository metadata and 23 TOC pages passed before packaging. Source inventory: 202 individual practice problems and solution dropdowns, 28 figure assets verified; seven new figures visually inspected in a contact sheet. Three uploaded 09.02 pages match byte-for-byte. Reader-facing README and imported CSS unchanged. Cumulative solutions reviewed for arithmetic, units and quadrant conventions. Strict Jupyter Book build attempted but executable absent; rendered HTML, responsive browser layout and remote deployment not verified. No chapter milestone declared.

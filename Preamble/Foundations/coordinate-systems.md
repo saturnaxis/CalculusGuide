@@ -22,6 +22,13 @@ Two detectors are at $(1,-2,3)\,\mathrm m$ and $(4,2,3)\,\mathrm m$. Their coord
 (coordinates-polar)=
 ## Plane polar coordinates
 
+:::{figure} ../../_static/figures/polar-coordinates.png
+:alt: Planar radius and azimuth with Cartesian projections.
+:width: 440px
+
+The radial distance and azimuth describe the same point as its Cartesian components.
+:::
+
 Write a point as $(\rho,\phi)$, with $\rho\ge0$ its planar distance from the origin and $\phi$ its azimuth, measured counterclockwise from positive $x$ toward positive $y$. The symbol $\rho$ distinguishes a planar radial distance from a spatial radius $r$.
 
 :::{admonition} Reference — Polar and Cartesian conversion
@@ -30,11 +37,11 @@ Write a point as $(\rho,\phi)$, with $\rho\ge0$ its planar distance from the ori
 $$
 \begin{aligned}
 x&=\rho\cos\phi, & \rho&=\sqrt{x^2+y^2},\\
-y&=\rho\sin\phi, & \phi&=\operatorname{atan2}(y,x)\pmod{2\pi}.
+y&=\rho\sin\phi, & \phi_0&=\tan^{-1}\left(y/x\right)\quad\text{(before correction)}.
 \end{aligned}
 $$
 
-At $\rho=0$, the azimuth is undefined. Otherwise choose a principal value, for instance $0\le\phi<2\pi$. The ordinary arctangent of $y/x$ does not identify the quadrant or handle $x=0$.
+At $\rho=0$, the azimuth is undefined. Otherwise choose a principal value, for instance $0\le\phi<2\pi$. Apply the [quadrant corrections](trig-quadrants), including the axis cases.
 :::
 
 Polar curves sometimes allow signed radial values: $(-\rho,\phi)$ represents the same point as $(\rho,\phi+\pi)$. Here use the nonnegative radial convention. A circle centered at the origin is simply $\rho=a$. The line $y=x$ contains two opposite directions, $\phi=\pi/4$ and $5\pi/4$, as well as the origin.
@@ -42,7 +49,7 @@ Polar curves sometimes allow signed radial values: $(-\rho,\phi)$ represents the
 :::{admonition} Example — A point in quadrant III
 :class: example
 
-For $(x,y)=(-3,-4)\,\mathrm m$, $\rho=5\,\mathrm m$. The reference angle is $\arctan(4/3)$, but the point lies in quadrant III, so $\phi=\pi+\arctan(4/3)\approx4.069\,\mathrm{rad}$ in the chosen range.
+For $(x,y)=(-3,-4)\,\mathrm m$, $\rho=5\,\mathrm m$. The reference angle is $\tan^{-1}(4/3)$, but the point lies in quadrant III, so $\phi=\pi+\tan^{-1}(4/3)\approx4.069\,\mathrm{rad}$ in the chosen range.
 :::
 
 ## Cylindrical coordinates
@@ -64,6 +71,13 @@ A wire lies along the $z$-axis. At $(3,4,12)\,\mathrm{cm}$, the perpendicular di
 (coordinates-spherical)=
 ## Spherical coordinates
 
+:::{figure} ../../_static/figures/spatial-coordinates.png
+:alt: Three spatial coordinate descriptions of the same point, with polar angle measured from positive z.
+:width: 740px
+
+Cartesian, cylindrical and spherical descriptions of a common point. The azimuth lies in the horizontal plane; the spherical polar angle is measured from positive $z$.
+:::
+
 We use the physics convention $(r,\theta,\phi)$: $r$ is the distance from the origin, $\theta$ is the polar angle measured down from positive $z$, and $\phi$ is the azimuth measured from positive $x$ in the $xy$-plane. Thus $r\ge0$, $0\le\theta\le\pi$ and $0\le\phi<2\pi$. Some mathematics texts reverse the names $\theta$ and $\phi$; check the definitions rather than the letters alone.
 
 The horizontal projection has length $\rho=r\sin\theta$ and height is $z=r\cos\theta$. Together with $r=\sqrt{\rho^2+z^2}$, these relate spherical and cylindrical coordinates directly; the azimuth is unchanged wherever defined.
@@ -74,12 +88,12 @@ The horizontal projection has length $\rho=r\sin\theta$ and height is $z=r\cos\t
 $$
 \begin{aligned}
 x&=r\sin\theta\cos\phi, & r&=\sqrt{x^2+y^2+z^2},\\
-y&=r\sin\theta\sin\phi, & \theta&=\arccos(z/r),\\
-z&=r\cos\theta, & \phi&=\operatorname{atan2}(y,x)\pmod{2\pi}.
+y&=r\sin\theta\sin\phi, & \theta&=\cos^{-1}(z/r),\\
+z&=r\cos\theta, & \phi_0&=\tan^{-1}\left(y/x\right)\quad\text{(before correction)}.
 \end{aligned}
 $$
 
-The inverse polar-angle formula requires $r>0$. At the origin both angles are undefined; on the nonzero $z$-axis the azimuth is undefined. On the positive axis $\theta=0$; on the negative axis $\theta=\pi$.
+Apply the [quadrant corrections](trig-quadrants) to the azimuth. The inverse polar-angle formula requires $r>0$. At the origin both angles are undefined; on the nonzero $z$-axis the azimuth is undefined. On the positive axis $\theta=0$; on the negative axis $\theta=\pi$.
 :::
 
 A sphere centered at the origin is $r=a$. A cone about the positive $z$-axis has constant $\theta$ with $0<\theta<\pi/2$. The equatorial plane away from the origin has $\theta=\pi/2$. Latitude $\lambda$ measured north from that plane corresponds to $\theta=\pi/2-\lambda$.

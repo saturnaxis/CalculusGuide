@@ -5,6 +5,13 @@ A scalar is a number with appropriate units. A vector has magnitude and directio
 
 ## Components and magnitude
 
+:::{figure} ../../_static/figures/vector-components.png
+:alt: Vector and its two Cartesian components.
+:width: 440px
+
+The perpendicular components reconstruct the original vector.
+:::
+
 Resolve a vector along the three perpendicular axes before calculating its length or direction.
 
 $$
@@ -25,11 +32,11 @@ In the plane, for $\alpha$ measured from positive $x$,
 $$
 \begin{aligned}
 A_x&=A\cos\alpha,& A_y&=A\sin\alpha,\\
-A&=\sqrt{A_x^2+A_y^2},& \alpha&=\operatorname{atan2}(A_y,A_x).
+A&=\sqrt{A_x^2+A_y^2},& \alpha_0&=\tan^{-1}\left(A_y/A_x\right)\quad\text{(before correction)}.
 \end{aligned}
 $$
 
-For a nonzero planar vector, component signs determine the quadrant; see [coordinate systems](coordinate-systems.md) and [applications of trigonometry](trigonometric-applications.md).
+For a nonzero planar vector, apply the [quadrant corrections](trig-quadrants), including the axis cases; see [coordinate systems](coordinate-systems.md) and [applications of trigonometry](trigonometric-applications.md).
 
 ## Addition and scaling
 
@@ -48,7 +55,7 @@ Addition is commutative and associative. Geometrically, place the tail of the se
 :::{admonition} Example — Forces in a plane
 :class: example
 
-Two forces are $\mathbf F_1=(6,0)\,\mathrm N$ and $\mathbf F_2=(-2,3)\,\mathrm N$. Their resultant is $(4,3)\,\mathrm N$, with magnitude $5\,\mathrm N$ and direction $\arctan(3/4)\approx36.87^\circ$. The magnitude of the sum is not the sum of magnitudes.
+Two forces are $\mathbf F_1=(6,0)\,\mathrm N$ and $\mathbf F_2=(-2,3)\,\mathrm N$. Their resultant is $(4,3)\,\mathrm N$, with magnitude $5\,\mathrm N$ and direction $\tan^{-1}(3/4)\approx36.87^\circ$. The magnitude of the sum is not the sum of magnitudes.
 :::
 
 ::::{admonition} Interactive — Two-vector resultant
@@ -66,6 +73,13 @@ For example, $\mathbf A=(3,1)$ and $\mathbf B=(-1,2)$ give $\mathbf A+\mathbf B=
 
 (vector-dot)=
 ## Dot product and projections
+
+:::{figure} ../../_static/figures/vector-projection.png
+:alt: Projection of A onto B with a perpendicular dropped to B.
+:width: 440px
+
+The projection retains only the component parallel to the second vector.
+:::
 
 Addition produces a vector; the dot product instead measures alignment and produces a scalar.
 
@@ -107,6 +121,13 @@ The negative component contribution reduces the work; work is a scalar. A variab
 
 (vector-cross)=
 ## Cross product
+
+:::{figure} ../../_static/figures/vector-cross-product.png
+:alt: Two perpendicular vectors in the horizontal plane and their cross product pointing upward.
+:width: 440px
+
+For the illustrated right-handed orientation, the cross product points along positive $z$.
+:::
 
 When the desired result is a direction perpendicular to two vectors, use the cross product rather than the dot product.
 

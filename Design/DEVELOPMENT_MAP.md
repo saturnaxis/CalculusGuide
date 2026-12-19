@@ -1,8 +1,8 @@
 # Development roadmap
 
-## Current release: 0.0.08 — Complete Foundations worked practice and consistency review
+## Current release: 0.0.09 — Analytical Foundations, modeling and cumulative practice
 
-The Preamble remains unnumbered. Fourteen reference sections now cover real numbers through algebra, transcendental functions, geometry, coordinates, vectors, complex numbers and finite sums/products. Euler form links back to trigonometric identities. Six local JS interactives are available. The repository and Jupyter Book now share the same root; the derivative prototype remains unpublished.
+The unnumbered Preamble contains eighteen topic pages, 202 narrated exercises, 28 original figures and six local JS interactives. The derivative prototype remains unpublished. Strict build and browser verification remain pending before the transition milestone.
 
 ## Foundations minor releases
 

@@ -50,16 +50,23 @@ Multiplying this result by $1-2i$ recovers $3+4i$.
 
 ## Polar form and argument
 
+:::{figure} ../../_static/figures/complex-polar.png
+:alt: Complex number with real and imaginary projections, modulus and argument.
+:width: 440px
+
+The modulus and argument describe the same complex number as its real and imaginary parts.
+:::
+
 For $z\ne0$ write $z=r(\cos\phi+i\sin\phi)$, where $r=|z|$ and $\phi$ is an argument. The Cartesian and polar conversions are
 
 $$
 \begin{aligned}
 a&=r\cos\phi,& r&=\sqrt{a^2+b^2},\\
-b&=r\sin\phi,& \phi&=\operatorname{atan2}(b,a).
+b&=r\sin\phi,& \phi_0&=\tan^{-1}\left(b/a\right)\quad\text{(before correction)}.
 \end{aligned}
 $$
 
-The inverse angle uses the principal branch described below. All arguments differ by integer multiples of $2\pi$. A common principal convention is $-\pi<\operatorname{Arg}z\le\pi$; use $\operatorname{atan2}(b,a)$ with that branch, rather than simply $\arctan(b/a)$. At $z=0$ the argument is undefined.
+Apply the [quadrant corrections](trig-quadrants) to the inverse tangent, including the axis cases. All arguments differ by integer multiples of $2\pi$. For the principal convention $-\pi<\operatorname{Arg}z\le\pi$, subtract $2\pi$ from a corrected direction greater than $\pi$. At $z=0$ the argument is undefined.
 
 (euler-form)=
 ## Euler's formula
@@ -103,6 +110,13 @@ $$
 Expanding the product of two cosine expressions and grouping conjugates yields $2\cos A\cos B=\cos(A+B)+\cos(A-B)$. The exponential notation is another route to the product-to-sum identities.
 
 ## Products, powers and roots
+
+:::{figure} ../../_static/figures/complex-rotation.png
+:alt: Multiplication by i rotates a complex number counterclockwise by a right angle.
+:width: 440px
+
+Multiplication by $i$ preserves the modulus and adds $\pi/2$ to the argument.
+:::
 
 For $z=re^{i\alpha}$ and $w=se^{i\beta}$ with $r,s>0$,
 
@@ -150,10 +164,10 @@ At fixed frequency, addition becomes ordinary complex addition. The sum of compl
 :::{admonition} Example — Combine oscillations at one frequency
 :class: example
 
-For $q(t)=3\cos\omega t+4\sin\omega t$, the complex amplitude is $C=3-4i$ since $\operatorname{Re}\{-ie^{i\omega t}\}=\sin\omega t$. Thus $|C|=5$ and $\operatorname{Arg}C=-\arctan(4/3)$. Equivalently,
+For $q(t)=3\cos\omega t+4\sin\omega t$, the complex amplitude is $C=3-4i$ since $\operatorname{Re}\{-ie^{i\omega t}\}=\sin\omega t$. Thus $|C|=5$ and $\operatorname{Arg}C=-\tan^{-1}(4/3)$. Equivalently,
 
 $$
-q(t)=5\cos[\omega t-\arctan(4/3)].
+q(t)=5\cos[\omega t-\tan^{-1}(4/3)].
 $$
 :::
 

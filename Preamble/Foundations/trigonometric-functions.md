@@ -196,19 +196,35 @@ Periodic functions are not one-to-one on their full domains, so a principal inte
 
 | Inverse | Domain | Principal range |
 |---|---|---|
-| $\arcsin u$ | $[-1,1]$ | $[-\pi/2,\pi/2]$ |
-| $\arccos u$ | $[-1,1]$ | $[0,\pi]$ |
-| $\arctan u$ | $\mathbb R$ | $(-\pi/2,\pi/2)$ |
+| $\sin^{-1} u$ | $[-1,1]$ | $[-\pi/2,\pi/2]$ |
+| $\cos^{-1} u$ | $[-1,1]$ | $[0,\pi]$ |
+| $\tan^{-1} u$ | $\mathbb R$ | $(-\pi/2,\pi/2)$ |
 
-Thus $\sin(\arcsin u)=u$ for $u\in[-1,1]$, but $\arcsin(\sin\theta)=\theta$ only for $\theta$ in the specified principal interval. Other branches of inverse cotangent, secant and cosecant depend on convention; use the branch stipulated by the text or software. The notation $\sin^{-1}u$ means inverse sine when used in this sense, not $1/\sin u=\csc u$.
+Thus $\sin(\sin^{-1} u)=u$ for $u\in[-1,1]$, but $\sin^{-1}(\sin\theta)=\theta$ only for $\theta$ in the specified principal interval. Other branches of inverse cotangent, secant and cosecant depend on convention; use the branch stipulated by the text or software. The notation $\sin^{-1}u$ means inverse sine when used in this sense, not $1/\sin u=\csc u$.
 
 :::{admonition} Example — Principal values are not every solution
 :class: example
 
-$\arcsin(\sin(5\pi/6))=\arcsin(1/2)=\pi/6$, not $5\pi/6$. Both angles have sine $1/2$, but only $\pi/6$ belongs to the principal range.
+$\sin^{-1}(\sin(5\pi/6))=\sin^{-1}(1/2)=\pi/6$, not $5\pi/6$. Both angles have sine $1/2$, but only $\pi/6$ belongs to the principal range.
 :::
 
-For direction from Cartesian coordinates, the one-argument $\arctan(y/x)$ cannot tell opposite rays apart and fails at $x=0$. Use the quadrant-aware $\operatorname{atan2}(y,x)$ (check the argument order and range in your software), or select the correct quadrant manually. The direction of $(0,0)$ is undefined. See [applications of trigonometry](trigonometric-applications.md) for examples.
+(trig-quadrants)=
+:::{admonition} Note — Quadrant considerations
+:class: important
+
+The principal value $\tan^{-1}(y/x)$ lies between $-\pi/2$ and $\pi/2$. Opposite rays have the same slope, so the signs of both components are needed to reconstruct a direction. For an angle measured counterclockwise from positive $x$ in $[0,2\pi)$, use:
+
+| Quadrant | Signs of $(x,y)$ | Direction |
+|---|---|---|
+| I | $+,+$ | $\tan^{-1}(y/x)$ |
+| II | $-,+$ | $\tan^{-1}(y/x)+\pi$ |
+| III | $-,-$ | $\tan^{-1}(y/x)+\pi$ |
+| IV | $+,-$ | $\tan^{-1}(y/x)+2\pi$ |
+
+On the positive and negative $x$-axes the directions are $0$ and $\pi$; on the positive and negative $y$-axes they are $\pi/2$ and $3\pi/2$. At the origin the direction is undefined. For the alternative principal range $(-\pi,\pi]$, subtract $2\pi$ from any direction greater than $\pi$.
+
+For example, $(-1,1)$ has slope $-1$. The inverse tangent gives $-\pi/4$, but adding $\pi$ gives the correct quadrant-II direction $3\pi/4$.
+:::
 
 ## Solving trigonometric equations
 
@@ -218,9 +234,9 @@ A horizontal line at height $u$ generally cuts the unit circle twice. A vertical
 
 | Equation | Principal angle | All solutions |
 |---|---|---|
-| $\sin\theta=u$ | $\alpha=\arcsin u$ | $\alpha+2n\pi$, $\pi-\alpha+2n\pi$ |
-| $\cos\theta=u$ | $\beta=\arccos u$ | $\pm\beta+2n\pi$ |
-| $\tan\theta=u$ | $\gamma=\arctan u$ | $\gamma+n\pi$ |
+| $\sin\theta=u$ | $\alpha=\sin^{-1} u$ | $\alpha+2n\pi$, $\pi-\alpha+2n\pi$ |
+| $\cos\theta=u$ | $\beta=\cos^{-1} u$ | $\pm\beta+2n\pi$ |
+| $\tan\theta=u$ | $\gamma=\tan^{-1} u$ | $\gamma+n\pi$ |
 
 The first two rows require $|u|\le1$. For tangent, opposite points have the same slope, so a single family includes both directions.
 
@@ -309,7 +325,7 @@ Tangent fails when its cosine denominator vanishes. Set $2x=\pi/2+n\pi$ and divi
 ::::{admonition} Practice problem 7 — Selecting principal angles
 :class: exercise practice
 
-Evaluate $\arccos(-1/2)$ and $\arcsin(-\sqrt2/2)$.
+Evaluate $\cos^{-1}(-1/2)$ and $\sin^{-1}(-\sqrt2/2)$.
 
 ```{dropdown} Solution
 :class-container: etamu-dropdown
@@ -321,7 +337,7 @@ For arccosine, choose the angle in $[0,\pi]$ with horizontal projection $-1/2$, 
 ::::{admonition} Practice problem 8 — Returning to the principal interval
 :class: exercise practice
 
-Evaluate $\arctan(\tan(3\pi/4))$.
+Evaluate $\tan^{-1}(\tan(3\pi/4))$.
 
 ```{dropdown} Solution
 :class-container: etamu-dropdown

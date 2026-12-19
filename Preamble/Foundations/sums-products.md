@@ -197,6 +197,8 @@ In Cartesian coordinates evaluate the sum component by component. For masses $2\
 
 For force readings $F_k$ sampled over $n$ equal displacement steps $\Delta x$, approximate work along one dimension is $\sum_{k=1}^n F_k\Delta x$. This is exact if the force is constant over each step; otherwise accuracy depends on how the values represent the force. The limiting procedure will be developed in integration.
 
+A sequence is an ordered list of terms $a_1,a_2,\ldots$ indexed by positive integers. A finite partial sum $S_n=\sum_{k=1}^n a_k$ is itself a sequence indexed by $n$. For example, $a_k=2k$ gives $S_n=n(n+1)$. Whether an infinite sequence or its partial sums approach a finite value is a question for the later chapter on sequences and series.
+
 ## Practice problems
 
 ::::{admonition} Practice problem 1 — Expanding a finite sum

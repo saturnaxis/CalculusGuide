@@ -15,11 +15,11 @@ The forward and inverse relationships are
 $$
 \begin{aligned}
 R_x&=R\cos\theta,& R&=\sqrt{R_x^2+R_y^2},\\
-R_y&=R\sin\theta,& \theta&=\operatorname{atan2}(R_y,R_x).
+R_y&=R\sin\theta,& \theta_0&=\tan^{-1}\left(R_y/R_x\right)\quad\text{(before correction)}.
 \end{aligned}
 $$
 
-The inverse direction is defined only for $R>0$.
+The inverse direction is defined only for $R>0$. Apply the [quadrant corrections](trig-quadrants), including the axis cases.
 
 The signs of the two components determine the quadrant. A compass bearing, measured clockwise from north, is a different angle convention: with $x$ east and $y$ north, a bearing $\beta$ gives $R_x=R\sin\beta$, $R_y=R\cos\beta$. Identify the reference axis before applying a formula.
 
@@ -35,7 +35,7 @@ F_y&=(20\,\mathrm N)\sin120^\circ=10\sqrt3\,\mathrm N.
 \end{aligned}
 $$
 
-The negative horizontal component is consistent with quadrant II. Conversely, a vector with these components has magnitude $\sqrt{100+300}\,\mathrm N=20\,\mathrm N$. Using only $\arctan(F_y/F_x)$ would give $-60^\circ$, the opposite direction. Quadrant-aware reconstruction gives $120^\circ$.
+The negative horizontal component is consistent with quadrant II. Conversely, a vector with these components has magnitude $\sqrt{100+300}\,\mathrm N=20\,\mathrm N$. Using only $\tan^{-1}(F_y/F_x)$ would give $-60^\circ$, the opposite direction. Quadrant-aware reconstruction gives $120^\circ$.
 :::
 
 Full vector addition and products will be developed in the Foundations section on vectors and later in spatial geometry.
@@ -181,11 +181,11 @@ The amplitude and phase follow from the coefficient pair:
 $$
 \begin{aligned}
 R&=\sqrt{C^2+D^2},& C&=R\cos\delta,\\
-\delta&=\operatorname{atan2}(D,C),& D&=R\sin\delta.
+\delta_0&=\tan^{-1}\left(D/C\right)\quad\text{(before correction)},& D&=R\sin\delta.
 \end{aligned}
 $$
 
-The phase formula requires $R>0$. The cosine difference identity then gives
+The phase formula requires $R>0$. Apply the [quadrant corrections](trig-quadrants) to the coefficient pair $(C,D)$. The cosine difference identity then gives
 
 $$
 q(\theta)=R\cos(\theta-\delta).
@@ -353,7 +353,7 @@ A displacement has components $(-3,4)\,\mathrm m$. Find magnitude and direction 
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-The magnitude is $\sqrt{(-3)^2+4^2}\,\mathrm m=5\,\mathrm m$. The vector points left and up. Subtract the reference angle from a half turn to get $180^\circ-\arctan(4/3)\approx127^\circ$.
+The magnitude is $\sqrt{(-3)^2+4^2}\,\mathrm m=5\,\mathrm m$. The vector points left and up. Subtract the reference angle from a half turn to get $180^\circ-\tan^{-1}(4/3)\approx127^\circ$.
 ```
 ::::
 

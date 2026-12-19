@@ -1,3 +1,3 @@
 # Active release
 
-0.0.08 packaged; see [completed checklist](RELEASE-0.0.08.md). Next planned release: 0.0.09 — modeling, approximations, cumulative practice and gaps. No implementation authorized yet. Strict build and rendered HTML verification pending GitHub Actions.
+0.0.09 packaged; see RELEASE-0.0.09.md. Next: verify deployed build and perform Foundations transition audit before 0.1.00.

@@ -2,6 +2,13 @@
 
 Newest release first. Every minor and milestone version receives a concise titled entry; chapter-transition milestones also receive a development narrative entry. Version format: X.Y.ZZ (two-digit minor).
 
+## 0.0.09 — Analytical Foundations, modeling and cumulative practice (2026-12-18)
+
+- Standardized analytical inverse trigonometric notation and centralized quadrant corrections; retained computational functions in code.
+- Added modeling, dimensional analysis, approximations and cumulative practice: 18 Foundations topic pages, 202 narrated exercises and 28 original figures.
+- Added seven reproducible geometry diagrams and preparatory bridges for difference quotients and sequences. Updated regression inventories and conditional handoff guidance.
+- Local repository checks, 19 Python tests and five JavaScript suites passed; strict build blocked by missing Jupyter Book. Rendered verification and milestone audit remain pending.
+
 ## 0.0.08 — Complete Foundations worked practice and consistency review (2026-12-18)
 
 - Converted the remaining 82 exercises into independent narrated solution dropdowns; all 176 practice problems across fourteen sections now use this format.

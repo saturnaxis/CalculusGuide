@@ -32,3 +32,7 @@ Root README is exclusively reader-facing: purpose, access, coverage, local readi
 ## Preamble and native numbering
 
 Mathematical Foundations belongs in the unnumbered Preamble, with reference pages for precalculus. Chapter 1 is Limits and Continuity. Use native Jupyter Book automatic numbering continuously across the three main parts: `numbered: false` for Preamble/reference and `numbered: true` for each main part. Do not add manual chapter/section numbers to H1 headings. Keep the derivative prototype as unpublished source until Chapter 2. Only authored and appropriately sequenced pages enter the public TOC. Develop chapters in numbered order; use early contextual previews where physics needs a later concept.
+
+## Analytical notation and implementation workflow
+
+Analytical explanations use traditional inverse trigonometric notation and explicit quadrant corrections. Keep two-argument angle functions in computational implementations, not analytical equations.

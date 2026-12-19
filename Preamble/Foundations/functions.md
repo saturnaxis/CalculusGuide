@@ -153,6 +153,8 @@ $$
 
 For physical quantities this has units of output per input, for example metres per second for average velocity. For a nonlinear function the slope generally depends on the interval. If $x(t)=ct^2$, the average velocity between $t$ and $t+h$ ($h\ne0$) is $c(2t+h)$. The passage from a finite interval to instantaneous change is the central idea of differential calculus.
 
+For a nonzero increment $h$, the average rate between $x$ and $x+h$ is the difference quotient $(f(x+h)-f(x))/h$, provided both inputs lie in the domain. For $f(x)=x^2$, expanding and canceling gives $2x+h$. The limiting behavior as $h$ approaches zero will be developed in the calculus chapters.
+
 ## Practice problems
 
 ::::{admonition} Practice problem 1 — Zeros of a denominator
