@@ -93,3 +93,7 @@ Next: 0.0.06 modeling, approximation, and remaining reference material; comprehe
 # Verification — 0.0.07
 
 Python unittest discovery: 11 tests passed. All five Node test scripts passed. Baseline headings and unchanged practice sections compared directly; 37 converted prompts checked against baseline. All 94 solution dropdowns counted. Math delimiters and environments balanced; figure paths and all 21 PNG files checked; imported CSS byte-identical. These checks do not certify every mathematical expression or rendered layout. Strict Jupyter Book build failed to start (executable missing); pip could not obtain pinned version. Post-build link check and desktop/tablet/mobile light/dark inspection remain pending. No remote deployment or milestone claimed.
+
+### 0.0.07 corrective patch
+
+GitHub Actions passed the strict book build but failed the obsolete two-amsmath-block assertion. The corrected validator checks all six definitions in one math grid, 94 practice boxes and their collapsed solutions, and eight new figures. Five synthetic HTML regression tests passed locally; actual built HTML and deployment remain unverified until CI reruns. VERSION is unchanged.

@@ -16,6 +16,54 @@ class Links(HTMLParser):
             if name in ("href", "src", "poster") and val:
                 self.urls.append(val)
 
+# Preserve the existing 57 exercises and cover the 37 converted in v0.0.07.
+PRACTICE_PAGES = {
+    "functions": (10, ()),
+    "trigonometric-functions": (13, ()),
+    "trigonometric-identities": (18, ()),
+    "trigonometric-applications": (16, ()),
+    "numbers": (8, ("number-line-intervals.png", "absolute-value-distance.png")),
+    "algebra": (10, ("algebra-factoring-area.png", "algebra-completing-square.png")),
+    "equations": (10, ("equations-sign-chart.png", "equations-line-intersection.png")),
+    "polynomials-rationals": (9, ("polynomial-root-multiplicity.png", "rational-oblique-asymptote.png")),
+}
+
+
+def verify_practice(content, name, count, figures, path, base):
+    article = content.select_one("article.bd-article")
+    assert article is not None, f"{name}: missing article"
+    boxes = article.select(".exercise.practice")
+    assert len(boxes) == count, f"{name}: expected {count} practice problems, found {len(boxes)}"
+    for i, box in enumerate(boxes, 1):
+        context = f"{name}: practice problem {i}"
+        title = box.select_one(".admonition-title")
+        assert title and title.get_text(strip=True).startswith(f"Practice problem {i} —"), f"{context}: missing or incorrect title"
+        solutions = box.select("details.etamu-dropdown")
+        assert len(solutions) == 1, f"{context}: expected one solution dropdown, found {len(solutions)}"
+        solution = solutions[0]
+        assert not solution.has_attr("open"), f"{context}: solution must start collapsed"
+        assert solution.summary and solution.summary.get_text(strip=True) == "Solution", f"{context}: incorrect solution label"
+        narrative = solution.select_one(".sd-summary-content p")
+        assert narrative and narrative.get_text(strip=True), f"{context}: missing solution narrative"
+    images = article.select("figure img")
+    assert len(images) >= 2, f"{name}: missing expected illustrations"
+    for filename in figures:
+        assert (base / "_static/figures" / filename).is_file(), f"{name}: missing static figure {filename}"
+        matches = [img for img in images if Path(unquote(urlsplit(img.get("src", "")).path)).name == filename]
+        assert matches, f"{name}: figure {filename} not embedded in article"
+        for img in matches:
+            assert img.get("alt", "").strip(), f"{name}: missing alternative text for {filename}"
+            target = path.parent / unquote(urlsplit(img["src"]).path)
+            assert target.is_file(), f"{name}: broken figure reference {img['src']}"
+    if name == "trigonometric-functions":
+        # One compact align grid now contains all six definitions.
+        commands = (r"\sin", r"\cos", r"\tan", r"\csc", r"\sec", r"\cot")
+        assert any(all(command in block.get_text() for command in commands)
+                   for block in article.select(".amsmath, .math")), (
+            f"{name}: missing mathematical grid containing all six trigonometric definitions"
+        )
+
+
 def main():
     base = Path(sys.argv[1]).resolve() if len(sys.argv)>1 else ROOT / "_build/html"
     for name in ("index.html", "home.html", "Preamble/Foundations/index.html", "Preamble/Foundations/numbers.html", "Preamble/Foundations/algebra.html", "Preamble/Foundations/equations.html", "Preamble/Foundations/functions.html", "Preamble/Foundations/polynomials-rationals.html", 'Preamble/Foundations/exponentials-logarithms.html', 'Preamble/Foundations/trigonometric-functions.html', 'Preamble/Foundations/trigonometric-identities.html', 'Preamble/Foundations/trigonometric-applications.html', 'Preamble/Foundations/analytic-geometry.html', "_static/custom.css", "_static/calculus.css", "_static/figures.css", "_static/media.css", "_static/frame-size.js", "_static/interactives/interactive.css", "_static/interactives/measure-frame.js", "_static/interactives/secant-tangent.html", "_static/interactives/secant-tangent.js", "_static/interactives/function-transform.html", "_static/interactives/function-transform.css", "_static/interactives/function-transform.js", "_static/figures/polynomial-rational.png", '_static/interactives/unit-circle.html', '_static/interactives/sinusoid.html', '_static/interactives/beats.html', '_static/interactives/trigonometry.js', '_static/interactives/trigonometry.css', '_static/figures/exp-log.png', '_static/figures/trig-six-functions.png', '_static/figures/trig-rotations.png', '_static/figures/conic-sections.png', '_static/interactives/vector-addition.html', '_static/interactives/complex-product.html', '_static/interactives/algebra-planes.js', '_static/interactives/algebra-planes.css'):
@@ -52,20 +100,10 @@ def main():
         section = article.find(id=anchor).find_parent("section")
         assert identities.select_one(f'.toc-entry a[href="#{section["id"]}"]'), anchor
     assert not article.select_one("#formula-index")
-    for name, count in {"functions":10, "trigonometric-functions":13,
-                        "trigonometric-identities":18, "trigonometric-applications":16}.items():
+    for name, (count, figures) in PRACTICE_PAGES.items():
         path = base / "Preamble/Foundations" / (name + ".html")
         content = BeautifulSoup(path.read_text(encoding="utf-8"), "html.parser")
-        boxes = content.select("article .exercise.practice")
-        assert len(boxes) == count, name
-        for i, box in enumerate(boxes, 1):
-            assert box.select_one(".admonition-title").get_text().startswith(f"Practice problem {i} —")
-            solution, = box.select("details.etamu-dropdown")
-            assert not solution.has_attr("open") and solution.summary.get_text(strip=True) == "Solution"
-            assert solution.select_one(".sd-summary-content p").get_text(strip=True)
-        assert len(content.select("article figure img")) >= 2, name
-        if name == "trigonometric-functions":
-            assert len(content.select("article .amsmath")) >= 2
+        verify_practice(content, name, count, figures, path, base)
     # Standalone iframe scripts and styles must not leak into ordinary pages.
     for page in base.rglob("*.html"):
         if "_static" in page.relative_to(base).parts or "_downloads" in page.relative_to(base).parts:

@@ -8,6 +8,8 @@ Newest release first. Every minor and milestone version receives a concise title
 - Added 37 individual narrated solutions and eight reproducible diagrams in numbers, algebra, equations and polynomial/rational functions.
 - Regression and source checks passed; strict build and browser verification blocked by unavailable Jupyter Book. See VERIFICATION.md.
 
+- Corrective patch (same version): update post-build validation for the consolidated trigonometric grid, all 94 individual exercises, and eight new figures.
+
 ## 0.0.06 — Functions and trigonometry revision (2026-12-18)
 
 - Expanded explanations and added eight reproducible diagrams across four Foundations sections. Grouped trigonometric relations in align grids.
