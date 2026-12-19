@@ -5,17 +5,16 @@ Analytic geometry describes geometric figures by equations in a coordinate syste
 
 ## Points, distances, and midpoints
 
-In rectangular (Cartesian) coordinates, the displacement from $P_1=(x_1,y_1)$ to $P_2=(x_2,y_2)$ has signed components $\Delta x=x_2-x_1$, $\Delta y=y_2-y_1$. The distance is
+In rectangular (Cartesian) coordinates, the displacement from $P_1=(x_1,y_1)$ to $P_2=(x_2,y_2)$ has signed components $\Delta x=x_2-x_1$, $\Delta y=y_2-y_1$. The distance and midpoint are
 
 $$
-d(P_1,P_2)=\sqrt{(\Delta x)^2+(\Delta y)^2}.
+\begin{aligned}
+d(P_1,P_2)&=\sqrt{(\Delta x)^2+(\Delta y)^2},&
+M&=\left(\frac{x_1+x_2}{2},\frac{y_1+y_2}{2}\right).
+\end{aligned}
 $$
 
-This follows from the Pythagorean theorem. Coordinate units must be consistent. The midpoint is
-
-$$
-M=\left(\frac{x_1+x_2}{2},\frac{y_1+y_2}{2}\right).
-$$
+The distance follows from the Pythagorean theorem; the midpoint averages each coordinate. Coordinate units must be consistent.
 
 :::{admonition} Example — Position and displacement
 :class: example
@@ -36,17 +35,12 @@ It is the signed rise per unit run, and equals $\tan\theta$ if the coordinates a
 :::{admonition} Reference — Line equations
 :class: formula
 
-Point-slope form: $y-y_1=m(x-x_1)$.
-
-Slope-intercept form: $y=mx+b$.
-
-Two-point form for $x_2\ne x_1$:
-
-$$
-y-y_1=\frac{y_2-y_1}{x_2-x_1}(x-x_1).
-$$
-
-General (implicit) form: $Ax+By+C=0$, with $(A,B)\ne(0,0)$.
+| Form | Equation |
+|---|---|
+| Point-slope | $y-y_1=m(x-x_1)$ |
+| Slope-intercept | $y=mx+b$ |
+| Two-point ($x_2\ne x_1$) | $y-y_1=\frac{y_2-y_1}{x_2-x_1}(x-x_1)$ |
+| General (implicit) | $Ax+By+C=0$, with $(A,B)\ne(0,0)$ |
 
 For $B\ne0$, slope $m=-A/B$ and intercept $b=-C/B$. When $B=0$, the line $x=-C/A$ is vertical and its slope is undefined. When $A=0$, $y=-C/B$ is horizontal.
 :::
@@ -80,17 +74,16 @@ $$
 
 ## Circles
 
-A circle of center $(h,k)$ and radius $r>0$ is the locus of points at distance $r$ from its center:
+A circle of center $(h,k)$ and radius $r>0$ is the locus of points at distance $r$ from its center. Its implicit equation and parametric representation are
 
 $$
-(x-h)^2+(y-k)^2=r^2.
+\begin{aligned}
+(x-h)^2+(y-k)^2&=r^2, & x&=h+r\cos\theta,\\
+&& y&=k+r\sin\theta.
+\end{aligned}
 $$
 
-The circle is not a single-valued function of $x$. Solving for $y$ yields two branches $y=k\pm\sqrt{r^2-(x-h)^2}$ for $|x-h|\le r$. These restrict to the upper and lower semicircles. A convenient parametric representation uses angle $\theta$:
-
-$$
-x=h+r\cos\theta,\qquad y=k+r\sin\theta.
-$$
+The circle is not a single-valued function of $x$. Solving for $y$ yields two branches $y=k\pm\sqrt{r^2-(x-h)^2}$ for $|x-h|\le r$. These restrict to the upper and lower semicircles.
 
 A complete circle is traced once when $\theta$ runs over $[0,2\pi)$. This will generalize to parametric curves in calculus.
 
@@ -136,7 +129,14 @@ $$
 
 and simplifying gives the standard equation.
 
-The horizontal form is $(y-k)^2=4p(x-h)$, with focus $(h+p,k)$ and directrix $x=h-p$. It opens right for $p>0$ and left for $p<0$.
+The two orientations can be compared directly:
+
+| Axis | Standard form | Focus | Directrix |
+|---|---|---|---|
+| Vertical | $(x-h)^2=4p(y-k)$ | $(h,k+p)$ | $y=k-p$ |
+| Horizontal | $(y-k)^2=4p(x-h)$ | $(h+p,k)$ | $x=h-p$ |
+
+The horizontal form opens right for $p>0$ and left for $p<0$.
 
 :::{admonition} Example — Parabolic reflector
 :class: example
@@ -195,19 +195,14 @@ $$
 \frac{(x-h)^2}{a^2}-\frac{(y-k)^2}{b^2}=1.
 $$
 
-The vertices are $(h\pm a,k)$ and foci are $(h\pm c,k)$, where $c=\sqrt{a^2+b^2}$. The absolute difference of focal distances equals $2a$. The eccentricity $e=c/a>1$. Its asymptotes are
+The vertices are $(h\pm a,k)$ and foci are $(h\pm c,k)$, where $c=\sqrt{a^2+b^2}$. The absolute difference of focal distances equals $2a$. The eccentricity $e=c/a>1$. The standard forms and asymptotes for both orientations are
 
-$$
-y-k=\pm\frac ba(x-h).
-$$
+| Transverse axis | Standard form | Asymptotes |
+|---|---|---|
+| Horizontal | $\frac{(x-h)^2}{a^2}-\frac{(y-k)^2}{b^2}=1$ | $y-k=\pm\frac ba(x-h)$ |
+| Vertical | $\frac{(y-k)^2}{a^2}-\frac{(x-h)^2}{b^2}=1$ | $y-k=\pm\frac ab(x-h)$ |
 
-The two branches lie outside the region $|x-h|<a$. For a vertical transverse axis,
-
-$$
-\frac{(y-k)^2}{a^2}-\frac{(x-h)^2}{b^2}=1,
-$$
-
-the vertices and foci lie on the vertical axis and the asymptotes are $y-k=\pm(a/b)(x-h)$. In contrast with an ellipse, $a$ and $b$ for a hyperbola do not have to be ordered by size.
+The horizontal branches lie outside the region $|x-h|<a$. For the vertical form, the vertices and foci lie on the vertical axis. In contrast with an ellipse, $a$ and $b$ for a hyperbola do not have to be ordered by size.
 
 The asymptotes follow by solving the horizontal equation for $y-k$ and noting that for large $|x-h|$,
 

@@ -20,8 +20,7 @@ $$
 
 $$
 \begin{aligned}
-\tan\theta&=\frac{\sin\theta}{\cos\theta},\\
-\cot\theta&=\frac{\cos\theta}{\sin\theta}.
+\tan\theta&=\frac{\sin\theta}{\cos\theta}, &\cot\theta&=\frac{\cos\theta}{\sin\theta}.
 \end{aligned}
 $$
 
@@ -35,8 +34,7 @@ The horizontal and vertical projections of a unit radius form the legs of a righ
 $$
 \begin{aligned}
 \sin^2\theta+\cos^2\theta&=1,\\
-1+\tan^2\theta&=\sec^2\theta,\\
-1+\cot^2\theta&=\csc^2\theta.
+1+\tan^2\theta&=\sec^2\theta, &1+\cot^2\theta&=\csc^2\theta.
 \end{aligned}
 $$
 
@@ -46,10 +44,8 @@ Frequently useful rearrangements are
 
 $$
 \begin{aligned}
-\sin^2\theta&=1-\cos^2\theta,\\
-\cos^2\theta&=1-\sin^2\theta,\\
-\sec^2\theta-1&=\tan^2\theta,\\
-\csc^2\theta-1&=\cot^2\theta.
+\sin^2\theta&=1-\cos^2\theta, &\cos^2\theta&=1-\sin^2\theta,\\
+\sec^2\theta-1&=\tan^2\theta, &\csc^2\theta-1&=\cot^2\theta.
 \end{aligned}
 $$
 
@@ -85,12 +81,9 @@ A full turn restores both coordinates. A half turn changes both signs and theref
 
 $$
 \begin{aligned}
-\sin(\theta+2n\pi)&=\sin\theta,\\
-\cos(\theta+2n\pi)&=\cos\theta,\\
-\csc(\theta+2n\pi)&=\csc\theta,\\
-\sec(\theta+2n\pi)&=\sec\theta,\\
-\tan(\theta+n\pi)&=\tan\theta,\\
-\cot(\theta+n\pi)&=\cot\theta.
+\sin(\theta+2n\pi)&=\sin\theta, &\csc(\theta+2n\pi)&=\csc\theta,\\
+\cos(\theta+2n\pi)&=\cos\theta, &\sec(\theta+2n\pi)&=\sec\theta,\\
+\tan(\theta+n\pi)&=\tan\theta, &\cot(\theta+n\pi)&=\cot\theta.
 \end{aligned}
 $$
 
@@ -100,21 +93,16 @@ The angles $\theta$ and $\pi-\theta$ share a height. By contrast, adding $\pi$ s
 
 $$
 \begin{aligned}
-\sin(\pi-\theta)&=\sin\theta,\\
-\cos(\pi-\theta)&=-\cos\theta,\\
-\tan(\pi-\theta)&=-\tan\theta,\\
-\csc(\pi-\theta)&=\csc\theta,\\
-\sec(\pi-\theta)&=-\sec\theta,\\
-\cot(\pi-\theta)&=-\cot\theta.
+\sin(\pi-\theta)&=\sin\theta, &\csc(\pi-\theta)&=\csc\theta,\\
+\cos(\pi-\theta)&=-\cos\theta, &\sec(\pi-\theta)&=-\sec\theta,\\
+\tan(\pi-\theta)&=-\tan\theta, &\cot(\pi-\theta)&=-\cot\theta.
 \end{aligned}
 $$
 
 $$
 \begin{aligned}
-\sin(\theta+\pi)&=-\sin\theta,\\
-\cos(\theta+\pi)&=-\cos\theta,\\
-\csc(\theta+\pi)&=-\csc\theta,\\
-\sec(\theta+\pi)&=-\sec\theta.
+\sin(\theta+\pi)&=-\sin\theta, &\csc(\theta+\pi)&=-\csc\theta,\\
+\cos(\theta+\pi)&=-\cos\theta, &\sec(\theta+\pi)&=-\sec\theta.
 \end{aligned}
 $$
 
@@ -134,12 +122,9 @@ With $\phi=\pi/2-\theta$, the ratio $b/c$ gives both $\sin\theta$ and $\cos\phi$
 
 $$
 \begin{aligned}
-\sin(\pi/2-\theta)&=\cos\theta,\\
-\cos(\pi/2-\theta)&=\sin\theta,\\
-\tan(\pi/2-\theta)&=\cot\theta,\\
-\cot(\pi/2-\theta)&=\tan\theta,\\
-\sec(\pi/2-\theta)&=\csc\theta,\\
-\csc(\pi/2-\theta)&=\sec\theta.
+\sin(\pi/2-\theta)&=\cos\theta, &\cos(\pi/2-\theta)&=\sin\theta,\\
+\tan(\pi/2-\theta)&=\cot\theta, &\cot(\pi/2-\theta)&=\tan\theta,\\
+\sec(\pi/2-\theta)&=\csc\theta, &\csc(\pi/2-\theta)&=\sec\theta.
 \end{aligned}
 $$
 
@@ -164,26 +149,14 @@ A rotation through $A+B$ can be performed in two steps. Each step mixes the two 
 
 $$
 \begin{aligned}
-\sin(A+B)&=\sin A\cos B+\cos A\sin B,\\[3pt]
-\sin(A-B)&=\sin A\cos B-\cos A\sin B,\\[3pt]
-\cos(A+B)&=\cos A\cos B-\sin A\sin B,\\[3pt]
-\cos(A-B)&=\cos A\cos B+\sin A\sin B.
+\sin(A\pm B)&=\sin A\cos B\pm\cos A\sin B,\\
+\cos(A\pm B)&=\cos A\cos B\mp\sin A\sin B,\\
+\tan(A\pm B)&=\frac{\tan A\pm\tan B}{1\mp\tan A\tan B},\\
+\cot(A\pm B)&=\frac{\cot A\cot B\mp1}{\cot B\pm\cot A}.
 \end{aligned}
 $$
 
-$$
-\begin{aligned}
-\tan(A+B)&=\frac{\tan A+\tan B}{1-\tan A\tan B},\\[3pt]
-\tan(A-B)&=\frac{\tan A-\tan B}{1+\tan A\tan B}.
-\end{aligned}
-$$
-
-$$
-\begin{aligned}
-\cot(A+B)&=\frac{\cot A\cot B-1}{\cot A+\cot B},\\[3pt]
-\cot(A-B)&=\frac{\cot A\cot B+1}{\cot B-\cot A}.
-\end{aligned}
-$$
+Choose the upper signs throughout for addition and the lower signs throughout for subtraction.
 
 The sine and cosine identities work for every real $A,B$. In the tangent/cotangent forms all functions used must be defined and the resulting denominator must be nonzero. If a tangent or cotangent on the right is undefined, use the sine and cosine identities first and form their ratio if possible. Reciprocal formulas for secant and cosecant follow by taking the reciprocal of the respective sum/difference cosine or sine where it is nonzero.
 
@@ -210,9 +183,7 @@ Set the two angles equal in the addition formulas. Choose the form of $\cos 2\th
 $$
 \begin{aligned}
 \sin2\theta&=2\sin\theta\cos\theta,\\
-\cos2\theta&=\cos^2\theta-\sin^2\theta,\\
-&=2\cos^2\theta-1,\\
-&=1-2\sin^2\theta.
+\cos2\theta&=\cos^2\theta-\sin^2\theta=2\cos^2\theta-1=1-2\sin^2\theta.
 \end{aligned}
 $$
 
@@ -234,15 +205,13 @@ Express squared functions in terms of twice the angle:
 
 $$
 \begin{aligned}
-\sin^2\theta&=\frac{1-\cos2\theta}{2},\\
-\cos^2\theta&=\frac{1+\cos2\theta}{2}.
+\sin^2\theta&=\frac{1-\cos2\theta}{2}, & \cos^2\theta&=\frac{1+\cos2\theta}{2}.
 \end{aligned}
 $$
 
 $$
 \begin{aligned}
-\tan^2\theta&=\frac{1-\cos2\theta}{1+\cos2\theta},\\
-\cot^2\theta&=\frac{1+\cos2\theta}{1-\cos2\theta}.
+\tan^2\theta&=\frac{1-\cos2\theta}{1+\cos2\theta}, & \cot^2\theta&=\frac{1+\cos2\theta}{1-\cos2\theta}.
 \end{aligned}
 $$
 
@@ -268,8 +237,7 @@ To recover an unsquared function, first locate the half-angle on the circle. The
 
 $$
 \begin{aligned}
-\sin\frac\theta2&=\pm\sqrt{\frac{1-\cos\theta}{2}},\\[3pt]
-\cos\frac\theta2&=\pm\sqrt{\frac{1+\cos\theta}{2}},\\[3pt]
+\sin\frac\theta2&=\pm\sqrt{\frac{1-\cos\theta}{2}}, & \cos\frac\theta2&=\pm\sqrt{\frac{1+\cos\theta}{2}},\\
 \tan\frac\theta2 &=\pm\sqrt{\frac{1-\cos\theta}{1+\cos\theta}}.
 \end{aligned}
 $$
@@ -303,9 +271,9 @@ Multiplying two oscillations introduces a slow difference term and a faster sum 
 
 $$
 \begin{aligned}
-2\sin A\sin B&=\cos(A-B)-\cos(A+B),\\[3pt]
-2\cos A\cos B&=\cos(A-B)+\cos(A+B),\\[3pt]
-2\sin A\cos B&=\sin(A+B)+\sin(A-B),\\[3pt]
+2\sin A\sin B&=\cos(A-B)-\cos(A+B),\\
+2\cos A\cos B&=\cos(A-B)+\cos(A+B),\\
+2\sin A\cos B&=\sin(A+B)+\sin(A-B),\\
 2\cos A\sin B&=\sin(A+B)-\sin(A-B).
 \end{aligned}
 $$
@@ -319,9 +287,9 @@ For two waves of nearly equal frequency, the half-sum follows the rapid oscillat
 
 $$
 \begin{aligned}
-\sin A+\sin B &=2\sin\frac{A+B}{2}\cos\frac{A-B}{2},\\[3pt]
-\sin A-\sin B &=2\cos\frac{A+B}{2}\sin\frac{A-B}{2},\\[3pt]
-\cos A+\cos B &=2\cos\frac{A+B}{2}\cos\frac{A-B}{2},\\[3pt]
+\sin A+\sin B &=2\sin\frac{A+B}{2}\cos\frac{A-B}{2},\\
+\sin A-\sin B &=2\cos\frac{A+B}{2}\sin\frac{A-B}{2},\\
+\cos A+\cos B &=2\cos\frac{A+B}{2}\cos\frac{A-B}{2},\\
 \cos A-\cos B &=-2\sin\frac{A+B}{2}\sin\frac{A-B}{2}.
 \end{aligned}
 $$
@@ -335,9 +303,9 @@ A cubic response to a single sinusoid contains a contribution at three times the
 
 $$
 \begin{aligned}
-\sin3\theta&=3\sin\theta-4\sin^3\theta,\\
-\cos3\theta&=4\cos^3\theta-3\cos\theta,\\
+\sin3\theta&=3\sin\theta-4\sin^3\theta, &
 \sin^3\theta&=\frac{3\sin\theta-\sin3\theta}{4},\\
+\cos3\theta&=4\cos^3\theta-3\cos\theta, &
 \cos^3\theta&=\frac{3\cos\theta+\cos3\theta}{4}.
 \end{aligned}
 $$
@@ -357,8 +325,7 @@ If $u=\tan(\theta/2)$ is finite, then
 
 $$
 \begin{aligned}
-\sin\theta&=\frac{2u}{1+u^2},\\
-\cos\theta&=\frac{1-u^2}{1+u^2}.
+\sin\theta&=\frac{2u}{1+u^2}, & \cos\theta&=\frac{1-u^2}{1+u^2}.
 \end{aligned}
 $$
 

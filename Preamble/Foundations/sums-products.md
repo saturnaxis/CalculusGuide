@@ -16,11 +16,7 @@ The index $k$ is a dummy variable: renaming it consistently changes nothing. The
 :::{admonition} Example — Expand a sum
 :class: example
 
-$$
-\sum_{k=2}^5 (2k-1)=3+5+7+9=24.
-$$
-
-The index starts at two and the sum has four terms.
+The index starts at two and the sum has four terms: $\sum_{k=2}^5 (2k-1)=3+5+7+9=24$.
 :::
 
 ## Linearity, shifting and splitting indices
@@ -68,8 +64,9 @@ For nonnegative integer $n$,
 
 $$
 \begin{aligned}
+\sum_{k=1}^n 1&=n,&
 \sum_{k=1}^n k&=\frac{n(n+1)}2,\\
-\sum_{k=1}^n k^2&=\frac{n(n+1)(2n+1)}6,\\
+\sum_{k=1}^n k^2&=\frac{n(n+1)(2n+1)}6,&
 \sum_{k=1}^n k^3&=\left[\frac{n(n+1)}2\right]^2.
 \end{aligned}
 $$
@@ -90,7 +87,7 @@ Pairing the order $1+2+\cdots+n$ with its reverse gives $2S=n(n+1)$. To obtain t
 For $n\ge1$,
 
 $$
-S_n=a+ar+ar^2+\cdots+ar^{n-1}.
+S_n=\sum_{k=0}^{n-1}ar^k=a+ar+ar^2+\cdots+ar^{n-1}.
 $$
 
 Multiplying by $r$ and subtracting cancels all intermediate terms: $(1-r)S_n=a(1-r^n)$. Therefore
@@ -148,7 +145,18 @@ $$
 n!=\prod_{k=1}^n k,\qquad 0!=1.
 $$
 
-Products of matching ranges satisfy $\prod (a_k b_k)=(\prod a_k)(\prod b_k)$. A constant factor per term becomes a power, not a linear coefficient: $\prod_{k=m}^n (ca_k)=c^{n-m+1}\prod_{k=m}^n a_k$.
+For matching nonempty index ranges and a constant $c$ independent of $k$, the sum and product rules can be compared directly:
+
+$$
+\begin{aligned}
+\sum_{k=m}^n ca_k&=c\sum_{k=m}^n a_k,&
+\prod_{k=m}^n(ca_k)&=c^{n-m+1}\prod_{k=m}^n a_k,\\
+\sum_{k=m}^n(a_k+b_k)&=\sum_{k=m}^n a_k+\sum_{k=m}^n b_k,&
+\prod_{k=m}^n(a_k b_k)&=\left(\prod_{k=m}^n a_k\right)\left(\prod_{k=m}^n b_k\right).
+\end{aligned}
+$$
+
+A constant factor per term becomes a power in a product, not a linear coefficient.
 
 For $0\le k\le n$, the binomial coefficient is $\binom{n}{k}=n!/[k!(n-k)!]$. The finite binomial theorem is
 

@@ -8,18 +8,18 @@ A large fraction of the trigonometry used in physics can be reduced to geometry,
 
 Before choosing a sine or a cosine, sketch the reference axis from which the angle is measured. The component along that axis is the adjacent projection. A bearing measured from north therefore puts cosine on the north component.
 
-Take the positive $x$-axis as the reference direction and measure angles counterclockwise. A directed quantity of magnitude $R\ge0$ and angle $\theta$ has components
+Take the positive $x$-axis as the reference direction and measure angles counterclockwise. A directed quantity of magnitude $R\ge0$ and angle $\theta$ has components described by the following relationships.
+
+The forward and inverse relationships are
 
 $$
-R_x=R\cos\theta,\qquad R_y=R\sin\theta.
+\begin{aligned}
+R_x&=R\cos\theta,& R&=\sqrt{R_x^2+R_y^2},\\
+R_y&=R\sin\theta,& \theta&=\operatorname{atan2}(R_y,R_x).
+\end{aligned}
 $$
 
-Conversely,
-
-$$
-R=\sqrt{R_x^2+R_y^2},\qquad
-\theta=\operatorname{atan2}(R_y,R_x),\quad R>0.
-$$
+The inverse direction is defined only for $R>0$.
 
 The signs of the two components determine the quadrant. A compass bearing, measured clockwise from north, is a different angle convention: with $x$ east and $y$ north, a bearing $\beta$ gives $R_x=R\sin\beta$, $R_y=R\cos\beta$. Identify the reference axis before applying a formula.
 
@@ -29,11 +29,10 @@ The signs of the two components determine the quadrant. A compass bearing, measu
 A force of magnitude $20\,\mathrm N$ points at $120^\circ$ from positive $x$.
 
 $$
-F_x=(20\,\mathrm N)\cos120^\circ=-10\,\mathrm N,
-$$
-
-$$
-F_y=(20\,\mathrm N)\sin120^\circ=10\sqrt3\,\mathrm N.
+\begin{aligned}
+F_x&=(20\,\mathrm N)\cos120^\circ=-10\,\mathrm N,\\
+F_y&=(20\,\mathrm N)\sin120^\circ=10\sqrt3\,\mathrm N.
+\end{aligned}
 $$
 
 The negative horizontal component is consistent with quadrant II. Conversely, a vector with these components has magnitude $\sqrt{100+300}\,\mathrm N=20\,\mathrm N$. Using only $\arctan(F_y/F_x)$ would give $-60^\circ$, the opposite direction. Quadrant-aware reconstruction gives $120^\circ$.
@@ -93,21 +92,12 @@ If the two paths were perpendicular, the cross term would vanish and the formula
 
 Turn a sheet of graph paper under a stationary pencil. The pencil seems to turn clockwise relative to the grid as the paper turns counterclockwise. This reversal distinguishes a change of coordinates from a rotation of the point.
 
-Suppose a point $(x,y)$ rotates counterclockwise through $\alpha$ about the origin, while the original coordinate axes remain fixed. Writing $x=r\cos\theta$, $y=r\sin\theta$ and applying the angle-addition formulas gives
+Suppose a point $(x,y)$ rotates counterclockwise through $\alpha$ about the origin, while the original coordinate axes remain fixed. Writing $x=r\cos\theta$, $y=r\sin\theta$ and applying the angle-addition formulas gives an **active rotation** of a point or directed quantity. A **passive rotation** of axes through $\alpha$ leaves the point fixed and changes its coordinates. Compare the active coordinates $(X,Y)$ on the left with the passive coordinates $(x',y')$ on the right:
 
 $$
 \begin{aligned}
-X&=x\cos\alpha-y\sin\alpha,\\
-Y&=x\sin\alpha+y\cos\alpha.
-\end{aligned}
-$$
-
-This is an **active rotation** of a point or directed quantity. A **passive rotation** of axes through $\alpha$ leaves the point fixed and changes its coordinates:
-
-$$
-\begin{aligned}
-x'&=x\cos\alpha+y\sin\alpha,\\
-y'&=-x\sin\alpha+y\cos\alpha.
+X&=x\cos\alpha-y\sin\alpha,& x'&=x\cos\alpha+y\sin\alpha,\\
+Y&=x\sin\alpha+y\cos\alpha,& y'&=-x\sin\alpha+y\cos\alpha.
 \end{aligned}
 $$
 
@@ -140,11 +130,10 @@ A steeper launch buys time in the air at the cost of horizontal speed. The range
 For launch speed $v_0$, elevation angle $0<\theta<\pi/2$, constant downward gravitational acceleration of magnitude $g$, no air resistance, and equal launch and landing heights, the constant-acceleration model is
 
 $$
-x(t)=v_0\cos\theta\,t,
-$$
-
-$$
-y(t)=v_0\sin\theta\,t-\frac12gt^2.
+\begin{aligned}
+x(t)&=v_0\cos\theta\,t,&
+y(t)&=v_0\sin\theta\,t-\frac12gt^2.
+\end{aligned}
 $$
 
 Putting $y=0$ gives the launch time $t=0$ and return time $T=2v_0\sin\theta/g$. The range is consequently
@@ -187,7 +176,16 @@ $$
 q(\theta)=C\cos\theta+D\sin\theta.
 $$
 
-Define $R=\sqrt{C^2+D^2}$. If $R>0$, choose phase $\delta=\operatorname{atan2}(D,C)$ so $C=R\cos\delta$ and $D=R\sin\delta$. The cosine difference identity then gives
+The amplitude and phase follow from the coefficient pair:
+
+$$
+\begin{aligned}
+R&=\sqrt{C^2+D^2},& C&=R\cos\delta,\\
+\delta&=\operatorname{atan2}(D,C),& D&=R\sin\delta.
+\end{aligned}
+$$
+
+The phase formula requires $R>0$. The cosine difference identity then gives
 
 $$
 q(\theta)=R\cos(\theta-\delta).
@@ -237,13 +235,16 @@ q(t)=2A\cos(\pi\Delta f\,t)
            \cos(2\pi\bar f\,t),
 $$
 
-with $\bar f=(f_1+f_2)/2$ and $\Delta f=f_2-f_1$. If the frequencies are close but unequal, the rapid carrier at $\bar f$ has a slowly varying magnitude envelope
+For close but unequal frequencies and $A>0$, the rapid carrier has a slowly varying magnitude envelope $M(t)=2A|\cos(\pi\Delta f\,t)|$. The frequency and time relationships are
 
 $$
-M(t)=2A|\cos(\pi\Delta f\,t)|,
+\begin{aligned}
+\bar f&=\frac{f_1+f_2}{2},& \Delta f&=f_2-f_1,\\
+f_{\mathrm{beat}}&=|\Delta f|,& T_{\mathrm{beat}}&=\frac{1}{|\Delta f|}.
+\end{aligned}
 $$
 
-where $A>0$. Successive envelope maxima are separated by $1/|\Delta f|$, so the beat frequency is $|\Delta f|$, not $|\Delta f|/2$. The signed cosine multiplier repeats only after twice this interval. If the frequencies become equal there is no beat, just a sinusoid of amplitude $2A$. This envelope interpretation is particularly useful when the carrier is much faster than the modulation.
+Successive envelope maxima are separated by $T_{\mathrm{beat}}$, so the beat frequency is $|\Delta f|$, not $|\Delta f|/2$. The signed cosine multiplier repeats only after twice this interval. If the frequencies become equal there is no beat, just a sinusoid of amplitude $2A$. This envelope interpretation is particularly useful when the carrier is much faster than the modulation.
 
 ::::{admonition} Interactive — Beat patterns
 :class: interactive

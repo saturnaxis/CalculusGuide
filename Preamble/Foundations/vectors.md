@@ -21,18 +21,20 @@ The zero vector has zero magnitude and no unique direction. Unlike a point, a fr
 In the plane, for $\alpha$ measured from positive $x$,
 
 $$
-A_x=A\cos\alpha,\quad A_y=A\sin\alpha,\quad
-\alpha=\operatorname{atan2}(A_y,A_x).
+\begin{aligned}
+A_x&=A\cos\alpha,& A_y&=A\sin\alpha,\\
+A&=\sqrt{A_x^2+A_y^2},& \alpha&=\operatorname{atan2}(A_y,A_x).
+\end{aligned}
 $$
 
-Component signs determine the quadrant; see [coordinate systems](coordinate-systems.md) and [applications of trigonometry](trigonometric-applications.md).
+For a nonzero planar vector, component signs determine the quadrant; see [coordinate systems](coordinate-systems.md) and [applications of trigonometry](trigonometric-applications.md).
 
 ## Addition and scaling
 
 $$
 \begin{aligned}
 \mathbf A+\mathbf B&=(A_x+B_x,A_y+B_y,A_z+B_z),\\
-\mathbf A-\mathbf B&=\mathbf A+(-\mathbf B),\\
+\mathbf A-\mathbf B&=\mathbf A+(-\mathbf B),&
 c\mathbf A&=(cA_x,cA_y,cA_z).
 \end{aligned}
 $$
@@ -65,11 +67,7 @@ For example, $\mathbf A=(3,1)$ and $\mathbf B=(-1,2)$ give $\mathbf A+\mathbf B=
 :class: formula
 
 $$
-\begin{aligned}
-\mathbf A\cdot\mathbf B
-&=A_xB_x+A_yB_y+A_zB_z\\
-&=AB\cos\gamma,
-\end{aligned}
+\mathbf A\cdot\mathbf B=A_xB_x+A_yB_y+A_zB_z=AB\cos\gamma,
 $$
 
 where $\gamma$ is the angle between two nonzero vectors, $0\le\gamma\le\pi$. If either vector is zero the product is zero, but the angle is undefined.
@@ -81,7 +79,7 @@ For nonzero $\mathbf B$, the signed scalar component of $\mathbf A$ along $\math
 
 $$
 \begin{aligned}
-A_\parallel&=\frac{\mathbf A\cdot\mathbf B}{B},\\
+A_\parallel&=\frac{\mathbf A\cdot\mathbf B}{B},&
 \operatorname{proj}_{\mathbf B}\mathbf A
 &=\frac{\mathbf A\cdot\mathbf B}{B^2}\mathbf B.
 \end{aligned}
@@ -134,8 +132,8 @@ Expand the first row with signs $+,-,+$. In particular,
 
 $$
 \begin{aligned}
-\hat{\mathbf x}\times\hat{\mathbf y}&=\hat{\mathbf z},\\
-\hat{\mathbf y}\times\hat{\mathbf z}&=\hat{\mathbf x},\\
+\hat{\mathbf x}\times\hat{\mathbf y}&=\hat{\mathbf z},&
+\hat{\mathbf y}\times\hat{\mathbf z}&=\hat{\mathbf x},&
 \hat{\mathbf z}\times\hat{\mathbf x}&=\hat{\mathbf y}.
 \end{aligned}
 $$

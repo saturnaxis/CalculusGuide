@@ -2,6 +2,12 @@
 
 Newest release first. Every minor and milestone version receives a concise titled entry; chapter-transition milestones also receive a development narrative entry. Version format: X.Y.ZZ (two-digit minor).
 
+## 0.0.07 — Foundations equation organization and worked practice (2026-12-18)
+
+- Condensed equation grids and reference tables across fourteen sections; refined display spacing without altering imported CSS.
+- Added 37 individual narrated solutions and eight reproducible diagrams in numbers, algebra, equations and polynomial/rational functions.
+- Regression and source checks passed; strict build and browser verification blocked by unavailable Jupyter Book. See VERIFICATION.md.
+
 ## 0.0.06 — Functions and trigonometry revision (2026-12-18)
 
 - Expanded explanations and added eight reproducible diagrams across four Foundations sections. Grouped trigonometric relations in align grids.

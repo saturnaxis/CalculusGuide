@@ -14,11 +14,10 @@ For a real base $b>0$, $b\ne1$, the function $f(x)=b^x$ has domain $\mathbb R$ a
 Real powers of positive bases extend the rational powers discussed in [algebraic methods](algebra.md). In particular,
 
 $$
-b^{x+y}=b^x b^y,\qquad b^{x-y}=\frac{b^x}{b^y},
-$$
-
-$$
-(b^x)^y=b^{xy},\qquad b^{-x}=\frac1{b^x}.
+\begin{aligned}
+b^{x+y}&=b^x b^y, & b^{x-y}&=\frac{b^x}{b^y},\\
+(b^x)^y&=b^{xy}, & b^{-x}&=\frac1{b^x}.
+\end{aligned}
 $$
 
 For positive $a,b$, $(ab)^x=a^xb^x$. Positive bases are important: a negative base cannot be raised to every real exponent as a real-valued function.
@@ -63,17 +62,13 @@ $$
 \end{aligned}
 $$
 
-Change of base:
+The change-of-base formulas (first row) express both functions using base $e$. The inverse identities (second row) undo one operation with the other, for real $x$ and positive $u$.
 
 $$
-\log_b u=\frac{\ln u}{\ln b},\qquad
-b^x=e^{x\ln b}.
-$$
-
-Inverse identities:
-
-$$
-\ln(e^x)=x,\qquad e^{\ln u}=u\quad(u>0).
+\begin{aligned}
+\log_b u&=\frac{\ln u}{\ln b}, & b^x&=e^{x\ln b},\\
+\ln(e^x)&=x, & e^{\ln u}&=u.
+\end{aligned}
 $$
 :::
 
@@ -135,19 +130,14 @@ $$
 
 If $k>0$ it grows, if $k<0$ it decays. For time $t$ in seconds, $k$ has units $\mathrm{s^{-1}}$ so that $kt$ is dimensionless. An exponential or logarithmic argument must be a dimensionless number; in particular, use $\ln(Q/Q_0)$, not a logarithm of a dimensional quantity in isolation.
 
-For a decaying quantity it is convenient to use $\lambda=-k>0$ and the time constant $\tau=1/\lambda$:
+For decay, define $\lambda=-k>0$ and the time constant $\tau=1/\lambda$. For growth, the doubling time is the time needed for the quantity to increase by a factor of two. The two models and their characteristic times are summarized together.
 
-$$
-Q(t)=Q_0e^{-\lambda t}=Q_0e^{-t/\tau}.
-$$
+| Model | Quantity | Characteristic time |
+|---|---|---|
+| Growth ($k>0$) | $Q_0e^{kt}$ | $t_d=\ln2/k$ |
+| Decay ($\lambda>0$) | $Q_0e^{-\lambda t}=Q_0e^{-t/\tau}$ | $t_{1/2}=\tau\ln2=\ln2/\lambda$ |
 
-At $t=\tau$, the ratio is $1/e$. The half-life is obtained from $e^{-t_{1/2}/\tau}=1/2$, giving
-
-$$
-t_{1/2}=\tau\ln2=\frac{\ln2}{\lambda}.
-$$
-
-For growth, the doubling time is $\ln2/k$. Neither a doubling time nor a half-life is in general the same as a time constant.
+At $t=\tau$, the decaying quantity has fallen to $Q_0/e$. The half-life follows by setting $e^{-t_{1/2}/\tau}=1/2$ and taking natural logarithms. Similarly, setting $e^{kt_d}=2$ gives the doubling time. Neither a doubling time nor a half-life is in general the same as a time constant.
 
 :::{admonition} Example — Discharging capacitor
 :class: example

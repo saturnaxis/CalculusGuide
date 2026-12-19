@@ -89,3 +89,7 @@ Next: 0.0.06 modeling, approximation, and remaining reference material; comprehe
 - Eight Matplotlib illustrations generated and reviewed. Four AMS align grids in Trigonometric functions. Inherited custom.css and the student README are unchanged.
 - Headless Chromium using locally served build resources at 390×844, 820×1180 and 1440×900 in light and dark themes. Tested independent opening and closing of every new solution, checked for MathJax errors and page overflow, inspected representative phone views and checked the computed colors of the title bell glyphs. The browser test substituted local MathJax 3.2.2 for its CDN URL.
 - No live CDN, GitHub deployment or milestone release was exercised. No new external media.
+
+# Verification — 0.0.07
+
+Python unittest discovery: 11 tests passed. All five Node test scripts passed. Baseline headings and unchanged practice sections compared directly; 37 converted prompts checked against baseline. All 94 solution dropdowns counted. Math delimiters and environments balanced; figure paths and all 21 PNG files checked; imported CSS byte-identical. These checks do not certify every mathematical expression or rendered layout. Strict Jupyter Book build failed to start (executable missing); pip could not obtain pinned version. Post-build link check and desktop/tablet/mobile light/dark inspection remain pending. No remote deployment or milestone claimed.

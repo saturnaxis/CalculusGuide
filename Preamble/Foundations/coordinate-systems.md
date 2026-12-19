@@ -29,10 +29,8 @@ Write a point as $(\rho,\phi)$, with $\rho\ge0$ its planar distance from the ori
 
 $$
 \begin{aligned}
-x&=\rho\cos\phi,\\
-y&=\rho\sin\phi,\\
-\rho&=\sqrt{x^2+y^2},\\
-\phi&=\operatorname{atan2}(y,x)\pmod{2\pi}.
+x&=\rho\cos\phi, & \rho&=\sqrt{x^2+y^2},\\
+y&=\rho\sin\phi, & \phi&=\operatorname{atan2}(y,x)\pmod{2\pi}.
 \end{aligned}
 $$
 
@@ -49,13 +47,13 @@ For $(x,y)=(-3,-4)\,\mathrm m$, $\rho=5\,\mathrm m$. The reference angle is $\ar
 
 ## Cylindrical coordinates
 
-Cylindrical coordinates extend plane polar coordinates by adding the unchanged vertical coordinate. The ordered triple is $(\rho,\phi,z)$:
+Cylindrical coordinates extend plane polar coordinates by adding the unchanged vertical coordinate. The ordered triple is $(\rho,\phi,z)$. The horizontal conversion is the same as for plane polar coordinates:
 
 $$
 x=\rho\cos\phi,\qquad y=\rho\sin\phi.
 $$
 
-The planar radius and azimuth follow the same inverse formulas as in plane polar coordinates; $z$ is unchanged. On the $z$-axis, $\rho=0$ and azimuth is undefined. The spatial distance is $r=\sqrt{\rho^2+z^2}$. A cylinder about the $z$-axis is $\rho=a$; a horizontal plane is $z=\text{constant}$.
+Use the inverse formulas in the polar conversion reference above; $z$ is unchanged in both directions. On the $z$-axis, $\rho=0$ and azimuth is undefined. The spatial distance is $r=\sqrt{\rho^2+z^2}$. A cylinder about the $z$-axis is $\rho=a$; a horizontal plane is $z=\text{constant}$.
 
 :::{admonition} Example — A point near a long wire
 :class: example
@@ -68,23 +66,20 @@ A wire lies along the $z$-axis. At $(3,4,12)\,\mathrm{cm}$, the perpendicular di
 
 We use the physics convention $(r,\theta,\phi)$: $r$ is the distance from the origin, $\theta$ is the polar angle measured down from positive $z$, and $\phi$ is the azimuth measured from positive $x$ in the $xy$-plane. Thus $r\ge0$, $0\le\theta\le\pi$ and $0\le\phi<2\pi$. Some mathematics texts reverse the names $\theta$ and $\phi$; check the definitions rather than the letters alone.
 
-The horizontal projection has length $\rho=r\sin\theta$ and height is $z=r\cos\theta$.
+The horizontal projection has length $\rho=r\sin\theta$ and height is $z=r\cos\theta$. Together with $r=\sqrt{\rho^2+z^2}$, these relate spherical and cylindrical coordinates directly; the azimuth is unchanged wherever defined.
 
 :::{admonition} Reference — Spherical and Cartesian conversion
 :class: formula
 
 $$
 \begin{aligned}
-x&=r\sin\theta\cos\phi,\\
-y&=r\sin\theta\sin\phi,\\
-z&=r\cos\theta,\\
-r&=\sqrt{x^2+y^2+z^2},\\
-\theta&=\arccos(z/r),\quad r>0,\\
-\phi&=\operatorname{atan2}(y,x)\pmod{2\pi}.
+x&=r\sin\theta\cos\phi, & r&=\sqrt{x^2+y^2+z^2},\\
+y&=r\sin\theta\sin\phi, & \theta&=\arccos(z/r),\\
+z&=r\cos\theta, & \phi&=\operatorname{atan2}(y,x)\pmod{2\pi}.
 \end{aligned}
 $$
 
-At the origin both angles are undefined; on the nonzero $z$-axis the azimuth is undefined. On the positive axis $\theta=0$; on the negative axis $\theta=\pi$.
+The inverse polar-angle formula requires $r>0$. At the origin both angles are undefined; on the nonzero $z$-axis the azimuth is undefined. On the positive axis $\theta=0$; on the negative axis $\theta=\pi$.
 :::
 
 A sphere centered at the origin is $r=a$. A cone about the positive $z$-axis has constant $\theta$ with $0<\theta<\pi/2$. The equatorial plane away from the origin has $\theta=\pi/2$. Latitude $\lambda$ measured north from that plane corresponds to $\theta=\pi/2-\lambda$.

@@ -59,7 +59,6 @@ html[data-theme="dark"] figure figcaption, html[data-theme="dark"] figure figcap
 .bd-content .practice summary:focus-visible {outline:3px solid white;outline-offset:-3px;}
 @media(max-width:540px){
  .bd-content .practice .sd-card-body {padding:.65rem;}
- .bd-content .amsmath {font-size:.88em;}
 }
 .bd-content .admonition:is(.exercise,.formula,.example,.definition,.theorem,.interactive,.watch-video,.animation) > .admonition-title::after {
   filter:none !important; opacity:1; text-shadow:none !important;
@@ -67,3 +66,25 @@ html[data-theme="dark"] figure figcaption, html[data-theme="dark"] figure figcap
 /* These unreferenced lookup grids use align with notag. Suppress Sphinx's
    separate block counter without affecting numbered derivations elsewhere. */
 #trigonometric-functions .amsmath > .eqno {display:none;}
+
+/* Compact display mathematics without shrinking glyphs or clipping wide grids.
+   Keep overflow on the rendered equation, including on narrow screens. */
+.bd-content div.math:is(.display, .notranslate),
+.bd-content div.amsmath {
+  margin-block: .65em;
+  min-width: 0;
+  max-width: 100%;
+}
+.bd-content mjx-container[jax="CHTML"][display="true"],
+.bd-content mjx-container[jax="SVG"][display="true"] {
+  margin-block: .45em;
+  padding-block: .25em;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+/* Avoid stacking wrapper and renderer margins for Sphinx/MyST displays. */
+.bd-content div.math > mjx-container[display="true"],
+.bd-content div.amsmath > mjx-container[display="true"] {
+  margin-block: 0;
+}

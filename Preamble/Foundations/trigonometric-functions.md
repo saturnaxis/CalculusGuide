@@ -59,8 +59,8 @@ For a circle of any radius, divide each signed coordinate by $r$ to recover the 
 :class: formula
 
 \begin{align}
-\sin\theta &= \frac{y}{r}, & \csc\theta &= \frac{r}{y}, \notag\\[5pt]
-\cos\theta &= \frac{x}{r}, & \sec\theta &= \frac{r}{x}, \notag\\[5pt]
+\sin\theta &= \frac{y}{r}, & \csc\theta &= \frac{r}{y}, \notag\\
+\cos\theta &= \frac{x}{r}, & \sec\theta &= \frac{r}{x}, \notag\\
 \tan\theta &= \frac{y}{x}, & \cot\theta &= \frac{x}{y}. \notag
 \end{align}
 
@@ -115,16 +115,16 @@ Watch what happens as the radius approaches the vertical axis. The height stays 
 
 A function is periodic if $f(\theta+T)=f(\theta)$ for every angle in its domain, with $T>0$. Its fundamental period is its smallest positive period. Sine, cosine, secant and cosecant repeat every $2\pi$; tangent and cotangent repeat every $\pi$ because reversing both coordinate signs leaves their ratios unchanged.
 
-For integer $n$, the real domains, ranges and fundamental periods are:
+For integer $n$, the real domains, ranges and fundamental periods are grouped below by reciprocal pair:
 
 | Function | Excluded angles | Range | Period |
 |---|---|---|---|
 | $\sin$ | none | $[-1,1]$ | $2\pi$ |
+| $\csc$ | $n\pi$ | $(-\infty,-1]\cup[1,\infty)$ | $2\pi$ |
 | $\cos$ | none | $[-1,1]$ | $2\pi$ |
+| $\sec$ | $\pi/2+n\pi$ | $(-\infty,-1]\cup[1,\infty)$ | $2\pi$ |
 | $\tan$ | $\pi/2+n\pi$ | $\mathbb R$ | $\pi$ |
 | $\cot$ | $n\pi$ | $\mathbb R$ | $\pi$ |
-| $\sec$ | $\pi/2+n\pi$ | $(-\infty,-1]\cup[1,\infty)$ | $2\pi$ |
-| $\csc$ | $n\pi$ | $(-\infty,-1]\cup[1,\infty)$ | $2\pi$ |
 
 Tangent, cotangent, secant and cosecant have vertical asymptotes at their excluded angles. Never connect their graph across one of these discontinuities.
 
@@ -145,19 +145,27 @@ $$
 q(t)=q_c+A\cos(\omega t+\phi).
 $$
 
-For $A>0$, $\omega>0$, $q_c$ is the mean or equilibrium value, $A$ is the amplitude, $\omega$ is angular frequency, and $\phi$ is phase at $t=0$. The argument must be dimensionless (in radians). The extrema are $q_c\pm A$. Because the cosine repeats after an angle increment $2\pi$, the period $T$ satisfies $\omega T=2\pi$. The same cycle can be described by its duration or by the number of cycles per second.
+For $A>0$ and $\omega>0$, the parameters describe the shape and timing of the oscillation. The argument must be dimensionless (in radians).
 
-\begin{align}
-T &= \frac{2\pi}{\omega}, & f &= \frac{1}{T}, \notag\\[4pt]
-\omega &= 2\pi f, & f &= \frac{\omega}{2\pi}. \notag
-\end{align}
+| Parameter | Meaning | Related quantity |
+|---|---|---|
+| $q_c$ | Mean or equilibrium | Extrema $q_c\pm A$ |
+| $A$ | Amplitude | Peak-to-peak excursion $2A$ |
+| $\omega$ | Angular frequency | Period $T=2\pi/\omega$ |
+| $\phi$ | Phase at $t=0$ | Time shift $t_0=-\phi/\omega$ |
+
+One cycle advances the phase by $2\pi$, so $\omega T=2\pi$. Frequency counts cycles per unit time:
+
+$$
+f=\frac1T=\frac{\omega}{2\pi},\qquad \omega=2\pi f.
+$$
 
 If $t$ is measured in seconds, $\omega$ is in $\mathrm{rad\,s^{-1}}$, $T$ in seconds, and $f$ in hertz. Amplitude has the same units as $q$. A negative $A$ can be absorbed by adding $\pi$ to the phase; a negative angular frequency reverses phase progression. A constant function ($A=0$ or $\omega=0$) has no unique fundamental period.
 
 The phase can also be written
 
 $$
-\omega t+\phi=\omega(t-t_0),\qquad t_0=-\frac{\phi}{\omega}.
+\omega t+\phi=\omega(t-t_0).
 $$
 
 Positive $\phi$ shifts the cosine left for positive $\omega$. Sine and cosine represent the same type of oscillation with a phase difference of $\pi/2$.
@@ -208,20 +216,13 @@ First isolate a trigonometric function, then find all points having the required
 
 A horizontal line at height $u$ generally cuts the unit circle twice. A vertical line at $x=u$ does the same for cosine. The second angle follows by reflecting the first point across the appropriate axis.
 
-\begin{align}
-\sin\theta=u & & \alpha&=\arcsin u, \notag\\
-\cos\theta=u & & \beta&=\arccos u, \notag\\
-\tan\theta=u & & \gamma&=\arctan u. \notag
-\end{align}
+| Equation | Principal angle | All solutions |
+|---|---|---|
+| $\sin\theta=u$ | $\alpha=\arcsin u$ | $\alpha+2n\pi$, $\pi-\alpha+2n\pi$ |
+| $\cos\theta=u$ | $\beta=\arccos u$ | $\pm\beta+2n\pi$ |
+| $\tan\theta=u$ | $\gamma=\arctan u$ | $\gamma+n\pi$ |
 
-Use the principal value from the matching row above. The first two rows require $|u|\le1$. The two columns below give the possible angles for sine and cosine.
-
-\begin{align}
-\theta&=\alpha+2n\pi, &\theta&=\pi-\alpha+2n\pi, \notag\\
-\theta&=\beta+2n\pi, &\theta&=-\beta+2n\pi. \notag
-\end{align}
-
-For tangent, opposite points have the same slope. A single family $\theta=\gamma+n\pi$ therefore includes both directions.
+The first two rows require $|u|\le1$. For tangent, opposite points have the same slope, so a single family includes both directions.
 
 Some families coincide at endpoints. Restrict to the requested interval and remove duplicates. If the equation contains a multiple of $\theta$ or a phase shift, solve for the entire argument first, then undo the transformation.
 

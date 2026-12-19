@@ -11,22 +11,30 @@ For $z=a+ib$ and $w=c+id$,
 
 $$
 \begin{aligned}
-z+w&=(a+c)+i(b+d),\\
-z-w&=(a-c)+i(b-d),\\
+z+w&=(a+c)+i(b+d),& z-w&=(a-c)+i(b-d),\\
 zw&=(ac-bd)+i(ad+bc).
 \end{aligned}
 $$
 
 The last rule follows by distributing terms and using $i^2=-1$. Complex multiplication is not a dot or cross product of the corresponding plane vectors.
 
-The conjugate and modulus are $\bar z=a-ib$ and $|z|=\sqrt{a^2+b^2}$. These give $z\bar z=|z|^2$ and, for $w\ne0$,
+Conjugation reflects a complex number across the real axis, while the modulus measures its distance from the origin:
+
+$$
+\begin{aligned}
+\bar z&=a-ib,& |z|&=\sqrt{a^2+b^2},\\
+z\bar z&=|z|^2,& |zw|&=|z||w|.
+\end{aligned}
+$$
+
+For $w\ne0$, division can be expressed using the conjugate:
 
 $$
 \frac zw=\frac{z\bar w}{|w|^2}
 =\frac{ac+bd+i(bc-ad)}{c^2+d^2}.
 $$
 
-Conjugation reverses the sign of the imaginary part. Also $\overline{zw}=\bar z\bar w$ and $|zw|=|z||w|$.
+Conjugation also distributes over multiplication: $\overline{zw}=\bar z\bar w$.
 
 :::{admonition} Example — Divide using a conjugate
 :class: example
@@ -42,7 +50,16 @@ Multiplying this result by $1-2i$ recovers $3+4i$.
 
 ## Polar form and argument
 
-For $z\ne0$ write $z=r(\cos\phi+i\sin\phi)$, where $r=|z|$ and $\phi$ is an argument. All arguments differ by integer multiples of $2\pi$. A common principal convention is $-\pi<\operatorname{Arg}z\le\pi$; use $\operatorname{atan2}(b,a)$ with that branch, rather than simply $\arctan(b/a)$. At $z=0$ the argument is undefined.
+For $z\ne0$ write $z=r(\cos\phi+i\sin\phi)$, where $r=|z|$ and $\phi$ is an argument. The Cartesian and polar conversions are
+
+$$
+\begin{aligned}
+a&=r\cos\phi,& r&=\sqrt{a^2+b^2},\\
+b&=r\sin\phi,& \phi&=\operatorname{atan2}(b,a).
+\end{aligned}
+$$
+
+The inverse angle uses the principal branch described below. All arguments differ by integer multiples of $2\pi$. A common principal convention is $-\pi<\operatorname{Arg}z\le\pi$; use $\operatorname{atan2}(b,a)$ with that branch, rather than simply $\arctan(b/a)$. At $z=0$ the argument is undefined.
 
 (euler-form)=
 ## Euler's formula
@@ -51,11 +68,10 @@ For $z\ne0$ write $z=r(\cos\phi+i\sin\phi)$, where $r=|z|$ and $\phi$ is an argu
 :class: formula
 
 $$
-\boxed{e^{i\phi}=\cos\phi+i\sin\phi}
-$$
-
-$$
+\begin{aligned}
+\boxed{e^{i\phi}=\cos\phi+i\sin\phi}\\
 z=re^{i\phi},\qquad \bar z=re^{-i\phi}.
+\end{aligned}
 $$
 
 For real $\phi$, $|e^{i\phi}|=1$. The angle is dimensionless and in radians.
@@ -98,7 +114,7 @@ Multiplication scales magnitudes and adds angles; division divides magnitudes an
 De Moivre's formula for integer $n$ is
 
 $$
-(\cos\phi+i\sin\phi)^n=\cos(n\phi)+i\sin(n\phi).
+(\cos\phi+i\sin\phi)^n=\cos(n\phi)+i\sin(n\phi)=e^{in\phi}.
 $$
 
 It follows by repeated multiplication for nonnegative integers and inversion for negative integers. Consequently, for $z=re^{i\phi}\ne0$ and positive integer $n$, the distinct $n$th roots are

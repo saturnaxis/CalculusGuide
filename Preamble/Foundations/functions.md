@@ -36,28 +36,31 @@ The domain is $[0,\infty)$ and range $[0,aT]$. Both formulas agree at the joinin
 
 ## Operations and composition
 
-On the intersection of their domains, two functions can be added, subtracted, and multiplied. The quotient $f/g$ additionally excludes points where $g(x)=0$. Composition is a different operation:
+On the intersection of their domains, two functions can be added, subtracted, and multiplied. The quotient $f/g$ additionally excludes points where $g(x)=0$. Composition is a different operation. The two orders are
 
 $$
-(f\circ g)(x)=f(g(x)).
+\begin{aligned}
+(f\circ g)(x)&=f(g(x)), & (g\circ f)(x)&=g(f(x)).
+\end{aligned}
 $$
 
-The input must belong to the domain of $g$ and its output must belong to the domain of $f$.
+For $f\circ g$, the input must belong to the domain of $g$ and its output must belong to the domain of $f$. The reverse order has the corresponding reversed restrictions.
 
 :::{admonition} Example — Composition
 :class: example
 
 Let $f(u)=\sqrt u$ and $g(x)=x^2-9$. Read $f\circ g$ from right to left. Apply $g$ first, then take the square root of its output.
 
-$$
-(f\circ g)(x)=\sqrt{x^2-9}.
-$$
-
-The square root requires $x^2-9\ge0$. This means $|x|\ge3$, giving the domain $(-\infty,-3]\cup[3,\infty)$. Reversing the order puts the square root first. Only nonnegative inputs can enter that first step.
+For the first order, the square root requires $x^2-9\ge0$, or $|x|\ge3$. Reversing the order puts the square root first, requiring $x\ge0$. Compare the resulting rules:
 
 $$
-(g\circ f)(x)=(\sqrt x)^2-9=x-9,\qquad x\ge0.
+\begin{aligned}
+(f\circ g)(x)&=\sqrt{x^2-9}, & |x|&\ge3,\\
+(g\circ f)(x)&=(\sqrt x)^2-9=x-9, & x&\ge0.
+\end{aligned}
 $$
+
+The respective domains are $(-\infty,-3]\cup[3,\infty)$ and $[0,\infty)$.
 
 Composition generally does not commute. Domain restrictions from the original inner function remain after simplifying.
 :::
@@ -92,10 +95,12 @@ Interchanging input and output swaps the coordinates. Restricting the parabola t
 :::{admonition} Example — Inverting a calibration
 :class: example
 
-A sensor calibrated by $V=V_0+ST$, with nonzero sensitivity $S$, relates voltage to temperature. The inverse is
+A sensor calibrated by $V=V_0+ST$, with nonzero sensitivity $S$, relates voltage to temperature. The calibration and its inverse are
 
 $$
-T(V)=\frac{V-V_0}{S}.
+\begin{aligned}
+V(T)&=V_0+ST, & T(V)&=\frac{V-V_0}{S}.
+\end{aligned}
 $$
 
 For $V_0=0.50\,\mathrm V$, $S=0.020\,\mathrm{V\,K^{-1}}$ and $V=1.10\,\mathrm V$, $T=30\,\mathrm K$. The inverse is used only within the physical calibration range.
@@ -105,13 +110,21 @@ For $V_0=0.50\,\mathrm V$, $S=0.020\,\mathrm{V\,K^{-1}}$ and $V=1.10\,\mathrm V$
 
 To track a feature such as a peak, ask which new input gives the old argument $u$. Solving $B(x-h)=u$ gives $x=h+u/B$. This division explains why doubling the factor inside a function cuts horizontal distances in half.
 
-The graph of
+For $A,B\ne0$, the transformed graph and its point mapping are
 
 $$
-y=A f(B(x-h))+k
+\begin{aligned}
+y&=Af(B(x-h))+k,\\
+(u,f(u))&\mapsto(h+u/B,Af(u)+k).
+\end{aligned}
 $$
 
-with $A,B\ne0$ can be obtained from $f$ by horizontal scaling by $1/|B|$ and reflection if $B<0$, translation by $h$, vertical scaling by $|A|$ and reflection if $A<0$, and vertical translation by $k$. A point $(u,f(u))$ maps to $(h+u/B,Af(u)+k)$.
+| Parameter | Effect on the graph |
+|---|---|
+| $B$ | Horizontal scale $1/\lvert B\rvert$; reflection about the vertical axis before translation if $B<0$. |
+| $h$ | Horizontal translation by $h$. |
+| $A$ | Vertical scale $\lvert A\rvert$; reflection about the horizontal axis before translation if $A<0$. |
+| $k$ | Vertical translation by $k$. |
 
 ::::{admonition} Interactive — Transforming graphs
 :class: interactive
