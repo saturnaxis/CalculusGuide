@@ -2,7 +2,7 @@
 
 The guide is organized by mathematical topic rather than the week in which a technique happens to be taught. Use the search bar, chapter titles, worked examples, and formula entries to locate a method.
 
-Each section develops the mathematics and then illustrates its use, often with a physics problem. Practice exercises range from straightforward calculations to applications. Selected solutions allow you to check calculations independently.
+Each section develops the mathematics and then illustrates its use, often with a physics problem. Practice exercises range from straightforward calculations to applications. Expandable worked solutions allow you to check calculations independently.
 
 Interactive figures are optional: their sliders or other controls change mathematical quantities and show the corresponding result. Animations display change or geometry that a static illustration may not make immediately apparent. Video links supplement, rather than replace, the written explanations.
 

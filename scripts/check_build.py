@@ -18,9 +18,9 @@ class Links(HTMLParser):
 
 # Expected practice and illustration inventory for all Foundations pages.
 PRACTICE_PAGES = {
-    'mathematical-modeling': (6, ()),
+    'mathematical-modeling': (6, ('model-residual.png',)),
     'dimensional-analysis': (6, ()),
-    'approximations': (6, ()),
+    'approximations': (6, ('small-angle-error.png',)),
     'cumulative-practice': (8, ()),
 
     'algebra': (10, ('algebra-factoring-area.png', 'algebra-completing-square.png')),
@@ -32,9 +32,9 @@ PRACTICE_PAGES = {
     'functions': (10, ('composition-paths.png', 'inverse-reflection.png')),
     'numbers': (8, ('number-line-intervals.png', 'absolute-value-distance.png')),
     'polynomials-rationals': (9, ('polynomial-root-multiplicity.png', 'polynomial-rational.png', 'rational-oblique-asymptote.png')),
-    'sums-products': (14, ()),
+    'sums-products': (14, ('telescoping-cancellation.png',)),
     'trigonometric-applications': (16, ('outside-altitude.png', 'trig-rotations.png', 'phase-sum.png')),
-    'trigonometric-functions': (13, ('one-radian.png', 'unit-projections.png', 'trig-six-functions.png')),
+    'trigonometric-functions': (13, ('one-radian.png', 'unit-projections.png', 'trig-six-functions.png', 'quadrant-directions.png')),
     'trigonometric-identities': (18, ('angle-reflection.png', 'complements.png')),
     'vectors': (14, ('vector-components.png', 'vector-projection.png', 'vector-cross-product.png')),
 }

@@ -139,6 +139,13 @@ $$
 
 The two fractions combine to give the original summand. The same cancellation appears in discrete changes and integration.
 
+:::{figure} ../../_static/figures/telescoping-cancellation.png
+:alt: Three expanded reciprocal differences with the two interior pairs marked for cancellation.
+:width: 440px
+
+For three terms, only the first and last reciprocals survive.
+:::
+
 ## Product notation and factorials
 
 Product notation plays the same role for repeated multiplication that sigma notation plays for repeated addition.

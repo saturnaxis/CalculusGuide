@@ -95,7 +95,7 @@ The exact values for $0$, $\pi/6$, $\pi/4$, $\pi/3$, and $\pi/2$ come from right
 | $60^\circ$ | $\pi/3$ | $\sqrt3/2$ | $1/2$ | $\sqrt3$ |
 | $90^\circ$ | $\pi/2$ | $1$ | $0$ | undefined |
 
-Use a **reference angle**, the nonnegative acute angle between the terminal ray and the horizontal axis (including the axis cases $0,\pi/2$), and the appropriate quadrant signs to extend these values. Angles that differ by $2\pi n$ with integer $n$ have the same terminal ray.
+Use a **reference angle**, the nonnegative angle no greater than $\pi/2$ between the terminal ray and the horizontal axis (including the axis cases $0,\pi/2$), and the appropriate quadrant signs to extend these values. Angles that differ by $2\pi n$ with integer $n$ have the same terminal ray.
 
 :::{admonition} Example — Beyond the first quadrant
 :class: example
@@ -212,7 +212,7 @@ $\sin^{-1}(\sin(5\pi/6))=\sin^{-1}(1/2)=\pi/6$, not $5\pi/6$. Both angles have s
 :::{admonition} Note — Quadrant considerations
 :class: important
 
-The principal value $\tan^{-1}(y/x)$ lies between $-\pi/2$ and $\pi/2$. Opposite rays have the same slope, so the signs of both components are needed to reconstruct a direction. For an angle measured counterclockwise from positive $x$ in $[0,2\pi)$, use:
+For $x\ne0$, the principal value $\tan^{-1}(y/x)$ lies between $-\pi/2$ and $\pi/2$. Opposite rays have the same slope, so the signs of both components are needed to reconstruct a direction. For an angle measured counterclockwise from positive $x$ in $[0,2\pi)$, use:
 
 | Quadrant | Signs of $(x,y)$ | Direction |
 |---|---|---|
@@ -224,6 +224,13 @@ The principal value $\tan^{-1}(y/x)$ lies between $-\pi/2$ and $\pi/2$. Opposite
 On the positive and negative $x$-axes the directions are $0$ and $\pi$; on the positive and negative $y$-axes they are $\pi/2$ and $3\pi/2$. At the origin the direction is undefined. For the alternative principal range $(-\pi,\pi]$, subtract $2\pi$ from any direction greater than $\pi$.
 
 For example, $(-1,1)$ has slope $-1$. The inverse tangent gives $-\pi/4$, but adding $\pi$ gives the correct quadrant-II direction $3\pi/4$.
+:::
+
+:::{figure} ../../_static/figures/quadrant-directions.png
+:alt: Four rays in the four quadrants with angles pi/4, 3pi/4, 5pi/4 and 7pi/4.
+:width: 440px
+
+Opposite rays have the same slope but directions differing by $\pi$.
 :::
 
 ## Solving trigonometric equations

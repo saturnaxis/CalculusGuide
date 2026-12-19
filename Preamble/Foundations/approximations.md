@@ -54,6 +54,13 @@ Convert degrees to radians before applying these formulas. There is no universal
 A ray makes an angle of $0.05\,\mathrm{rad}$ with an axis. At an axial distance of $10\,\mathrm m$, its transverse displacement is $10\tan(0.05)\,\mathrm m\approx0.5004\,\mathrm m$. The small-angle model gives $0.5000\,\mathrm m$, with relative error about $0.083\%$.
 :::
 
+:::{figure} ../../_static/figures/small-angle-error.png
+:alt: Sine and its linear approximation with shaded difference increasing away from zero.
+:width: 440px
+
+The difference between $\sin\theta$ and $\theta$ grows away from zero.
+:::
+
 ## Dominant terms and limiting regimes
 
 When $|x|\gg a>0$, the ratio $a/|x|$ is small. For example,

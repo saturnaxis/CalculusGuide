@@ -2,6 +2,12 @@
 
 Newest release first. Every minor and milestone version receives a concise titled entry; chapter-transition milestones also receive a development narrative entry. Version format: X.Y.ZZ (two-digit minor).
 
+## 0.0.10 — Foundations final refinement (2026-12-18)
+
+- Added four original diagrams for quadrant directions, telescoping sums, model residuals and small-angle error.
+- Clarified inverse-tangent domain and reference-angle wording; updated solution guidance.
+- Added narrow-column overflow safeguards and extended figure regression inventory. Actual mobile rendering and strict build remain to be verified.
+
 ## 0.0.09 — Analytical Foundations, modeling and cumulative practice (2026-12-18)
 
 - Standardized analytical inverse trigonometric notation and centralized quadrant corrections; retained computational functions in code.

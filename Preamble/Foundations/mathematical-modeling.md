@@ -41,6 +41,13 @@ This does not establish that the underlying relationship is linear. Additional m
 A spring stretches by $0.02\,\mathrm m$ under a force of $4\,\mathrm N$ and by $0.05\,\mathrm m$ under $10\,\mathrm N$. Assuming $F=kx+b$, the slope is $k=(10-4)/(0.05-0.02)=200\,\mathrm{N/m}$ and the intercept is zero. A measurement at $0.03\,\mathrm m$ can test the predicted force of $6\,\mathrm N$.
 :::
 
+:::{figure} ../../_static/figures/model-residual.png
+:alt: Linear spring model with two calibration points and an illustrative third point above the line.
+:width: 440px
+
+An illustrative third measurement of $6.5\,\mathrm N$ at $0.03\,\mathrm m$ has residual $+0.5\,\mathrm N$.
+:::
+
 ## Testing a model
 
 Check units, signs, special cases and the range of validity. Interpolation estimates values between measured inputs; extrapolation extends beyond them and may fail when the underlying assumptions change. A discrepancy may indicate measurement uncertainty, an incorrect parameter or an inadequate model.

@@ -88,3 +88,21 @@ html[data-theme="dark"] figure figcaption, html[data-theme="dark"] figure figcap
 .bd-content div.amsmath > mjx-container[display="true"] {
   margin-block: 0;
 }
+
+/* Narrow reading columns: keep overflow local, never shrink mathematics. */
+@media (max-width: 1024px) {
+  .bd-main, .bd-content, .bd-article-container, .bd-content article,
+  .bd-content section, .bd-content .admonition, .bd-content .sd-card-body {
+    min-width: 0;
+  }
+  .bd-content div.amsmath, .bd-content div.math.display {
+    max-width: 100%; overflow-x: auto;
+  }
+  .bd-content .table-responsive { max-width: 100%; overflow-x: auto; }
+  .bd-content iframe.interactive-frame { max-width: 100%; box-sizing: border-box; }
+}
+@media (max-width: 540px) {
+  .bd-content .admonition { overflow-wrap: break-word; }
+  .bd-content figure { max-width: 100%; margin-inline: auto; }
+  .bd-content .practice > details.etamu-dropdown { box-sizing: border-box; min-width: 0; }
+}
