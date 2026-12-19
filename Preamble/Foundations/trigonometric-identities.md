@@ -481,7 +481,11 @@ Evaluate $\sin(\pi-\pi/6)$ and $\cos(\pi+\pi/3)$.
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-Reflection across the vertical axis preserves height, so $\sin(\pi-\pi/6)=\sin(\pi/6)=1/2$. A half turn reverses the horizontal coordinate, giving $\cos(\pi+\pi/3)=-\cos(\pi/3)=-1/2$.
+Reflection across the vertical axis preserves height, so $\sin(\pi-\pi/6)=\sin(\pi/6)=1/2$. A half turn reverses the horizontal coordinate, giving
+
+$$
+\cos(\pi+\pi/3)=-\cos(\pi/3)=-1/2.
+$$
 ```
 ::::
 
@@ -505,7 +509,11 @@ Find $\cos(15^\circ)$ exactly.
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-Write $15^\circ=45^\circ-30^\circ$. The cosine difference rule adds the two products, giving $(\sqrt2/2)(\sqrt3/2)+(\sqrt2/2)(1/2)=(\sqrt6+\sqrt2)/4$.
+Write $15^\circ=45^\circ-30^\circ$. The cosine difference rule adds the two products, giving
+
+$$
+(\sqrt2/2)(\sqrt3/2)+(\sqrt2/2)(1/2)=(\sqrt6+\sqrt2)/4.
+$$
 ```
 ::::
 
@@ -529,7 +537,14 @@ If $\sin\theta=3/5$ and $\theta$ is in quadrant II, find $\sin2\theta$ and $\cos
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-The Pythagorean identity gives $|\cos\theta|=4/5$. Quadrant II selects $-4/5$. Thus $\sin(2\theta)=2(3/5)(-4/5)=-24/25$ and $\cos(2\theta)=(16-9)/25=7/25$.
+The Pythagorean identity gives $|\cos\theta|=4/5$. Quadrant II selects $-4/5$. Thus
+
+$$
+\begin{aligned}
+\sin(2\theta)&=2(3/5)(-4/5)=-24/25,\\
+\cos(2\theta)&=(16-9)/25=7/25.
+\end{aligned}
+$$
 ```
 ::::
 
@@ -632,12 +647,25 @@ Both fractions have denominator $1+u^2=5$. The sine numerator is $2u=4$ and the 
 ::::{admonition} Practice problem 17 — Length of a sum
 :class: exercise practice
 
-Prove that $(\sin A+\sin B)^2+(\cos A+\cos B)^2=2+2\cos(A-B)$.
+Prove that
+
+$$
+\begin{aligned}
+(\sin A+\sin B)^2 &+ (\cos A+\cos B)^2\\
+                  &= 2+2\cos(A-B).
+\end{aligned}
+$$
 
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-Expand both squares. Pair the squared terms for each angle using $\sin^2 A+\cos^2 A=1$ and the same relation for $B$. Together they contribute $2$. The cross terms give $2(\cos A\cos B+\sin A\sin B)=2\cos(A-B)$, proving the result.
+Expand both squares. Pair the squared terms for each angle using $\sin^2 A+\cos^2 A=1$ and the same relation for $B$. Together they contribute $2$. The cross terms give
+
+$$
+2(\cos A\cos B+\sin A\sin B)=2\cos(A-B),
+$$
+
+proving the result.
 ```
 ::::
 
@@ -649,6 +677,12 @@ Rewrite $K_0\sin^2\theta+U_0\cos^2\theta$ so its constant and oscillating parts 
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-Replace each square by its power-reduction formula. The constant halves add, while the cosine terms have opposite signs. This yields $(K_0+U_0)/2+[(U_0-K_0)/2]\cos(2\theta)$. The coefficient of the varying term vanishes exactly when $K_0=U_0$.
+Replace each square by its power-reduction formula. The constant halves add, while the cosine terms have opposite signs. This yields
+
+$$
+(K_0+U_0)/2+[(U_0-K_0)/2]\cos(2\theta).
+$$
+
+The coefficient of the varying term vanishes exactly when $K_0=U_0$.
 ```
 ::::

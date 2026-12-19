@@ -204,7 +204,16 @@ Complete the square in $2x^2-12x+7$ and find its minimum.
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-Factor out 2 from the quadratic and linear terms. Half the resulting linear coefficient $-6$ is $-3$; its square is 9. Therefore $2(x^2-6x)+7=2[(x-3)^2-9]+7=2(x-3)^2-11$. The squared term is nonnegative and vanishes at $x=3$, so the minimum is $-11$.
+Factor out 2 from the quadratic and linear terms. Half the resulting linear coefficient $-6$ is $-3$; its square is 9. Therefore,
+
+$$
+\begin{aligned}
+2(x^2-6x)+7 &= 2[(x-3)^2-9]+7\\
+            &= 2(x-3)^2-11.
+\end{aligned}
+$$
+
+The squared term is nonnegative and vanishes at $x=3$, so the minimum is $-11$.
 ```
 ::::
 

@@ -186,7 +186,17 @@ For example, $A=2$, $f=0.5\,\mathrm{Hz}$, $\phi=0$, and $q_c=1$ give a maximum o
 :::{admonition} Example — Oscillation parameters
 :class: example
 
-For $x(t)=(0.060\,\mathrm m)\cos[(4\pi\,\mathrm{rad\,s^{-1}})t+\pi/3]$, the amplitude is $0.060\,\mathrm m$, the period is $0.50\,\mathrm s$, and the frequency is $2\,\mathrm{Hz}$. At $t=0$, $x(0)=0.030\,\mathrm m$. Relative to the zero-phase cosine, the shift is $t_0=-(\pi/3)/(4\pi\,\mathrm{s^{-1}})=-1/12\,\mathrm s$.
+For the oscillation
+
+$$
+x(t)=(0.060\,\mathrm m)\cos[(4\pi\,\mathrm{rad\,s^{-1}})t+\pi/3],
+$$
+
+the amplitude is $0.060\,\mathrm m$, the period is $0.50\,\mathrm s$, and the frequency is $2\,\mathrm{Hz}$. At $t=0$, $x(0)=0.030\,\mathrm m$. Relative to the zero-phase cosine, the shift is
+
+$$
+t_0=-(\pi/3)/(4\pi\,\mathrm{s^{-1}})=-1/12\,\mathrm s.
+$$
 :::
 
 (trig-inverse)=
@@ -205,7 +215,13 @@ Thus $\sin(\sin^{-1} u)=u$ for $u\in[-1,1]$, but $\sin^{-1}(\sin\theta)=\theta$ 
 :::{admonition} Example — Principal values are not every solution
 :class: example
 
-$\sin^{-1}(\sin(5\pi/6))=\sin^{-1}(1/2)=\pi/6$, not $5\pi/6$. Both angles have sine $1/2$, but only $\pi/6$ belongs to the principal range.
+The principal-value calculation gives
+
+$$
+\sin^{-1}(\sin(5\pi/6))=\sin^{-1}(1/2)=\pi/6.
+$$
+
+It gives $\pi/6$, not $5\pi/6$. Both angles have sine $1/2$, but only $\pi/6$ belongs to the principal range.
 :::
 
 (trig-quadrants)=
@@ -397,7 +413,11 @@ Find a cosine model with positive amplitude $4\,\mathrm{cm}$, period $0.20\,\mat
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-A positive cosine peaks at zero phase. Measure time from the requested peak and use $\omega=2\pi/T=10\pi\,\mathrm{s^{-1}}$. One model is $x(t)=(4\,\mathrm{cm})\cos[(10\pi\,\mathrm{s^{-1}})(t-0.05\,\mathrm s)]$.
+A positive cosine peaks at zero phase. Measure time from the requested peak and use $\omega=2\pi/T=10\pi\,\mathrm{s^{-1}}$. One model is
+
+$$
+x(t)=(4\,\mathrm{cm})\cos[(10\pi\,\mathrm{s^{-1}})(t-0.05\,\mathrm s)].
+$$
 ```
 ::::
 

@@ -18,7 +18,11 @@ The index $k$ is a dummy variable: renaming it consistently changes nothing. The
 :::{admonition} Example — Expand a sum
 :class: example
 
-The index starts at two and the sum has four terms: $\sum_{k=2}^5 (2k-1)=3+5+7+9=24$.
+The index starts at two and the sum has four terms:
+
+$$
+\sum_{k=2}^5 (2k-1)=3+5+7+9=24.
+$$
 :::
 
 ## Linearity, shifting and splitting indices
@@ -276,7 +280,11 @@ Evaluate $\sum_{k=0}^7(1/3)^k$ exactly.
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-There are eight terms with first term $1$ and ratio $1/3$. The geometric-sum formula gives $(1-3^{-8})/(1-1/3)=3280/2187$.
+There are eight terms with first term $1$ and ratio $1/3$. The geometric-sum formula gives
+
+$$
+(1-3^{-8})/(1-1/3)=3280/2187.
+$$
 ```
 ::::
 
@@ -336,7 +344,15 @@ Expand $(2-x)^3$.
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-Apply the binomial theorem with terms $2$ and $-x$. The coefficients are $1,3,3,1$, so the expansion is $2^3+3(2^2)(-x)+3(2)(-x)^2+(-x)^3=8-12x+6x^2-x^3$.
+Apply the binomial theorem with terms $2$ and $-x$. The coefficients are $1,3,3,1$, so the expansion is
+
+$$
+\begin{aligned}
+(2-x)^3 &= 2^3+3(2^2)(-x)\\
+        &{}+3(2)(-x)^2+(-x)^3\\
+        &= 8-12x+6x^2-x^3.
+\end{aligned}
+$$
 ```
 ::::
 
@@ -372,6 +388,12 @@ During four successive $0.5\,\mathrm m$ steps the constant forces are $2,4,-1,3\
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-For each step, multiply the signed force along the displacement by the step length. Since every step has the same length, factor it out of the sum: $W=(2+4-1+3)(0.5)\,\mathrm{N\,m}=4\,\mathrm J$. The negative force contributes negative work.
+For each step, multiply the signed force along the displacement by the step length. Since every step has the same length, factor it out of the sum:
+
+$$
+W=(2+4-1+3)(0.5)\,\mathrm{N\,m}=4\,\mathrm J.
+$$
+
+The negative force contributes negative work.
 ```
 ::::

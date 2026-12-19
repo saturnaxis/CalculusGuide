@@ -44,7 +44,11 @@ Thus $a=1/2$ and $b=-1/2$, so $P=C\sqrt{\ell/g}$. Dimensional analysis cannot de
 
 ## Unit conversions
 
-Multiply by conversion factors equal to one, retaining units until they cancel. For instance, $72\,\mathrm{km/h}\,(1000\,\mathrm m/1\,\mathrm{km})(1\,\mathrm h/3600\,\mathrm s)=20\,\mathrm{m/s}$.
+Multiply by conversion factors equal to one, retaining units until they cancel. For instance,
+
+$$
+72\,\mathrm{km/h}\,(1000\,\mathrm m/1\,\mathrm{km})(1\,\mathrm h/3600\,\mathrm s)=20\,\mathrm{m/s}.
+$$
 
 ## Practice problems
 

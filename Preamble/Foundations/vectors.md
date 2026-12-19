@@ -217,7 +217,11 @@ Find displacement from $(1,2,3)$ to $(-2,4,7)$.
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-Subtract the initial position from the final position component by component: $(-2-1,4-2,7-3)=(-3,2,4)$.
+Subtract the initial position from the final position component by component:
+
+$$
+(-2-1,4-2,7-3)=(-3,2,4).
+$$
 ```
 ::::
 
@@ -301,7 +305,16 @@ Find $(1,2,3)\times(4,-1,2)$ and verify orthogonality to the first vector.
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-Apply the component formula for the cross product to obtain $(2\cdot2-3(-1),3\cdot4-1\cdot2,1(-1)-2\cdot4)=(7,10,-9)$. Its dot product with the first vector is $7+20-27=0$, confirming orthogonality.
+Apply the component formula for the cross product to obtain
+
+$$
+\begin{aligned}
+&(2\cdot2-3(-1),\,3\cdot4-1\cdot2,\,1(-1)-2\cdot4)\\
+&\qquad=(7,10,-9).
+\end{aligned}
+$$
+
+Its dot product with the first vector is $7+20-27=0$, confirming orthogonality.
 ```
 ::::
 
@@ -361,7 +374,13 @@ Evaluate $\hat{\mathbf x}\times(\hat{\mathbf x}\times\hat{\mathbf y})$ using the
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-Use $\mathbf A\times(\mathbf B\times\mathbf C)=\mathbf B(\mathbf A\cdot\mathbf C)-\mathbf C(\mathbf A\cdot\mathbf B)$. Here the dot products are zero and one, respectively, so the result is $-\hat{\mathbf y}$.
+Use
+
+$$
+\mathbf A\times(\mathbf B\times\mathbf C)=\mathbf B(\mathbf A\cdot\mathbf C)-\mathbf C(\mathbf A\cdot\mathbf B).
+$$
+
+Here the dot products are zero and one, respectively, so the result is $-\hat{\mathbf y}$.
 ```
 ::::
 

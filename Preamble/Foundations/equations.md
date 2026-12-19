@@ -187,7 +187,13 @@ Solve $\sqrt{x+2}=x$ over the real numbers.
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-The right side must be nonnegative, so $x\ge0$. Squaring gives $x^2-x-2=(x-2)(x+1)=0$. Reject $-1$ and check $\sqrt{2+2}=2$. Thus $x=2$.
+The right side must be nonnegative, so $x\ge0$. Squaring gives
+
+$$
+x^2-x-2=(x-2)(x+1)=0.
+$$
+
+Reject $-1$ and check $\sqrt{2+2}=2$. Thus $x=2$.
 ```
 ::::
 
@@ -247,7 +253,13 @@ A particle's position in metres is $x=4+3t-t^2$ with $t$ in seconds. At what non
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-Set the position to zero and multiply by $-1$: $t^2-3t-4=(t-4)(t+1)=0$. The roots are $4$ and $-1$ seconds. Only $t=4\,\mathrm s$ satisfies the nonnegative-time restriction.
+Set the position to zero and multiply by $-1$:
+
+$$
+t^2-3t-4=(t-4)(t+1)=0.
+$$
+
+The roots are $4$ and $-1$ seconds. Only $t=4\,\mathrm s$ satisfies the nonnegative-time restriction.
 ```
 ::::
 

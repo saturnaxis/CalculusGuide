@@ -68,7 +68,11 @@ $$
 \frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}.
 $$
 
-The triangle area is $\tfrac12bc\sin A=\tfrac12ca\sin B=\tfrac12ab\sin C$.
+The triangle area is
+
+$$
+\tfrac12bc\sin A=\tfrac12ca\sin B=\tfrac12ab\sin C.
+$$
 :::
 
 The cosine law follows by placing adjacent sides along directions separated by $C$: subtract the endpoints $(a,0)$ and $(b\cos C,b\sin C)$ and compute the squared distance. The sine law follows by equating the three area formulas and dividing by $abc/2$. The cosine law handles two sides and their included angle, or three known sides. The sine law handles a known opposite side-angle pair, but two sides and a nonincluded angle can give zero, one, or two triangles: $\sin B$ alone may not distinguish $B$ from $\pi-B$.
@@ -196,7 +200,13 @@ The two terms combine into a single sinusoid because they have the same frequenc
 :::{admonition} Example — Combining same-frequency motions
 :class: example
 
-Let $q(t)=(3\,\mathrm{cm})\cos\omega t+(4\,\mathrm{cm})\sin\omega t$. Its amplitude is $5\,\mathrm{cm}$ and its phase in the cosine-minus convention satisfies $\cos\delta=3/5$, $\sin\delta=4/5$:
+Let
+
+$$
+q(t)=(3\,\mathrm{cm})\cos\omega t+(4\,\mathrm{cm})\sin\omega t.
+$$
+
+Its amplitude is $5\,\mathrm{cm}$ and its phase in the cosine-minus convention satisfies $\cos\delta=3/5$, $\sin\delta=4/5$:
 
 $$
 q(t)=(5\,\mathrm{cm})\cos(\omega t-\delta),

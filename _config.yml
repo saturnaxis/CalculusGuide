@@ -37,6 +37,7 @@ sphinx:
       - media.css
     html_js_files:
       - frame-size.js
+      - sidebar-controls.js
     # Jupyter Book auto-loads every CSS/JS under _static. Copy standalone
     # interactive assets through html_extra_path to keep their code isolated.
     html_extra_path:

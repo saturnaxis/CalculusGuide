@@ -38,7 +38,13 @@ This does not establish that the underlying relationship is linear. Additional m
 :::{admonition} Example — Spring calibration
 :class: example
 
-A spring stretches by $0.02\,\mathrm m$ under a force of $4\,\mathrm N$ and by $0.05\,\mathrm m$ under $10\,\mathrm N$. Assuming $F=kx+b$, the slope is $k=(10-4)/(0.05-0.02)=200\,\mathrm{N/m}$ and the intercept is zero. A measurement at $0.03\,\mathrm m$ can test the predicted force of $6\,\mathrm N$.
+A spring stretches by $0.02\,\mathrm m$ under a force of $4\,\mathrm N$ and by $0.05\,\mathrm m$ under $10\,\mathrm N$. Assuming $F=kx+b$, the slope is
+
+$$
+k=(10-4)/(0.05-0.02)=200\,\mathrm{N/m},
+$$
+
+and the intercept is zero. A measurement at $0.03\,\mathrm m$ can test the predicted force of $6\,\mathrm N$.
 :::
 
 :::{figure} ../../_static/figures/model-residual.png

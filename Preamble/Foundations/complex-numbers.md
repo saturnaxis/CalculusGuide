@@ -107,7 +107,13 @@ $$
 \sin\phi=\frac{e^{i\phi}-e^{-i\phi}}{2i}.
 $$
 
-Expanding the product of two cosine expressions and grouping conjugates yields $2\cos A\cos B=\cos(A+B)+\cos(A-B)$. The exponential notation is another route to the product-to-sum identities.
+Expanding the product of two cosine expressions and grouping conjugates yields
+
+$$
+2\cos A\cos B=\cos(A+B)+\cos(A-B).
+$$
+
+The exponential notation is another route to the product-to-sum identities.
 
 ## Products, powers and roots
 
@@ -256,7 +262,14 @@ Write $2e^{-i\pi/3}$ in Cartesian form.
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-Apply Euler’s formula: $2e^{-i\pi/3}=2[\cos(-\pi/3)+i\sin(-\pi/3)]=1-i\sqrt3$.
+Apply Euler’s formula:
+
+$$
+\begin{aligned}
+2e^{-i\pi/3} &= 2[\cos(-\pi/3)+i\sin(-\pi/3)]\\
+             &= 1-i\sqrt3.
+\end{aligned}
+$$
 ```
 ::::
 

@@ -2,6 +2,12 @@
 
 Newest release first. Every minor and milestone version receives a concise titled entry; chapter-transition milestones also receive a development narrative entry. Version format: X.Y.ZZ (two-digit minor).
 
+## 0.0.11 — Foundations mobile reading fixes (2026-12-19)
+
+- Restored the visible book and page-contents controls on narrow screens.
+- Kept long equations readable in Foundations prose and worked solutions without forcing the whole page to scroll.
+- This minor patch does not add content, start Chapter 1, or change the release workflow.
+
 ## 0.0.10 — Foundations final refinement (2026-12-18)
 
 - Added four original diagrams for quadrant directions, telescoping sums, model residuals and small-angle error.

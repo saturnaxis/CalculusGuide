@@ -199,7 +199,11 @@ Simplify $e^{3x}e^{-x}/e^{x+2}$.
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-When multiplying powers with the same base, add their exponents; when dividing, subtract the denominator exponent. Thus $e^{3x}e^{-x}/e^{x+2}=e^{3x-x-(x+2)}=e^{x-2}$.
+When multiplying powers with the same base, add their exponents; when dividing, subtract the denominator exponent. Thus
+
+$$
+e^{3x}e^{-x}/e^{x+2}=e^{3x-x-(x+2)}=e^{x-2}.
+$$
 ```
 ::::
 
@@ -223,7 +227,14 @@ Expand $\log_2(x^3/y^2)$ for $x,y>0$.
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-Apply the quotient rule first, then the power rule to each logarithm. Since $x,y>0$, both rules apply without additional restrictions: $\log_2(x^3/y^2)=\log_2(x^3)-\log_2(y^2)=3\log_2x-2\log_2y$.
+Apply the quotient rule first, then the power rule to each logarithm. Since $x,y>0$, both rules apply without additional restrictions:
+
+$$
+\begin{aligned}
+\log_2(x^3/y^2) &= \log_2(x^3)-\log_2(y^2)\\
+               &= 3\log_2x-2\log_2y.
+\end{aligned}
+$$
 ```
 ::::
 

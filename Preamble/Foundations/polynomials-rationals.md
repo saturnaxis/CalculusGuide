@@ -191,7 +191,13 @@ Find any holes and vertical/horizontal asymptotes of $(x^2-9)/[(x-3)(x+1)]$.
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-Factor the numerator as $(x-3)(x+3)$ and cancel the common factor, retaining $x\ne3,-1$. The reduced expression is $(x+3)/(x+1)=1+2/(x+1)$. At $x=3$ its value is $3/2$, giving a hole at $(3,3/2)$. The remaining denominator zero gives the vertical asymptote $x=-1$. The remainder term $2/(x+1)$ tends to zero at large $|x|$, so the horizontal asymptote is $y=1$.
+Factor the numerator as $(x-3)(x+3)$ and cancel the common factor, retaining $x\ne3,-1$. The reduced expression is
+
+$$
+(x+3)/(x+1)=1+2/(x+1).
+$$
+
+At $x=3$ its value is $3/2$, giving a hole at $(3,3/2)$. The remaining denominator zero gives the vertical asymptote $x=-1$. The remainder term $2/(x+1)$ tends to zero at large $|x|$, so the horizontal asymptote is $y=1$.
 ```
 ::::
 

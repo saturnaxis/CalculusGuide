@@ -49,7 +49,11 @@ Polar curves sometimes allow signed radial values: $(-\rho,\phi)$ represents the
 :::{admonition} Example — A point in quadrant III
 :class: example
 
-For $(x,y)=(-3,-4)\,\mathrm m$, $\rho=5\,\mathrm m$. The reference angle is $\tan^{-1}(4/3)$, but the point lies in quadrant III, so $\phi=\pi+\tan^{-1}(4/3)\approx4.069\,\mathrm{rad}$ in the chosen range.
+For $(x,y)=(-3,-4)\,\mathrm m$, $\rho=5\,\mathrm m$. The reference angle is $\tan^{-1}(4/3)$, but the point lies in quadrant III. In the chosen range,
+
+$$
+\phi=\pi+\tan^{-1}(4/3)\approx4.069\,\mathrm{rad}.
+$$
 :::
 
 ## Cylindrical coordinates

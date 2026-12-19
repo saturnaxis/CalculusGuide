@@ -253,7 +253,11 @@ Find the distance and midpoint between $(-3,2)$ and $(5,8)$.
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-The coordinate differences are $8$ and $6$. By the Pythagorean theorem, the distance is $\sqrt{8^2+6^2}=10$. Average the corresponding coordinates to obtain the midpoint $((-3+5)/2,(2+8)/2)=(1,5)$.
+The coordinate differences are $8$ and $6$. By the Pythagorean theorem, the distance is $\sqrt{8^2+6^2}=10$. Average the corresponding coordinates to obtain the midpoint
+
+$$
+((-3+5)/2,(2+8)/2)=(1,5).
+$$
 ```
 ::::
 
@@ -301,7 +305,13 @@ Find the perpendicular distance from $(1,-2)$ to the line $4x-3y+2=0$.
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-Use the point-to-line distance formula with $A=4$, $B=-3$, and $C=2$. Substitution gives $d=|4(1)-3(-2)+2|/\sqrt{4^2+(-3)^2}=12/5$. The absolute value ensures a nonnegative distance.
+Use the point-to-line distance formula with $A=4$, $B=-3$, and $C=2$. Substitution gives
+
+$$
+d=|4(1)-3(-2)+2|/\sqrt{4^2+(-3)^2}=12/5.
+$$
+
+The absolute value ensures a nonnegative distance.
 ```
 ::::
 
@@ -380,7 +390,13 @@ The positive squared term is $y^2/4$, so the transverse axis is vertical. Here $
 ::::{admonition} Practice problem 12 — Standard form
 :class: exercise practice
 
-Put $9x^2+4y^2+18x-16y-11=0$ in standard form; identify the conic and center.
+Put the equation
+
+$$
+9x^2+4y^2+18x-16y-11=0
+$$
+
+in standard form; identify the conic and center.
 
 ```{dropdown} Solution
 :class-container: etamu-dropdown
@@ -421,6 +437,10 @@ A dish has parabolic cross-section $y=x^2/(4p)$ for coordinates measured in metr
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-The parameter $p$ is the vertex-to-focus distance. Rearrange the cross-section to get $p=x^2/(4y)$. At the edge, $p=(0.60\,\mathrm m)^2/[4(0.15\,\mathrm m)]=0.60\,\mathrm m$.
+The parameter $p$ is the vertex-to-focus distance. Rearrange the cross-section to get $p=x^2/(4y)$. At the edge,
+
+$$
+p=(0.60\,\mathrm m)^2/[4(0.15\,\mathrm m)]=0.60\,\mathrm m.
+$$
 ```
 ::::

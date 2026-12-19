@@ -190,7 +190,11 @@ A distance of $0.0450\,\mathrm{km}$ is covered in $3.00\,\mathrm{s}$. Find the a
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-Convert the distance using the exact factor $1000\,\mathrm{m/km}$ to obtain $45.0\,\mathrm{m}$. Divide the distance by the elapsed time: $v=45.0\,\mathrm{m}/(3.00\,\mathrm{s})=15.0\,\mathrm{m\,s^{-1}}$.
+Convert the distance using the exact factor $1000\,\mathrm{m/km}$ to obtain $45.0\,\mathrm{m}$. Divide the distance by the elapsed time:
+
+$$
+v=45.0\,\mathrm{m}/(3.00\,\mathrm{s})=15.0\,\mathrm{m\,s^{-1}}.
+$$
 ```
 ::::
 

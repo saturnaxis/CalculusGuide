@@ -13,7 +13,11 @@ A displacement is $(-3,4)\,\mathrm m$. Find its length and azimuth in $[0,2\pi)$
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-The length is $\sqrt{9+16}=5\,\mathrm m$. The point is in quadrant II, so $\phi=\pi-\tan^{-1}(4/3)\approx2.214\,\mathrm{rad}$.
+The length is $\sqrt{9+16}=5\,\mathrm m$. The point is in quadrant II, so
+
+$$
+\phi=\pi-\tan^{-1}(4/3)\approx2.214\,\mathrm{rad}.
+$$
 ```
 ::::
 
@@ -73,7 +77,11 @@ A force model $F_k=2k\,\mathrm N$ acts over five successive steps of length $0.2
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-Sum the products: $W=0.4\sum_{k=1}^5 k\,\mathrm J=0.4(15)\,\mathrm J=6\,\mathrm J$.
+Sum the products:
+
+$$
+W=0.4\sum_{k=1}^5 k\,\mathrm J=0.4(15)\,\mathrm J=6\,\mathrm J.
+$$
 ```
 ::::
 
