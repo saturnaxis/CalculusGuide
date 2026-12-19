@@ -103,7 +103,20 @@ def main():
     for name, (count, figures) in PRACTICE_PAGES.items():
         path = base / "Preamble/Foundations" / (name + ".html")
         content = BeautifulSoup(path.read_text(encoding="utf-8"), "html.parser")
+<<<<<<< HEAD
         verify_practice(content, name, count, figures, path, base)
+=======
+        boxes = content.select("article .exercise.practice")
+        assert len(boxes) == count, name
+        for i, box in enumerate(boxes, 1):
+            assert box.select_one(".admonition-title").get_text().startswith(f"Practice problem {i} —")
+            solution, = box.select("details.etamu-dropdown")
+            assert not solution.has_attr("open") and solution.summary.get_text(strip=True) == "Solution"
+            assert solution.select_one(".sd-summary-content p").get_text(strip=True)
+        assert len(content.select("article figure img")) >= 2, name
+        if name == "trigonometric-functions":
+            assert content.select_one("article .amsmath"), ("Missing aligned equations in trigonometric functions")
+>>>>>>> de8f330745398ba140b67e40f6e39e46da7013d1
     # Standalone iframe scripts and styles must not leak into ordinary pages.
     for page in base.rglob("*.html"):
         if "_static" in page.relative_to(base).parts or "_downloads" in page.relative_to(base).parts:
