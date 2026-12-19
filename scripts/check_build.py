@@ -16,16 +16,22 @@ class Links(HTMLParser):
             if name in ("href", "src", "poster") and val:
                 self.urls.append(val)
 
-# Preserve the existing 57 exercises and cover the 37 converted in v0.0.07.
+# Expected practice and illustration inventory for all Foundations pages.
 PRACTICE_PAGES = {
-    "functions": (10, ()),
-    "trigonometric-functions": (13, ()),
-    "trigonometric-identities": (18, ()),
-    "trigonometric-applications": (16, ()),
-    "numbers": (8, ("number-line-intervals.png", "absolute-value-distance.png")),
-    "algebra": (10, ("algebra-factoring-area.png", "algebra-completing-square.png")),
-    "equations": (10, ("equations-sign-chart.png", "equations-line-intersection.png")),
-    "polynomials-rationals": (9, ("polynomial-root-multiplicity.png", "rational-oblique-asymptote.png")),
+    'algebra': (10, ('algebra-factoring-area.png', 'algebra-completing-square.png')),
+    'analytic-geometry': (15, ('conic-sections.png',)),
+    'complex-numbers': (14, ()),
+    'coordinate-systems': (12, ()),
+    'equations': (10, ('equations-sign-chart.png', 'equations-line-intersection.png')),
+    'exponentials-logarithms': (13, ('exp-log.png',)),
+    'functions': (10, ('composition-paths.png', 'inverse-reflection.png')),
+    'numbers': (8, ('number-line-intervals.png', 'absolute-value-distance.png')),
+    'polynomials-rationals': (9, ('polynomial-root-multiplicity.png', 'polynomial-rational.png', 'rational-oblique-asymptote.png')),
+    'sums-products': (14, ()),
+    'trigonometric-applications': (16, ('outside-altitude.png', 'trig-rotations.png', 'phase-sum.png')),
+    'trigonometric-functions': (13, ('one-radian.png', 'unit-projections.png', 'trig-six-functions.png')),
+    'trigonometric-identities': (18, ('angle-reflection.png', 'complements.png')),
+    'vectors': (14, ()),
 }
 
 
@@ -46,12 +52,14 @@ def verify_practice(content, name, count, figures, path, base):
         narrative = solution.select_one(".sd-summary-content p")
         assert narrative and narrative.get_text(strip=True), f"{context}: missing solution narrative"
     images = article.select("figure img")
-    assert len(images) >= 2, f"{name}: missing expected illustrations"
+    assert len(images) >= len(figures), f"{name}: missing expected illustrations"
     for filename in figures:
         assert (base / "_static/figures" / filename).is_file(), f"{name}: missing static figure {filename}"
         matches = [img for img in images if Path(unquote(urlsplit(img.get("src", "")).path)).name == filename]
         assert matches, f"{name}: figure {filename} not embedded in article"
         for img in matches:
+            caption = img.find_parent("figure").find("figcaption")
+            assert caption and caption.get_text(strip=True), f"{name}: missing figure caption for {filename}"
             assert img.get("alt", "").strip(), f"{name}: missing alternative text for {filename}"
             target = path.parent / unquote(urlsplit(img["src"]).path)
             assert target.is_file(), f"{name}: broken figure reference {img['src']}"

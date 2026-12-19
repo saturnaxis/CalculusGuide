@@ -5,6 +5,8 @@ An exponential function describes change by a constant factor over equal increme
 
 ## Exponential functions
 
+Unlike a polynomial, an exponential places the variable in the exponent. Equal increments of the input therefore produce equal multiplicative changes in the output.
+
 :::{admonition} Definition — Exponential function
 :class: definition
 
@@ -34,6 +36,8 @@ Growth and decay (left); the natural exponential and its inverse (right). The ex
 
 (exponential-log-rules)=
 ## Logarithms and their laws
+
+To recover the exponent from a known exponential value, use the inverse operation: the logarithm.
 
 :::{admonition} Definition — Logarithm
 :class: definition
@@ -175,38 +179,158 @@ An increase in intensity by a factor of $100$ is $20\,\mathrm{dB}$. Doubling int
 
 ## Practice problems
 
-:::{admonition} Exercises
-:class: exercise
+::::{admonition} Practice problem 1 — Negative fractional exponents
+:class: exercise practice
 
-1. Express $8^{-2/3}$ exactly.
-2. Simplify $e^{3x}e^{-x}/e^{x+2}$.
-3. Find the real domain of $\ln(9-x^2)$.
-4. Expand $\log_2(x^3/y^2)$ for $x,y>0$.
-5. Express $\log_5 11$ using natural logarithms.
-6. Solve $2^{x+2}=32$.
-7. Solve $e^{2x}=9$.
-8. Solve $\ln(x+4)-\ln x=\ln3$.
-9. Solve $(1/3)^{x-1}\le 1/27$.
-10. An isotope has half-life $6\,\mathrm h$. What fraction remains after $15\,\mathrm h$?
-11. A detector signal decreases as $S(t)=S_0e^{-t/\tau}$. It reaches $S_0/5$ after $8\,\mathrm s$. Find $\tau$.
-12. Compare the intensity levels of two signals with $I_2/I_1=0.01$.
-13. Two positive activity measurements at $t=0$ and $t=4\,\mathrm s$ are $A_0$ and $A_0e^{-2}$; find the decay constant and half-life.
-:::
+Express $8^{-2/3}$ exactly.
 
-```{dropdown} Answers and selected solutions
+```{dropdown} Solution
 :class-container: etamu-dropdown
 
-1. $1/4$.
-2. $e^{x-2}$.
-3. $(-3,3)$.
-4. $3\log_2x-2\log_2y$.
-5. $\ln11/\ln5$.
-6. $x=3$.
-7. $x=(\ln9)/2=\ln3$.
-8. Domain $x>0$; $(x+4)/x=3$, so $x=2$.
-9. $x-1\ge3$, so $x\ge4$.
-10. $2^{-15/6}=2^{-5/2}\approx0.177$.
-11. $\tau=(8\,\mathrm s)/\ln5\approx4.97\,\mathrm s$.
-12. $\Delta\beta=-20\,\mathrm{dB}$.
-13. $\lambda=2/(4\,\mathrm s)=0.50\,\mathrm{s^{-1}}$ and $t_{1/2}=\ln2/\lambda\approx1.39\,\mathrm s$.
+The denominator of the exponent indicates a cube root, and the negative sign indicates a reciprocal. Since $\sqrt[3]{8}=2$, we obtain $8^{-2/3}=1/2^2=1/4$.
 ```
+::::
+
+::::{admonition} Practice problem 2 — Exponential simplification
+:class: exercise practice
+
+Simplify $e^{3x}e^{-x}/e^{x+2}$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+When multiplying powers with the same base, add their exponents; when dividing, subtract the denominator exponent. Thus $e^{3x}e^{-x}/e^{x+2}=e^{3x-x-(x+2)}=e^{x-2}$.
+```
+::::
+
+::::{admonition} Practice problem 3 — Logarithmic domain
+:class: exercise practice
+
+Find the real domain of $\ln(9-x^2)$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+A real logarithm requires a strictly positive argument. Therefore $9-x^2>0$, or $x^2<9$. This is equivalent to $-3<x<3$, giving the domain $(-3,3)$. The endpoints are excluded because the logarithm of zero is undefined.
+```
+::::
+
+::::{admonition} Practice problem 4 — Logarithmic expansion
+:class: exercise practice
+
+Expand $\log_2(x^3/y^2)$ for $x,y>0$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Apply the quotient rule first, then the power rule to each logarithm. Since $x,y>0$, both rules apply without additional restrictions: $\log_2(x^3/y^2)=\log_2(x^3)-\log_2(y^2)=3\log_2x-2\log_2y$.
+```
+::::
+
+::::{admonition} Practice problem 5 — Change of base
+:class: exercise practice
+
+Express $\log_5 11$ using natural logarithms.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Use the change-of-base formula with the natural logarithm. Dividing the natural logarithm of the argument by that of the original base gives $\log_5 11=\ln11/\ln5$.
+```
+::::
+
+::::{admonition} Practice problem 6 — Exponential equation with base 2
+:class: exercise practice
+
+Solve $2^{x+2}=32$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Write $32=2^5$. Because the exponential function with base 2 is one-to-one, equate the exponents: $x+2=5$. Subtracting 2 gives $x=3$.
+```
+::::
+
+::::{admonition} Practice problem 7 — Natural exponential equation
+:class: exercise practice
+
+Solve $e^{2x}=9$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Take the natural logarithm of both positive sides to obtain $2x=\ln9$. Divide by 2 and use $9=3^2$ to find $x=(\ln9)/2=\ln3$.
+```
+::::
+
+::::{admonition} Practice problem 8 — Logarithmic equation
+:class: exercise practice
+
+Solve $\ln(x+4)-\ln x=\ln3$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+The logarithms require $x>0$. Combine them using the quotient rule to obtain $\ln((x+4)/x)=\ln3$. Equating arguments gives $x+4=3x$, hence $x=2$, which satisfies the domain.
+```
+::::
+
+::::{admonition} Practice problem 9 — Exponential inequality
+:class: exercise practice
+
+Solve $(1/3)^{x-1}\le 1/27$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Rewrite $1/27=(1/3)^3$. Since the base is between zero and one, the exponential is decreasing, so $x-1\ge3$. Thus $x\ge4$.
+```
+::::
+
+::::{admonition} Practice problem 10 — Radioactive half-life
+:class: exercise practice
+
+An isotope has half-life $6\,\mathrm h$. What fraction remains after $15\,\mathrm h$?
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Divide the elapsed time by the half-life to obtain $15/6=2.5$ half-lives. The remaining fraction is $2^{-5/2}\approx0.177$.
+```
+::::
+
+::::{admonition} Practice problem 11 — Signal time constant
+:class: exercise practice
+
+A detector signal decreases as $S(t)=S_0e^{-t/\tau}$. It reaches $S_0/5$ after $8\,\mathrm s$. Find $\tau$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Divide by $S_0$ and take natural logarithms: $-(8\,\mathrm s)/\tau=-\ln5$. Solving gives $\tau=(8\,\mathrm s)/\ln5\approx4.97\,\mathrm s$.
+```
+::::
+
+::::{admonition} Practice problem 12 — Intensity levels
+:class: exercise practice
+
+Compare the intensity levels of two signals with $I_2/I_1=0.01$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Use the intensity-level difference $\beta_2-\beta_1=10\log_{10}(I_2/I_1)\,\mathrm{dB}$. Since $0.01=10^{-2}$, the second signal is $20\,\mathrm{dB}$ lower.
+```
+::::
+
+::::{admonition} Practice problem 13 — Decay constant and half-life
+:class: exercise practice
+
+Two positive activity measurements at $t=0$ and $t=4\,\mathrm s$ are $A_0$ and $A_0e^{-2}$; find the decay constant and half-life.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Assuming a single exponential decay law, compare $A(4\,\mathrm s)/A_0=e^{-2}$ with $e^{-\lambda(4\,\mathrm s)}$. Equating exponents gives $\lambda=0.50\,\mathrm{s^{-1}}$. Setting the remaining fraction to one half gives $t_{1/2}=\ln2/\lambda\approx1.39\,\mathrm s$.
+```
+::::

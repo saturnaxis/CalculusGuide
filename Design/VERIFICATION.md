@@ -97,3 +97,11 @@ Python unittest discovery: 11 tests passed. All five Node test scripts passed. B
 ### 0.0.07 corrective patch
 
 GitHub Actions passed the strict book build but failed the obsolete two-amsmath-block assertion. The corrected validator checks all six definitions in one math grid, 94 practice boxes and their collapsed solutions, and eight new figures. Five synthetic HTML regression tests passed locally; actual built HTML and deployment remain unverified until CI reruns. VERSION is unchanged.
+
+# Verification — 0.0.08
+
+- Final source audit: 176 individual practice problems, fourteen prose additions across seven pages, 21 expected figures, both 540px widths and responsive CSS retained.
+- All 19 Python tests and five Node suites passed; repository metadata and 19 TOC pages validated.
+- Task 08.17 reviewed practice solutions and clarified four items; this was not a formal proof of every explanatory equation.
+- Strict build attempted in 08.18; Jupyter Book executable unavailable. Rendered HTML, browser accessibility and responsive/dark-mode checks remain pending. No remote deployment performed.
+- Full source and changed-files archives use repository-root paths; changed files compared against v0.0.07 plus corrective patch.

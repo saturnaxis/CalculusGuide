@@ -5,6 +5,8 @@ Polynomials are built from additions and integer powers of the independent varia
 
 ## Polynomials, roots, and multiplicity
 
+The powers and coefficients specify the polynomial, while its roots reveal where the graph meets the horizontal axis.
+
 :::{admonition} Definition — Polynomial
 :class: definition
 
@@ -33,6 +35,7 @@ Since this is a cubic with positive leading coefficient, the left end falls and 
 :::
 
 ```{figure} ../../_static/figures/polynomial-root-multiplicity.png
+:width: 540px
 :alt: Graphs of x, x squared and x cubed near zero; odd powers cross and the even power touches the axis.
 
 Comparing simple powers isolates the effect of multiplicity: a triple root crosses with a horizontal tangent, unlike a simple root.
@@ -82,6 +85,7 @@ Polynomial division gives a useful general description of end behavior. Let $P=Q
 | $n>m+1$ | Polynomial end behavior $y=S(x)$ |
 
 ```{figure} ../../_static/figures/rational-oblique-asymptote.png
+:width: 540px
 :alt: Two branches of (x squared plus one) divided by (x minus one), approaching the sloping line y equals x plus one and the vertical line x equals one.
 
 Polynomial division reveals the oblique asymptote of $R(x)=(x^2+1)/(x-1)$; the remainder term shrinks far from the vertical asymptote.
@@ -187,7 +191,7 @@ Find any holes and vertical/horizontal asymptotes of $(x^2-9)/[(x-3)(x+1)]$.
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-Factor the numerator as $(x-3)(x+3)$ and cancel the common factor, retaining $x\ne3,-1$. The reduced expression is $(x+3)/(x+1)=1+2/(x+1)$. At $x=3$ its value is $3/2$, giving a hole at $(3,3/2)$. The remaining denominator zero gives the vertical asymptote $x=-1$. The fraction tends to zero at large $|x|$, so the horizontal asymptote is $y=1$.
+Factor the numerator as $(x-3)(x+3)$ and cancel the common factor, retaining $x\ne3,-1$. The reduced expression is $(x+3)/(x+1)=1+2/(x+1)$. At $x=3$ its value is $3/2$, giving a hole at $(3,3/2)$. The remaining denominator zero gives the vertical asymptote $x=-1$. The remainder term $2/(x+1)$ tends to zero at large $|x|$, so the horizontal asymptote is $y=1$.
 ```
 ::::
 

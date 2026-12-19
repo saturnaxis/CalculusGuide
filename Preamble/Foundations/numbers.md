@@ -43,6 +43,8 @@ The overlap excludes 1 (not in $B$) and 3 (not in $A$); the union has both outer
 
 ## Absolute value and distance
 
+Intervals describe sets of allowed values; absolute value instead measures how far a value lies from a reference point.
+
 :::{admonition} Definition — Absolute value
 :class: definition
 
@@ -152,7 +154,7 @@ Solve $|x-4|\le3$ and $|x+2|>5$.
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-The first inequality selects points at most 3 units from 4, so $4-3\le x\le4+3$, or $[1,7]$. The second selects points more than 5 units from $-2$, so $x<-7$ or $x>3$. Its solution is $(-\infty,-7)\cup(3,\infty)$.
+The first inequality selects points at most 3 units from 4, so $4-3\le x\le4+3$, or $[1,7]$. The second selects points more than 5 units from $-2$, so $x<-7$ or $x>3$. Its solution is $(-\infty,-7)\cup(3,\infty)$. If both inequalities must hold simultaneously, their intersection is $(3,7]$.
 ```
 ::::
 

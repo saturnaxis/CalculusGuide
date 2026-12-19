@@ -5,6 +5,8 @@ Calculus often begins with a finite approximation and then considers a limit. Su
 
 ## Sigma notation
 
+Sigma notation identifies the repeated operation, the term to be added, and the range of indices over which the addition takes place.
+
 For integers $m\le n$,
 
 $$
@@ -57,6 +59,8 @@ $$
 
 ## Common finite sums
 
+Choose a closed-form sum when the summand matches a known power or arithmetic progression; this avoids evaluating each term separately.
+
 :::{admonition} Reference — Powers and arithmetic progressions
 :class: formula
 
@@ -83,6 +87,8 @@ Pairing the order $1+2+\cdots+n$ with its reverse gives $2S=n(n+1)$. To obtain t
 
 (finite-geometric)=
 ## Geometric sums
+
+A geometric progression changes by a fixed multiplicative factor rather than a fixed additive difference.
 
 For $n\ge1$,
 
@@ -134,6 +140,8 @@ $$
 The two fractions combine to give the original summand. The same cancellation appears in discrete changes and integration.
 
 ## Product notation and factorials
+
+Product notation plays the same role for repeated multiplication that sigma notation plays for repeated addition.
 
 $$
 \prod_{k=m}^n a_k=a_ma_{m+1}\cdots a_n.
@@ -191,40 +199,170 @@ For force readings $F_k$ sampled over $n$ equal displacement steps $\Delta x$, a
 
 ## Practice problems
 
-:::{admonition} Exercises
-:class: exercise
+::::{admonition} Practice problem 1 — Expanding a finite sum
+:class: exercise practice
 
-1. Expand and evaluate $\sum_{k=3}^6(k-1)$.
-2. Evaluate $\sum_{k=1}^{10}(3k+2)$.
-3. Evaluate $\sum_{k=1}^5 k^2$ and $\sum_{k=1}^4 k^3$.
-4. Reindex $\sum_{k=2}^7 k^2$ so the new index begins at zero.
-5. Find $\sum_{k=0}^5 3(2)^k$.
-6. Evaluate $\sum_{k=0}^7(1/3)^k$ exactly.
-7. Evaluate a geometric sum with first term $5$, ratio $1$, and $12$ terms.
-8. Find $\sum_{k=1}^{10}1/[k(k+1)]$.
-9. Evaluate $\prod_{k=2}^5 k$ and $6!$.
-10. Find $\binom{7}{2}$ and the coefficient of $x^3$ in $(1+x)^5$.
-11. Expand $(2-x)^3$.
-12. Evaluate $\sum_{j=1}^3\sum_{k=1}^2 jk$ and check by multiplying two sums.
-13. Masses $1,2,3\,\mathrm{kg}$ are at $x=0,2,4\,\mathrm m$. Find the center of mass.
-14. During four successive $0.5\,\mathrm m$ steps the constant forces are $2,4,-1,3\,\mathrm N$. Find total work.
-:::
+Expand and evaluate $\sum_{k=3}^6(k-1)$.
 
-~~~{dropdown} Answers and selected solutions
+```{dropdown} Solution
 :class-container: etamu-dropdown
 
-1. $2+3+4+5=14$.
-2. $3(55)+20=185$.
-3. $55$ and $100$.
-4. $\sum_{j=0}^5(j+2)^2$.
-5. $3(2^6-1)=189$.
-6. $(1-3^{-8})/(1-1/3)=3280/2187$.
-7. $60$.
-8. $1-1/11=10/11$.
-9. $120$ and $720$.
-10. $21$ and $10$.
-11. $8-12x+6x^2-x^3$.
-12. $(1+2+3)(1+2)=18$.
-13. $(0+4+12)/(1+2+3)=8/3\,\mathrm m$.
-14. $(2+4-1+3)(0.5)=4\,\mathrm J$.
-~~~
+Substitute each integer index from $3$ through $6$ into $k-1$. The four terms are $2+3+4+5=14$.
+```
+::::
+
+::::{admonition} Practice problem 2 — Linearity of summation
+:class: exercise practice
+
+Evaluate $\sum_{k=1}^{10}(3k+2)$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Use linearity to separate the variable and constant terms: $3\sum_{k=1}^{10}k+2(10)$. The sum of the first ten integers is $10(11)/2=55$, so the result is $3(55)+20=185$.
+```
+::::
+
+::::{admonition} Practice problem 3 — Sums of squares and cubes
+:class: exercise practice
+
+Evaluate $\sum_{k=1}^5 k^2$ and $\sum_{k=1}^4 k^3$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Apply the finite power-sum formulas. The sum of squares is $5(6)(11)/6=55$, and the sum of cubes is $[4(5)/2]^2=100$.
+```
+::::
+
+::::{admonition} Practice problem 4 — Reindexing a sum
+:class: exercise practice
+
+Reindex $\sum_{k=2}^7 k^2$ so the new index begins at zero.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Set $j=k-2$, so $k=j+2$. The original endpoints $2$ and $7$ become $0$ and $5$. The equivalent sum is $\sum_{j=0}^5(j+2)^2$.
+```
+::::
+
+::::{admonition} Practice problem 5 — Finite geometric sum
+:class: exercise practice
+
+Find $\sum_{k=0}^5 3(2)^k$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+There are six terms, with first term $3$ and common ratio $2$. Apply the finite geometric-sum formula: $3(1-2^6)/(1-2)=189$.
+```
+::::
+
+::::{admonition} Practice problem 6 — Exact geometric sum
+:class: exercise practice
+
+Evaluate $\sum_{k=0}^7(1/3)^k$ exactly.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+There are eight terms with first term $1$ and ratio $1/3$. The geometric-sum formula gives $(1-3^{-8})/(1-1/3)=3280/2187$.
+```
+::::
+
+::::{admonition} Practice problem 7 — Unit common ratio
+:class: exercise practice
+
+Evaluate a geometric sum with first term $5$, ratio $1$, and $12$ terms.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+When the common ratio is one, every term equals the first term. Add twelve copies of $5$ to obtain $12(5)=60$. The usual geometric-sum quotient is undefined at ratio one.
+```
+::::
+
+::::{admonition} Practice problem 8 — Telescoping sum
+:class: exercise practice
+
+Find $\sum_{k=1}^{10}1/[k(k+1)]$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Decompose each term using $1/[k(k+1)]=1/k-1/(k+1)$. When the terms are added, the intermediate reciprocals cancel, leaving the first positive and last negative terms: $1-1/11=10/11$.
+```
+::::
+
+::::{admonition} Practice problem 9 — Products and factorials
+:class: exercise practice
+
+Evaluate $\prod_{k=2}^5 k$ and $6!$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Expand the product over the integers from $2$ through $5$: $2\cdot3\cdot4\cdot5=120$. By definition, $6!=1\cdot2\cdot3\cdot4\cdot5\cdot6=720$.
+```
+::::
+
+::::{admonition} Practice problem 10 — Binomial coefficients
+:class: exercise practice
+
+Find $\binom{7}{2}$ and the coefficient of $x^3$ in $(1+x)^5$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Use the factorial definition to obtain $\binom{7}{2}=7\cdot6/2=21$. In the binomial expansion of $(1+x)^5$, the coefficient of $x^3$ is $\binom{5}{3}=5!/(3!2!)=10$.
+```
+::::
+
+::::{admonition} Practice problem 11 — Binomial expansion
+:class: exercise practice
+
+Expand $(2-x)^3$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Apply the binomial theorem with terms $2$ and $-x$. The coefficients are $1,3,3,1$, so the expansion is $2^3+3(2^2)(-x)+3(2)(-x)^2+(-x)^3=8-12x+6x^2-x^3$.
+```
+::::
+
+::::{admonition} Practice problem 12 — Double sum
+:class: exercise practice
+
+Evaluate $\sum_{j=1}^3\sum_{k=1}^2 jk$ and check by multiplying two sums.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+For each fixed $j$, the inner sum is $j(1+2)=3j$. Summing over $j$ gives $3(1+2+3)=18$. Because the summand separates into a product of independent factors, the check is $(1+2+3)(1+2)=18$.
+```
+::::
+
+::::{admonition} Practice problem 13 — Center of mass
+:class: exercise practice
+
+Masses $1,2,3\,\mathrm{kg}$ are at $x=0,2,4\,\mathrm m$. Find the center of mass.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+The center of mass is the mass-weighted mean position, $x_{\mathrm{cm}}=\sum_i m_ix_i/\sum_i m_i$. The weighted sum is $16\,\mathrm{kg\,m}$ and the total mass is $6\,\mathrm{kg}$, giving $x_{\mathrm{cm}}=8/3\,\mathrm m$.
+```
+::::
+
+::::{admonition} Practice problem 14 — Discrete work
+:class: exercise practice
+
+During four successive $0.5\,\mathrm m$ steps the constant forces are $2,4,-1,3\,\mathrm N$. Find total work.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+For each step, multiply the signed force along the displacement by the step length. Since every step has the same length, factor it out of the sum: $W=(2+4-1+3)(0.5)\,\mathrm{N\,m}=4\,\mathrm J$. The negative force contributes negative work.
+```
+::::

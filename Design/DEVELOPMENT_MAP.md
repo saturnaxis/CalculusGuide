@@ -1,6 +1,6 @@
 # Development roadmap
 
-## Current release: 0.0.07 — Equation organization and worked practice
+## Current release: 0.0.08 — Complete Foundations worked practice and consistency review
 
 The Preamble remains unnumbered. Fourteen reference sections now cover real numbers through algebra, transcendental functions, geometry, coordinates, vectors, complex numbers and finite sums/products. Euler form links back to trigonometric identities. Six local JS interactives are available. The repository and Jupyter Book now share the same root; the derivative prototype remains unpublished.
 

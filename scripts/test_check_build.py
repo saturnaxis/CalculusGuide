@@ -4,6 +4,8 @@ import unittest
 from pathlib import Path
 from bs4 import BeautifulSoup
 from check_build import verify_practice, PRACTICE_PAGES
+from release_metadata import ROOT
+import re
 
 
 class PracticeChecks(unittest.TestCase):
@@ -17,7 +19,7 @@ class PracticeChecks(unittest.TestCase):
         folder.mkdir(parents=True)
         for name in self.figures:
             (folder / name).touch()
-        self.images = ''.join(f'<figure><img src="_static/figures/{name}" alt="Diagram"></figure>' for name in self.figures)
+        self.images = ''.join(f'<figure><img src="_static/figures/{name}" alt="Diagram"><figcaption>Diagram caption</figcaption></figure>' for name in self.figures)
         self.box = '<div class="exercise practice"><p class="admonition-title">Practice problem 1 — Example</p><details class="etamu-dropdown"><summary>Solution</summary><div class="sd-summary-content"><p>Explain the result.</p></div></details></div>'
         self.math = r'<div class="amsmath">\begin{align}\sin \cos \tan \csc \sec \cot\end{align}</div>'
 
@@ -50,8 +52,28 @@ class PracticeChecks(unittest.TestCase):
         with self.assertRaisesRegex(AssertionError, 'expected one solution'):
             self.check(box=self.box.replace('etamu-dropdown', 'other'))
 
+    def test_no_figures_required(self):
+        self.check("vectors", images="")
+
+    def test_caption(self):
+        with self.assertRaisesRegex(AssertionError, "missing figure caption"):
+            self.check(images=self.images.replace("Diagram caption", ""))
+
+    def test_source_inventory(self):
+        for name, (count, figures) in PRACTICE_PAGES.items():
+            with self.subTest(page=name):
+                path = ROOT / "Preamble/Foundations" / (name + ".md")
+                source = path.read_text(encoding="utf-8")
+                numbers = re.findall(r"^::::\{admonition\} Practice problem (\d+) —", source, re.M)
+                self.assertEqual(numbers, [str(i) for i in range(1, count + 1)])
+                self.assertEqual(source.count("```{dropdown} Solution"), count)
+                self.assertNotIn("{dropdown} Answers and selected solutions", source)
+                self.assertEqual(tuple(re.findall(r"\{figure\} .*?/([^/\n]+\.png)", source)), figures)
+                for filename in figures:
+                    self.assertTrue((ROOT / "_static/figures" / filename).is_file())
+
     def test_counts(self):
-        self.assertEqual(sum(count for count, _ in PRACTICE_PAGES.values()), 94)
+        self.assertEqual(sum(count for count, _ in PRACTICE_PAGES.values()), 176)
         with self.assertRaisesRegex(AssertionError, 'expected 1 practice problems'):
             self.check(box='')
 

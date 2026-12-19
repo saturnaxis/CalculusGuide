@@ -245,42 +245,182 @@ For a rotation of coordinate axes, use {ref}`trig-rotation`. More general parame
 
 ## Practice problems
 
-:::{admonition} Exercises
-:class: exercise
+::::{admonition} Practice problem 1 — Distance and midpoint
+:class: exercise practice
 
-1. Find the distance and midpoint between $(-3,2)$ and $(5,8)$.
-2. Find the equation of the line through $(2,-1)$ and $(6,7)$.
-3. Find a line perpendicular to $y=-3x+2$ through $(4,0)$.
-4. Determine the slope of $2x-5y+7=0$. Give the equation of the parallel line through the origin.
-5. Find the perpendicular distance from $(1,-2)$ to the line $4x-3y+2=0$.
-6. Find the center and radius of $x^2+y^2+8x-2y+8=0$.
-7. Write the equation of the circle centered at $(2,-3)$ passing through $(5,1)$.
-8. Identify the vertex, focus, directrix and opening direction of $(x-2)^2=-8(y+1)$.
-9. An ellipse has $a=10$, $b=8$ and horizontal major axis centered at the origin. Find its foci, eccentricity, and area.
-10. Find the semiaxes and foci of $x^2/9+y^2/25=1$.
-11. For $y^2/4-x^2/12=1$, find the vertices, foci, and asymptotes.
-12. Put $9x^2+4y^2+18x-16y-11=0$ in standard form; identify the conic and center.
-13. Classify $x^2-y^2=0$ and explain why it is not a nondegenerate hyperbola.
-14. An ellipse represents an orbit of semimajor axis $2.5\,\mathrm{AU}$ and eccentricity $0.20$. Find the nearest and farthest distances from a focus.
-15. A dish has parabolic cross-section $y=x^2/(4p)$ for coordinates measured in metres. Its edge is $0.60\,\mathrm m$ from the axis and $0.15\,\mathrm m$ above the vertex. Find the focal distance.
-:::
+Find the distance and midpoint between $(-3,2)$ and $(5,8)$.
 
-```{dropdown} Answers and selected solutions
+```{dropdown} Solution
 :class-container: etamu-dropdown
 
-1. Distance $10$; midpoint $(1,5)$.
-2. $y+1=2(x-2)$, or $y=2x-5$.
-3. $y=(x-4)/3$.
-4. $m=2/5$; $2x-5y=0$.
-5. $|4+6+2|/5=12/5$.
-6. $(x+4)^2+(y-1)^2=9$; center $(-4,1)$, radius $3$.
-7. $(x-2)^2+(y+3)^2=25$.
-8. Vertex $(2,-1)$, $p=-2$, focus $(2,-3)$, directrix $y=1$, opens downward.
-9. Foci $(\pm6,0)$, $e=0.6$, area $80\pi$.
-10. Major semiaxis $5$ vertically, minor semiaxis $3$ horizontally; $c=4$, foci $(0,\pm4)$.
-11. $a=2$, $b=2\sqrt3$, $c=4$; vertices $(0,\pm2)$, foci $(0,\pm4)$, asymptotes $y=\pm x/\sqrt3$.
-12. $9(x+1)^2+4(y-2)^2=36$, so $(x+1)^2/4+(y-2)^2/9=1$; ellipse centered at $(-1,2)$.
-13. $(x-y)(x+y)=0$: a pair of intersecting straight lines, $y=\pm x$.
-14. $a(1-e)=2.0\,\mathrm{AU}$, $a(1+e)=3.0\,\mathrm{AU}$.
-15. $p=x^2/(4y)=(0.60\,\mathrm m)^2/(4\cdot0.15\,\mathrm m)=0.60\,\mathrm m$.
+The coordinate differences are $8$ and $6$. By the Pythagorean theorem, the distance is $\sqrt{8^2+6^2}=10$. Average the corresponding coordinates to obtain the midpoint $((-3+5)/2,(2+8)/2)=(1,5)$.
 ```
+::::
+
+::::{admonition} Practice problem 2 — Line through two points
+:class: exercise practice
+
+Find the equation of the line through $(2,-1)$ and $(6,7)$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+The slope is $(7-(-1))/(6-2)=2$. Substitute the first point into point-slope form: $y+1=2(x-2)$, or $y=2x-5$.
+```
+::::
+
+::::{admonition} Practice problem 3 — Perpendicular line
+:class: exercise practice
+
+Find a line perpendicular to $y=-3x+2$ through $(4,0)$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+The original slope is $-3$, so its negative reciprocal is $1/3$. Using the point $(4,0)$ gives $y=(x-4)/3$.
+```
+::::
+
+::::{admonition} Practice problem 4 — Parallel line
+:class: exercise practice
+
+Determine the slope of $2x-5y+7=0$. Give the equation of the parallel line through the origin.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Solve for $y$ to obtain $y=(2/5)x+7/5$, so the slope is $2/5$. A parallel line has the same slope; passing through the origin sets its intercept to zero. Thus $y=2x/5$, or $2x-5y=0$.
+```
+::::
+
+::::{admonition} Practice problem 5 — Point-to-line distance
+:class: exercise practice
+
+Find the perpendicular distance from $(1,-2)$ to the line $4x-3y+2=0$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Use the point-to-line distance formula with $A=4$, $B=-3$, and $C=2$. Substitution gives $d=|4(1)-3(-2)+2|/\sqrt{4^2+(-3)^2}=12/5$. The absolute value ensures a nonnegative distance.
+```
+::::
+
+::::{admonition} Practice problem 6 — Circle in standard form
+:class: exercise practice
+
+Find the center and radius of $x^2+y^2+8x-2y+8=0$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Group the squared and linear terms, then complete both squares. Add $16$ and $1$ to both sides of $x^2+8x+y^2-2y=-8$ to obtain $(x+4)^2+(y-1)^2=9$. Comparing with standard form gives center $(-4,1)$ and radius $3$.
+```
+::::
+
+::::{admonition} Practice problem 7 — Circle through a point
+:class: exercise practice
+
+Write the equation of the circle centered at $(2,-3)$ passing through $(5,1)$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+The radius is the distance from the center to the given point. Its square is $(5-2)^2+(1+3)^2=25$. Substitute the center and squared radius into standard form: $(x-2)^2+(y+3)^2=25$.
+```
+::::
+
+::::{admonition} Practice problem 8 — Parabola geometry
+:class: exercise practice
+
+Identify the vertex, focus, directrix and opening direction of $(x-2)^2=-8(y+1)$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Compare with $(x-h)^2=4p(y-k)$. Here $h=2$, $k=-1$, and $4p=-8$, so $p=-2$. The vertex is $(2,-1)$, the focus is $(h,k+p)=(2,-3)$, and the directrix is $y=k-p=1$. Since $p<0$, the parabola opens downward.
+```
+::::
+
+::::{admonition} Practice problem 9 — Ellipse parameters
+:class: exercise practice
+
+An ellipse has $a=10$, $b=8$ and horizontal major axis centered at the origin. Find its foci, eccentricity, and area.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Use $c^2=a^2-b^2=100-64=36$, so $c=6$. The horizontal major axis places the foci at $(\pm6,0)$. The eccentricity is $c/a=0.6$ and the area is $\pi ab=80\pi$.
+```
+::::
+
+::::{admonition} Practice problem 10 — Vertical ellipse
+:class: exercise practice
+
+Find the semiaxes and foci of $x^2/9+y^2/25=1$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+The larger denominator is under $y^2$, so the major semiaxis is $5$ vertically and the minor semiaxis is $3$ horizontally. The focal distance is $c=\sqrt{25-9}=4$, giving foci $(0,\pm4)$.
+```
+::::
+
+::::{admonition} Practice problem 11 — Hyperbola geometry
+:class: exercise practice
+
+For $y^2/4-x^2/12=1$, find the vertices, foci, and asymptotes.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+The positive squared term is $y^2/4$, so the transverse axis is vertical. Here $a=2$, $b=2\sqrt3$, and $c=\sqrt{a^2+b^2}=4$. The vertices are $(0,\pm2)$, the foci are $(0,\pm4)$, and the asymptotes are $y=\pm(a/b)x=\pm x/\sqrt3$.
+```
+::::
+
+::::{admonition} Practice problem 12 — Standard form
+:class: exercise practice
+
+Put $9x^2+4y^2+18x-16y-11=0$ in standard form; identify the conic and center.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Group the terms and complete both squares: $9(x+1)^2+4(y-2)^2=36$. Divide by $36$ to obtain $(x+1)^2/4+(y-2)^2/9=1$. Both squared terms are positive, so this is an ellipse centered at $(-1,2)$.
+```
+::::
+
+::::{admonition} Practice problem 13 — Degenerate conic
+:class: exercise practice
+
+Classify $x^2-y^2=0$ and explain why it is not a nondegenerate hyperbola.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Factor the difference of squares: $(x-y)(x+y)=0$. Thus $y=x$ or $y=-x$. These intersecting lines form a degenerate conic, rather than two separated hyperbola branches.
+```
+::::
+
+::::{admonition} Practice problem 14 — Orbital distances
+:class: exercise practice
+
+An ellipse represents an orbit of semimajor axis $2.5\,\mathrm{AU}$ and eccentricity $0.20$. Find the nearest and farthest distances from a focus.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+The focus is displaced from the center by $c=ae$. The nearest and farthest distances are $a-c=a(1-e)=2.0\,\mathrm{AU}$ and $a+c=a(1+e)=3.0\,\mathrm{AU}$.
+```
+::::
+
+::::{admonition} Practice problem 15 — Parabolic reflector
+:class: exercise practice
+
+A dish has parabolic cross-section $y=x^2/(4p)$ for coordinates measured in metres. Its edge is $0.60\,\mathrm m$ from the axis and $0.15\,\mathrm m$ above the vertex. Find the focal distance.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+The parameter $p$ is the vertex-to-focus distance. Rearrange the cross-section to get $p=x^2/(4y)$. At the edge, $p=(0.60\,\mathrm m)^2/[4(0.15\,\mathrm m)]=0.60\,\mathrm m$.
+```
+::::

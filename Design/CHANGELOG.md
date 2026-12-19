@@ -2,6 +2,13 @@
 
 Newest release first. Every minor and milestone version receives a concise titled entry; chapter-transition milestones also receive a development narrative entry. Version format: X.Y.ZZ (two-digit minor).
 
+## 0.0.08 — Complete Foundations worked practice and consistency review (2026-12-18)
+
+- Converted the remaining 82 exercises into independent narrated solution dropdowns; all 176 practice problems across fourteen sections now use this format.
+- Added fourteen explanatory transitions, standardized two figure widths and responsive figure styling, and clarified four practice solutions.
+- Expanded regression coverage to all fourteen sections and 21 figures. All 19 Python tests, five JavaScript suites and repository checks passed. Strict Jupyter Book build and rendered HTML verification remain blocked locally by the missing dependency; GitHub Actions verification is pending.
+- Next: modeling, approximations and cumulative practice in 0.0.09. No chapter milestone or remote deployment claimed.
+
 ## 0.0.07 — Foundations equation organization and worked practice (2026-12-18)
 
 - Condensed equation grids and reference tables across fourteen sections; refined display spacing without altering imported CSS.

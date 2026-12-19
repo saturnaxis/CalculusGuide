@@ -437,7 +437,7 @@ An ideal projectile with speed $v_0$ launches at $20^\circ$. What other angle in
 ```{dropdown} Solution
 :class-container: etamu-dropdown
 
-At equal launch and landing heights the range is proportional to $\sin(2\theta)$. The supplementary angle to $40^\circ$ is $140^\circ$ and has the same sine. Divide by two to obtain $70^\circ$.
+Assuming negligible drag and equal launch and landing heights, the range is proportional to $\sin(2\theta)$. The supplementary angle to $40^\circ$ is $140^\circ$ and has the same sine. Divide by two to obtain $70^\circ$.
 ```
 ::::
 

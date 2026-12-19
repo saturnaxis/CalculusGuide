@@ -5,6 +5,8 @@ A scalar is a number with appropriate units. A vector has magnitude and directio
 
 ## Components and magnitude
 
+Resolve a vector along the three perpendicular axes before calculating its length or direction.
+
 $$
 \mathbf A=A_x\hat{\mathbf x}+A_y\hat{\mathbf y}+A_z\hat{\mathbf z}
 $$
@@ -30,6 +32,8 @@ $$
 For a nonzero planar vector, component signs determine the quadrant; see [coordinate systems](coordinate-systems.md) and [applications of trigonometry](trigonometric-applications.md).
 
 ## Addition and scaling
+
+Once vectors share a basis, addition and scalar multiplication can be performed independently along each axis.
 
 $$
 \begin{aligned}
@@ -62,6 +66,8 @@ For example, $\mathbf A=(3,1)$ and $\mathbf B=(-1,2)$ give $\mathbf A+\mathbf B=
 
 (vector-dot)=
 ## Dot product and projections
+
+Addition produces a vector; the dot product instead measures alignment and produces a scalar.
 
 :::{admonition} Reference — Scalar product
 :class: formula
@@ -101,6 +107,8 @@ The negative component contribution reduces the work; work is a scalar. A variab
 
 (vector-cross)=
 ## Cross product
+
+When the desired result is a direction perpendicular to two vectors, use the cross product rather than the dot product.
 
 :::{admonition} Reference — Vector product
 :class: formula
@@ -168,40 +176,171 @@ This follows by substituting the component formula twice and collecting terms. T
 
 ## Practice problems
 
-:::{admonition} Exercises
-:class: exercise
+::::{admonition} Practice problem 1 — Magnitude and unit vector
+:class: exercise practice
 
-1. Find the magnitude and unit vector of $(2,-3,6)$.
-2. Find displacement from $(1,2,3)$ to $(-2,4,7)$.
-3. With $\mathbf A=(2,1,-3)$ and $\mathbf B=(-1,4,2)$ find $\mathbf A+\mathbf B$ and $2\mathbf A-\mathbf B$.
-4. Resolve a force of $12\,\mathrm N$ at $150^\circ$ from positive $x$.
-5. Find the dot product of $(2,1,-3)$ and $(-1,4,2)$.
-6. Find the angle between $(1,1,0)$ and $(1,0,1)$.
-7. Project $(3,4,0)$ onto $(1,2,0)$, and find the perpendicular remainder.
-8. A force $(5,-2,0)\,\mathrm N$ acts through $(2,3,0)\,\mathrm m$. Find the work.
-9. Find $(1,2,3)\times(4,-1,2)$ and verify orthogonality to the first vector.
-10. Find the triangle area spanned by $(3,0,0)$ and $(0,4,0)$.
-11. A force $(0,0,-6)\,\mathrm N$ acts at $(0,0.5,0)\,\mathrm m$. Find torque.
-12. Find $\hat{\mathbf z}\times\hat{\mathbf y}$.
-13. Find the signed and unsigned volumes spanned in order by $(2,0,0),(0,0,3),(0,4,0)$.
-14. Evaluate $\hat{\mathbf x}\times(\hat{\mathbf x}\times\hat{\mathbf y})$ using the triple-product identity.
-:::
+Find the magnitude and unit vector of $(2,-3,6)$.
 
-~~~{dropdown} Answers and selected solutions
+```{dropdown} Solution
 :class-container: etamu-dropdown
 
-1. $7$; $(2,-3,6)/7$.
-2. $(-3,2,4)$.
-3. $(1,5,-1)$ and $(5,-2,-8)$.
-4. $(-6\sqrt3,6)\,\mathrm N$.
-5. $-2+4-6=-4$.
-6. $\cos\gamma=1/2$, hence $60^\circ$.
-7. Projection $(11/5,22/5,0)$; remainder $(4/5,-2/5,0)$.
-8. $4\,\mathrm J$.
-9. $(7,10,-9)$; $7+20-27=0$.
-10. $6$ square units.
-11. $(-3,0,0)\,\mathrm{N\,m}$.
-12. $-\hat{\mathbf x}$.
-13. Signed $-24$, volume $24$ cubic units.
-14. $-\hat{\mathbf y}$.
-~~~
+Square and sum the components to find $|\mathbf A|=\sqrt{4+9+36}=7$. Divide each component by this magnitude to obtain the unit vector $(2,-3,6)/7$.
+```
+::::
+
+::::{admonition} Practice problem 2 — Displacement
+:class: exercise practice
+
+Find displacement from $(1,2,3)$ to $(-2,4,7)$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Subtract the initial position from the final position component by component: $(-2-1,4-2,7-3)=(-3,2,4)$.
+```
+::::
+
+::::{admonition} Practice problem 3 — Vector arithmetic
+:class: exercise practice
+
+With $\mathbf A=(2,1,-3)$ and $\mathbf B=(-1,4,2)$ find $\mathbf A+\mathbf B$ and $2\mathbf A-\mathbf B$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Add corresponding components to obtain $\mathbf A+\mathbf B=(1,5,-1)$. First double each component of $\mathbf A$, then subtract $\mathbf B$ to get $2\mathbf A-\mathbf B=(5,-2,-8)$.
+```
+::::
+
+::::{admonition} Practice problem 4 — Force components
+:class: exercise practice
+
+Resolve a force of $12\,\mathrm N$ at $150^\circ$ from positive $x$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Use $F_x=12\cos150^\circ$ and $F_y=12\sin150^\circ$, in newtons. The angle is in quadrant II, so the horizontal component is negative and the vertical component positive: $(-6\sqrt3,6)\,\mathrm N$.
+```
+::::
+
+::::{admonition} Practice problem 5 — Dot product
+:class: exercise practice
+
+Find the dot product of $(2,1,-3)$ and $(-1,4,2)$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Multiply corresponding components and add the products: $2(-1)+1(4)+(-3)(2)=-4$. The result is a scalar.
+```
+::::
+
+::::{admonition} Practice problem 6 — Angle between vectors
+:class: exercise practice
+
+Find the angle between $(1,1,0)$ and $(1,0,1)$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+The dot product is $1$ and both magnitudes are $\sqrt2$. Thus $\cos\gamma=1/(\sqrt2\sqrt2)=1/2$, giving $\gamma=60^\circ$.
+```
+::::
+
+::::{admonition} Practice problem 7 — Projection and perpendicular remainder
+:class: exercise practice
+
+Project $(3,4,0)$ onto $(1,2,0)$, and find the perpendicular remainder.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Let $\mathbf A=(3,4,0)$ and $\mathbf B=(1,2,0)$. The projection coefficient is $(\mathbf A\cdot\mathbf B)/(\mathbf B\cdot\mathbf B)=11/5$. Hence the projection is $(11/5,22/5,0)$. Subtract it from $\mathbf A$ to obtain $(4/5,-2/5,0)$, whose dot product with $\mathbf B$ is zero.
+```
+::::
+
+::::{admonition} Practice problem 8 — Work
+:class: exercise practice
+
+A force $(5,-2,0)\,\mathrm N$ acts through $(2,3,0)\,\mathrm m$. Find the work.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Work is the dot product of force and displacement: $W=5(2)+(-2)(3)+0=4\,\mathrm J$. The negative contribution from the second component reduces the total.
+```
+::::
+
+::::{admonition} Practice problem 9 — Cross product and orthogonality
+:class: exercise practice
+
+Find $(1,2,3)\times(4,-1,2)$ and verify orthogonality to the first vector.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Apply the component formula for the cross product to obtain $(2\cdot2-3(-1),3\cdot4-1\cdot2,1(-1)-2\cdot4)=(7,10,-9)$. Its dot product with the first vector is $7+20-27=0$, confirming orthogonality.
+```
+::::
+
+::::{admonition} Practice problem 10 — Triangle area
+:class: exercise practice
+
+Find the triangle area spanned by $(3,0,0)$ and $(0,4,0)$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+The cross product is $(0,0,12)$, whose magnitude is the parallelogram area. The triangle occupies half that area, so its area is $6$ square units.
+```
+::::
+
+::::{admonition} Practice problem 11 — Torque
+:class: exercise practice
+
+A force $(0,0,-6)\,\mathrm N$ acts at $(0,0.5,0)\,\mathrm m$. Find torque.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Use $\boldsymbol\tau=\mathbf r\times\mathbf F$. Only the $x$ component survives: $\tau_x=0.5(-6)=-3\,\mathrm{N\,m}$. Thus $\boldsymbol\tau=(-3,0,0)\,\mathrm{N\,m}$.
+```
+::::
+
+::::{admonition} Practice problem 12 — Basis-vector cross product
+:class: exercise practice
+
+Find $\hat{\mathbf z}\times\hat{\mathbf y}$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+The cyclic identity is $\hat{\mathbf y}\times\hat{\mathbf z}=\hat{\mathbf x}$. Reversing the factors reverses the sign, giving $-\hat{\mathbf x}$.
+```
+::::
+
+::::{admonition} Practice problem 13 — Signed and unsigned volumes
+:class: exercise practice
+
+Find the signed and unsigned volumes spanned in order by $(2,0,0),(0,0,3),(0,4,0)$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+The cross product of the second and third vectors is $(-12,0,0)$. Dotting with the first gives signed volume $-24$. The ordinary volume is its absolute value, $24$ cubic units.
+```
+::::
+
+::::{admonition} Practice problem 14 — Vector triple product
+:class: exercise practice
+
+Evaluate $\hat{\mathbf x}\times(\hat{\mathbf x}\times\hat{\mathbf y})$ using the triple-product identity.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Use $\mathbf A\times(\mathbf B\times\mathbf C)=\mathbf B(\mathbf A\cdot\mathbf C)-\mathbf C(\mathbf A\cdot\mathbf B)$. Here the dot products are zero and one, respectively, so the result is $-\hat{\mathbf y}$.
+```
+::::
+

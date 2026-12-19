@@ -64,6 +64,8 @@ The inverse angle uses the principal branch described below. All arguments diffe
 (euler-form)=
 ## Euler's formula
 
+Polar form separates magnitude from direction. Euler notation expresses the same two projections using a single complex exponential.
+
 :::{admonition} Reference — Euler form
 :class: formula
 
@@ -172,40 +174,170 @@ Complex notation is convenient for sinusoidal circuit and electromagnetic quanti
 
 ## Practice problems
 
-:::{admonition} Exercises
-:class: exercise
+::::{admonition} Practice problem 1 — Addition
+:class: exercise practice
 
-1. Simplify $(2+3i)+(4-5i)$.
-2. Find $(2+3i)(4-5i)$.
-3. Find $(4+3i)/(2-i)$.
-4. Find $\bar z$ and $|z|$ for $z=-5+12i$.
-5. Write $-1+i$ in polar Euler form using its principal argument.
-6. Write $2e^{-i\pi/3}$ in Cartesian form.
-7. Evaluate $e^{i\pi}+1$.
-8. Find $(1+i)^4$ using De Moivre's formula.
-9. Find all cube roots of $8$.
-10. Find $e^{i\pi/6}e^{i2\pi/3}$ in Cartesian form.
-11. Convert $\cos\omega t-\sqrt3\sin\omega t$ to a single positive-amplitude cosine.
-12. Two equal-magnitude phasors have phases $0$ and $\pi$. Find their sum.
-13. For $C=2-i$, find $\operatorname{Re}(Ce^{i\omega t})$.
-14. If two complex amplitudes are $1$ and $i$, compare $|1+i|^2$ with $|1|^2+|i|^2$; repeat for two amplitudes of $1$.
-:::
+Simplify $(2+3i)+(4-5i)$.
 
-~~~{dropdown} Answers and selected solutions
+```{dropdown} Solution
 :class-container: etamu-dropdown
 
-1. $6-2i$.
-2. $23+2i$.
-3. $1+2i$.
-4. $-5-12i$; $13$.
-5. $\sqrt2 e^{i3\pi/4}$.
-6. $1-i\sqrt3$.
-7. $0$.
-8. $(\sqrt2)^4 e^{i\pi}=-4$.
-9. $2$, $-1+i\sqrt3$, $-1-i\sqrt3$.
-10. $-\sqrt3/2+i/2$.
-11. $2\cos(\omega t+\pi/3)$.
-12. Zero; opposite directions cancel.
-13. $2\cos\omega t+\sin\omega t$.
-14. The first case gives $2=2$. The second gives $4$ versus $2$: adding amplitudes before squaring can produce an interference term.
-~~~
+Add the real parts and imaginary parts separately: $(2+4)+(3-5)i=6-2i$.
+```
+::::
+
+::::{admonition} Practice problem 2 — Multiplication
+:class: exercise practice
+
+Find $(2+3i)(4-5i)$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Distribute the factors and use $i^2=-1$: $8-10i+12i-15i^2=23+2i$.
+```
+::::
+
+::::{admonition} Practice problem 3 — Division
+:class: exercise practice
+
+Find $(4+3i)/(2-i)$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Multiply numerator and denominator by the conjugate $2+i$ to make the denominator real. The numerator becomes $8+4i+6i+3i^2=5+10i$, and the denominator is $4+1=5$. Dividing gives $1+2i$.
+```
+::::
+
+::::{admonition} Practice problem 4 — Conjugate and magnitude
+:class: exercise practice
+
+Find $\bar z$ and $|z|$ for $z=-5+12i$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Conjugation reverses the sign of the imaginary part, so $\bar z=-5-12i$. The magnitude is the distance from the origin: $|z|=\sqrt{25+144}=13$.
+```
+::::
+
+::::{admonition} Practice problem 5 — Polar Euler form
+:class: exercise practice
+
+Write $-1+i$ in polar Euler form using its principal argument.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+The magnitude is $\sqrt{(-1)^2+1^2}=\sqrt2$. The point lies in quadrant II with reference angle $\pi/4$, so its principal argument is $3\pi/4$. Hence $z=\sqrt2 e^{i3\pi/4}$.
+```
+::::
+
+::::{admonition} Practice problem 6 — Cartesian form
+:class: exercise practice
+
+Write $2e^{-i\pi/3}$ in Cartesian form.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Apply Euler’s formula: $2e^{-i\pi/3}=2[\cos(-\pi/3)+i\sin(-\pi/3)]=1-i\sqrt3$.
+```
+::::
+
+::::{admonition} Practice problem 7 — Euler identity
+:class: exercise practice
+
+Evaluate $e^{i\pi}+1$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Euler’s formula gives $e^{i\pi}=\cos\pi+i\sin\pi=-1$. Adding one gives zero.
+```
+::::
+
+::::{admonition} Practice problem 8 — De Moivre’s formula
+:class: exercise practice
+
+Find $(1+i)^4$ using De Moivre's formula.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Write $1+i=\sqrt2 e^{i\pi/4}$. Raising to the fourth power raises the magnitude to the fourth power and multiplies the argument by four: $(\sqrt2)^4 e^{i\pi}=-4$.
+```
+::::
+
+::::{admonition} Practice problem 9 — Cube roots
+:class: exercise practice
+
+Find all cube roots of $8$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Write $8=8e^{i2\pi k}$. The cube roots have magnitude $2$ and arguments $2\pi k/3$. Taking $k=0,1,2$ gives $2$, $-1+i\sqrt3$, and $-1-i\sqrt3$.
+```
+::::
+
+::::{admonition} Practice problem 10 — Multiplication in Euler form
+:class: exercise practice
+
+Find $e^{i\pi/6}e^{i2\pi/3}$ in Cartesian form.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Multiply by adding the arguments: $e^{i(\pi/6+2\pi/3)}=e^{i5\pi/6}$. Euler’s formula gives $-\sqrt3/2+i/2$.
+```
+::::
+
+::::{admonition} Practice problem 11 — Harmonic amplitude and phase
+:class: exercise practice
+
+Convert $\cos\omega t-\sqrt3\sin\omega t$ to a single positive-amplitude cosine.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Expand $A\cos(\omega t+\phi)$ using the cosine addition formula. Matching coefficients gives $A\cos\phi=1$ and $A\sin\phi=\sqrt3$. Thus $A=2$ and $\phi=\pi/3$, giving $2\cos(\omega t+\pi/3)$.
+```
+::::
+
+::::{admonition} Practice problem 12 — Phasor cancellation
+:class: exercise practice
+
+Two equal-magnitude phasors have phases $0$ and $\pi$. Find their sum.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Let the common magnitude be $A$. The sum is $A(1+e^{i\pi})=A(1-1)=0$. The phasors point in opposite directions and cancel.
+```
+::::
+
+::::{admonition} Practice problem 13 — Real part of a complex oscillation
+:class: exercise practice
+
+For $C=2-i$, find $\operatorname{Re}(Ce^{i\omega t})$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Use Euler’s formula and distribute: $(2-i)(\cos\omega t+i\sin\omega t)$. The real terms are $2\cos\omega t+\sin\omega t$.
+```
+::::
+
+::::{admonition} Practice problem 14 — Interference of complex amplitudes
+:class: exercise practice
+
+If two complex amplitudes are $1$ and $i$, compare $|1+i|^2$ with $|1|^2+|i|^2$; repeat for two amplitudes of $1$.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+For the first pair, $|1+i|^2=1^2+1^2=2$, equal to $|1|^2+|i|^2=2$. For the second pair, $|1+1|^2=4$, whereas $|1|^2+|1|^2=2$. Adding amplitudes before squaring produces a positive interference term for the in-phase pair.
+```
+::::
