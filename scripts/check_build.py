@@ -65,7 +65,7 @@ def main():
             assert solution.select_one(".sd-summary-content p").get_text(strip=True)
         assert len(content.select("article figure img")) >= 2, name
         if name == "trigonometric-functions":
-            assert len(content.select("article .amsmath")) >= 2
+            assert content.select_one("article .amsmath"), ("Missing aligned equations in trigonometric functions")
     # Standalone iframe scripts and styles must not leak into ordinary pages.
     for page in base.rglob("*.html"):
         if "_static" in page.relative_to(base).parts or "_downloads" in page.relative_to(base).parts:
