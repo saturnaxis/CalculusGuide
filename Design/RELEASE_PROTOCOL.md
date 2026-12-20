@@ -66,3 +66,5 @@ Evaluate each requested pass for suitability for Instant. Proceed without additi
 ## Instant-first subrelease workflow
 
 Default to Instant for this project. Divide each public release into approximately four or more focused internal subreleases, with a final verification and packaging pass. Internal identifiers (for example 0.1.01.01) do not change VERSION. Preserve and verify the working tree between passes. Ask the author for explicit permission before initiating any agentic handoff; describe the blocker and feasible alternatives first.
+
+Final minor patches must be tested by applying the archive to a clean preceding final release, without separately distributed intermediate patches. Include any outstanding corrective files.

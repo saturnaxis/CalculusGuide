@@ -27,3 +27,6 @@ Begin with [Introduction to Limits](#limits-introduction) for graphical and nume
 
 ```{include} trigonometric-limits.md
 ```
+
+```{include} infinite-limits.md
+```

@@ -59,6 +59,11 @@ def main():
         assert re.search(r"^\(limits-laws-practice\)=\n### ", laws, re.M)
         for label in ("law-rules", "direct-substitution", "indeterminate-factoring", "rationalization", "method-selection", "laws-practice"):
             assert re.search(r"^\(limits-" + label + r"\)=\n### ", laws, re.M), f"Detached limit heading: {label}"
+        assert "Chapter01/infinite-limits" not in seen
+        assert "```{include} infinite-limits.md\n```" in chapter
+        infinite = (book / "Chapter01/infinite-limits.md").read_text(encoding="utf-8")
+        for label, heading in [("limits-infinite", "## Infinite Limits and Limits at Infinity"), ("limits-infinite-behavior", "### Infinite limits"), ("limits-vertical-asymptotes", "### Vertical asymptotes"), ("limits-end-behavior", "### Limits at infinity"), ("limits-infinity-methods", "### Analytical methods"), ("limits-infinity-physics", "### Physical applications"), ("limits-infinity-practice", "### Practice problems")]:
+            assert f"({label})=\n{heading}\n" in infinite
         assert "Chapter01/trigonometric-limits" not in seen
         assert "```{include} trigonometric-limits.md\n```" in chapter
         trig = (book / "Chapter01/trigonometric-limits.md").read_text(encoding="utf-8")
@@ -75,7 +80,16 @@ def main():
         for stem in ("squeeze", "small-angle-error"):
             assert (book / "_static/figures" / f"limits-{stem}.png").is_file()
             assert (book / "_extras/_static/interactives" / f"limits-{stem}.html").is_file()
-        for source in (fragment, laws, trig):
+        assert infinite.count(":::{admonition} Example") == 5
+        assert infinite.count("```{dropdown} Solution ") == 4
+        q, a = infinite.split("::::{admonition} Independent practice problems", 1)[1].split("```{dropdown} Answers", 1)
+        assert re.findall(r"^\*\*(\d+)\.", q, re.M) == [str(i) for i in range(1, 11)]
+        assert re.findall(r"^(\d+)\. ", a, re.M) == [str(i) for i in range(1, 11)]
+        for stem in ("poles", "far-field", "end-behavior"):
+            assert (book / "_static/figures" / f"limits-{stem}.png").is_file()
+        for stem in ("poles", "far-field"):
+            assert (book / "_extras/_static/interactives" / f"limits-{stem}.html").is_file()
+        for source in (fragment, laws, trig, infinite):
             for inline in re.finditer(r"(?<!\$)\$(?!\$)([^\n$]+)\$(?!\$)", source):
                 for operator in re.finditer(r"\\lim\b", inline[1]):
                     assert re.search(r"\\displaystyle\s*$", inline[1][:operator.start()]), "Inline limit requires displaystyle"

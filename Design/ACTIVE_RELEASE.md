@@ -1,56 +1,50 @@
-# Active release — 0.1.04
+# Active release — 0.1.05
 
-Baseline: v0.1.03 with Foundations consolidation patch. VERSION advanced to 0.1.04 at final packaging. Instant only; obtain explicit author permission before agentic handoff.
+Baseline: v0.1.04. Keep VERSION unchanged until final packaging. Instant only; obtain explicit author permission before agentic handoff.
 
 | Pass | Scope | Status |
 |---|---|---|
-| 0.1.04.01 | Baseline verification and section organization | Complete (source) |
-| 0.1.04.02 | Trigonometric limits and squeeze theorem | Complete (source) |
-| 0.1.04.03 | Geometric derivation of fundamental sine limit | Complete (source) |
-| 0.1.04.04 | Derived limits and analytical methods | Complete (source) |
-| 0.1.04.05 | Physical applications and small-angle approximations | Complete (source) |
-| 0.1.04.06 | Figures, interactive demonstrations and practice | Complete (source) |
-| 0.1.04.07 | Integrated audit, tests and packaging | Complete (source) |
+| 0.1.05.01 | Baseline verification and section organization | Complete (source) |
+| 0.1.05.02 | Infinite limits and vertical asymptotes | Complete (source) |
+| 0.1.05.03 | Limits at infinity and horizontal asymptotes | Complete (source) |
+| 0.1.05.04 | Analytical methods and polynomial asymptotes | Complete (source) |
+| 0.1.05.05 | Physical applications and model validity | Complete (source) |
+| 0.1.05.06 | Figures, interactive demonstrations and practice | Complete (source) |
+| 0.1.05.07 | Integrated audit, tests and packaging | Complete (source) |
 
-## Section 1.3 organization
+## Section 1.4 organization
 
-Author `Chapter01/trigonometric-limits.md` with H2 title Trigonometric Limits and the Squeeze Theorem and canonical label `limits-trigonometric`. Include in Chapter01/index.md when instructional content is ready; no new TOC page. Keep Foundations consolidated and unnumbered. Use H3 subsections and H4 mathematical families as needed.
+Author `Chapter01/infinite-limits.md` with H2 title Infinite Limits and Limits at Infinity and canonical label `limits-infinite`. Include in Chapter01/index.md once instructional content is ready. No new TOC entry; native H3/H4 headings, consolidated Foundations unchanged.
 
-1. Trigonometric limits and radians (`limits-trig-radians`): direct substitution for sine and cosine, tangent only where cosine is nonzero. Establish sine/cosine continuity independently of the fundamental quotient limit (e.g. unit-circle chord bound), avoiding circular reasoning. Explain why radians are required.
-2. The squeeze theorem (`limits-squeeze`): state inequalities on a punctured neighborhood and common finite outer limit; include an oscillatory bounded-factor example.
-3. Fundamental sine limit (`limits-trig-sine`): unit-circle triangle/sector comparison for 0 < theta < pi/2, divide by positive quantities, use evenness of sin(theta)/theta for negative approach, squeeze between cos(theta) and 1. No derivatives or Taylor series in proof.
-4. Derived trigonometric limits (`limits-trig-derived`): (1-cos(theta))/theta -> 0, (1-cos(theta))/theta^2 -> 1/2, tan(theta)/theta -> 1; scaled arguments and quotient restrictions. Group by mathematical family with conditions adjacent.
-5. Physical applications (`limits-trig-physics`): distinguish exact identities, limits and approximations; transverse displacement or pendulum restoring acceleration, symbolic first and numeric last, radians and units. Quantify approximation error without relying on unintroduced Taylor series.
-6. Practice (`limits-trig-practice`): target five embedded examples, four grouped worked problems with individual dropdowns, ten independent problems with shared concise answers. Verify each answer independently.
+1. Infinite Limits (`limits-infinite-behavior`): distinguish unbounded behavior from finite nonexistence; signed one-sided and two-sided infinite limits; infinity is not a real number. Compare 1/x and 1/x² near zero; avoid treating infinity as an arithmetic operand.
+2. Vertical Asymptotes (`limits-vertical-asymptotes`): at least one one-sided infinite limit suffices; factor and inspect signs on punctured neighborhoods; distinguish removable holes from poles and finite jumps. A denominator zero alone is insufficient.
+3. Limits at Infinity (`limits-end-behavior`): independent positive/negative input directions; reciprocal positive powers; finite horizontal asymptotes can differ by direction and may be crossed. Distinguish input infinity from output infinity. Include exponential decay using established Foundations results.
+4. Analytical Methods (`limits-infinity-methods`): group rational degree cases, dominant terms, radical rationalization and polynomial division by family; preserve leading coefficient signs and parity, sqrt(x²)=|x|; quotient law only with nonzero limiting denominator. Define polynomial asymptote via vanishing difference, with linear/slant as special case. No L'Hôpital, derivatives or series. Include method-selection reference.
+5. Physical Applications (`limits-infinity-physics`): inverse-square force magnitude near zero and far away, explicitly distinguish point-source idealization from finite-size physics; terminal velocity using supplied exponential model with positive time constant (no ODE derivation); far-field approximation with dimensionless ratio and quantified error. Symbolic first, numeric last, units and model domain.
+6. Practice Problems (`limits-infinity-practice`): five embedded examples distributed across exposition, four grouped worked problems with individual dropdowns and ten independent problems with concise shared answer key. Verify signs, both approach directions and numerical units independently.
 
-## Multimedia plan
+## Multimedia and acceptance
 
-Create a reproducible Matplotlib unit-circle sector/triangle figure with readable labels and a complementary squeeze visualization if needed. Consider one original responsive JS demonstration of the geometric bounds or ratio convergence, static-first tabs only for equivalent representations. Numerical plots illustrate rather than prove limits. Reuse Foundations unit-circle content through canonical references (foundations-trig, trig-unit-circle, foundations-trig-identities, trig-small-angle). Avoid redundant media and PhET. Validate keyboard access, light/dark contrast and mobile layout when rendered tools are available.
+Plan reproducible Matplotlib figures comparing signed poles and contrasting end behavior; consider one responsive original JS exploration of approach direction and asymptotes with separate near-pole and far-field views. Use static-first tabs only for equivalent representations; avoid plotting across singularities or implying a finite plotting window proves a limit. Reuse existing responsive iframe and theme conventions; no PhET. Add numerical model tests and source/rendered heading checks. Preserve canonical labels and previous content. Inspect static figures and, when available, browser keyboard access, mobile and light/dark layouts. Run strict build and post-build checker when available; report blockers explicitly. Final minor release: cumulative changed-files ZIP, update VERSION, reader-facing README and development metadata only after audit. No deployment without authorization.
 
-## Baseline verification
+## Baseline verification — 0.1.05.01
 
-Repository checker passed (VERSION 0.1.03; six TOC pages), 19 Python tests and six Node suites passed. Jupyter Book executable absent. Strict build and rendered acceptance remain pending. Previous active release archived. No public content changed in this planning pass; no deployment.
+Reopened reconstructed v0.1.04 source. All 20 entries in final v0.1.04 patch match working source byte-for-byte; ZIP integrity passed. Repository checker confirms VERSION 0.1.04 and six published TOC pages. 19 Python tests and seven Node suites passed. Jupyter Book executable absent; strict build and browser checks remain pending. Archived prior active release. Planning only: no public content or navigation changed.
 
-## Pass 0.1.04.02
+## 0.1.05.02
+Added two subsections and two embedded examples, signed divergence threshold argument, parity/sign table, hole and jump distinction. Added source and rendered heading checks. Figures deferred to .06.
 
-Added the included Section 1.3 fragment with radian measure, chord/arc continuity proof, direct substitution and squeeze theorem, including two embedded examples. Added source and rendered heading checks. No new TOC page or media.
+## 0.1.05.03
+Added independent input directions, threshold arguments, reciprocal powers, horizontal asymptote crossings, exponential decay and growth, contrasting end behavior and third embedded example. Updated source and rendered heading checks.
 
-## Pass 0.1.04.03
+## 0.1.05.04
+Added rational degree and sign cases, radical extraction and conjugates, polynomial asymptotes and division, fourth embedded example and method-selection table. Updated source and rendered heading checks.
 
-Added the positive-angle area comparison, reciprocal inequality, negative-angle symmetry, degree conversion and scaled sine example. Added original reproducible unit-circle figure and source/rendered heading checks. No TOC changes.
+## 0.1.05.05
+Added inverse-square and finite uniform sphere models, supplied terminal velocity model with exact tolerance criterion, symmetric two-source far-field force and fifth embedded example. Updated heading checks. Include v0.1.04 Foundations deployment fix in cumulative packaging; final release must be tested against clean preceding final release without intermediate patches.
 
-## Pass 0.1.04.04
+## 0.1.05.06
+Added four worked and ten independent problems, three reproducible figures and two static-first interactive tabs. Browser and strict build verification pending.
 
-Added cosine difference ratios via the half-angle identity, tangent ratio, scaled arguments including zero and negative scale, a fourth embedded example, and method selection. Updated source and rendered heading checks. No new media or TOC changes.
-
-## Pass 0.1.04.05
-
-Added linear and quadratic small-angle models, geometric error bounds, numerical error table, pendulum and optics applications, and fifth embedded example. Updated source and rendered heading checks. No new media or TOC changes.
-
-## Pass 0.1.04.06
-
-Added four worked problems and ten independent problems with shared answers, two reproducible figures and static-first tab sets with responsive standalone demonstrations. Added numerical model tests (200 squeeze samples and 80 approximation states), source exercise counts and rendered heading check. All 19 Python tests and seven JS suites passed; 24 directional symbolic checks passed. Browser interaction and strict rendered build remain unverified.
-
-## Pass 0.1.04.07
-
-Reconstructed source from supplied baseline and cumulative patches. Independently checked all 19 examples and exercises (32 directional symbolic checks and three physical calculations), inspected three figures and moved geometry legend clear of arc; regenerated figures. Source tests passed (19 Python, seven Node suites, six TOC pages). Strict build and browser checks pending; no deployment.
+## 0.1.05.07
+Inspected all three static figures; clarified distinct end-limit values and improved interactive axis labels and off-scale marker handling. Updated release metadata and bundled Foundations correction. Strict build and browser verification pending.

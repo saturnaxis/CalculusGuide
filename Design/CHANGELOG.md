@@ -2,6 +2,13 @@
 
 Newest release first. Every minor and milestone version receives a concise titled entry; chapter-transition milestones also receive a development narrative entry. Version format: X.Y.ZZ (two-digit minor).
 
+## 0.1.05 — Infinite Limits and Limits at Infinity (2026-12-20)
+
+- Added Section 1.4, five examples, four worked problems and ten independent exercises.
+- Added three reproducible figures and two interactive demonstrations.
+- Bundled the Foundations deployment correction.
+- Source audit and regression tests; strict rendered build pending.
+
 ## 0.1.04 — Trigonometric Limits and the Squeeze Theorem (2026-12-20)
 
 - Added Section 1.3 with geometric continuity and sine-limit proofs, derived ratios, small-angle models and 19 examples and exercises.

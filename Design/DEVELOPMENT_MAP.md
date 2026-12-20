@@ -1,8 +1,8 @@
 # Development roadmap
 
-## Current development: 0.1.04 — Trigonometric Limits and the Squeeze Theorem
+## Current development: 0.1.05 — Infinite Limits and Limits at Infinity
 
-v0.1.04 packaged at source level. Sections 1.1–1.3 are complete in source; Section 1.4 is next. Strict rendered verification remains pending.
+v0.1.05 packaged at source level. Sections 1.1–1.4 are complete in source; Section 1.5 is next. Strict rendered verification remains pending.
 
 ## Foundations minor releases
 
