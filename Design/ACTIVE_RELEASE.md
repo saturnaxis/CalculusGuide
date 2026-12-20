@@ -1,6 +1,6 @@
 # Active release — 0.1.02
 
-Baseline: 0.1.01 source release. VERSION remains 0.1.01 until final packaging. Instant only unless the author explicitly approves a handoff.
+Baseline: 0.1.01 source release. VERSION is 0.1.02 in the cumulative source update. Instant only unless the author explicitly approves a handoff.
 
 | Pass | Scope | Status |
 |---|---|---|
@@ -48,3 +48,7 @@ Verified all 23 entries of the 06a patch byte-for-byte, 19 Python tests, six Nod
 ## 0.1.02.08 — Pedagogical polish
 
 62 worked and 140 independent problems across 18 pages; all 202 question titles retained. Original converted solutions archived in Design/FOUNDATIONS_RETAINED_SOLUTIONS.md. Added conceptual framing to each exercise page and paired unit projections with unit-circle interactive in a static-first tab-set. Other media remain separate because they address distinct operations or concepts. Final answers manually condensed from existing solutions; no exhaustive independent mathematical proof or rendered build performed. Python 19 tests and six JavaScript suites passed; repository check passed. Full subsection-level exposition review and actual rendered verification remain pending.
+
+## Cumulative 0.1.02 CI correction
+
+Moved inserted prose before the reciprocal identities and components heading labels. Retained rendered TOC assertions and added source adjacency validation. Strict build and rendered acceptance pending CI.

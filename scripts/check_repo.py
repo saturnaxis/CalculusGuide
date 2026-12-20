@@ -47,6 +47,15 @@ def main():
         assert f"Preamble/Foundations/{page}" in seen, f"Missing Foundations page: {page}"
     for name in ("custom.css", "calculus.css", "figures.css", "media.css", "frame-size.js", "interactives/interactive.css", "interactives/measure-frame.js", "calculus-icon.svg", "interactives/secant-tangent.html", "interactives/secant-tangent.js", "interactives/function-transform.html", "interactives/function-transform.js", "interactives/function-transform.css", "figures/polynomial-rational.png", 'interactives/unit-circle.html', 'interactives/sinusoid.html', 'interactives/beats.html', 'interactives/trigonometry.js', 'interactives/trigonometry.css', 'figures/exp-log.png', 'figures/trig-six-functions.png', 'figures/trig-rotations.png', 'figures/conic-sections.png', 'interactives/vector-addition.html', 'interactives/complex-product.html', 'interactives/algebra-planes.js', 'interactives/algebra-planes.css'):
         assert ((book / "_extras" / "_static" if name.startswith("interactives/") else book / "_static") / name).is_file(), f"Missing static asset: {name}"
+    # Canonical heading labels must attach to headings, not inserted prose.
+    for name, prefix, labels in (
+        ("trigonometric-identities", "trig-id-", "reciprocal pythagorean symmetry cofunction addition double power half products sums harmonics tangent-half derivations practice".split()),
+        ("trigonometric-applications", "trig-", ["components"]),
+    ):
+        source = (book / "Preamble/Foundations" / (name + ".md")).read_text(encoding="utf-8")
+        for label in labels:
+            anchor = prefix + label
+            assert re.search(r"^\(" + re.escape(anchor) + r"\)=\n## ", source, re.M), f"Heading label detached: {anchor}"
     content_dirs = [book / name for name in ("Preamble", "_static", "_extras", "media")]
     content_dirs.extend(p for p in book.glob("Chapter*") if p.is_dir())
     assert not any(p.is_file() and p.suffix.lower() == ".pdf"

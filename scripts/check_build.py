@@ -123,7 +123,9 @@ def main():
     for label in ("reciprocal","pythagorean","symmetry","cofunction","addition","double","power","half","products","sums","harmonics","tangent-half","derivations","practice"):
         anchor = "trig-id-" + label
         assert article.find(id=anchor), f"Missing canonical identity reference: {anchor}"
-        section = article.find(id=anchor).find_parent("section")
+        target = article.find(id=anchor)
+        section = target if target.name == "section" else target.find_parent("section")
+        assert section and section.get("id"), f"Heading anchor detached: {anchor}"
         assert identities.select_one(f'.toc-entry a[href="#{section["id"]}"]'), anchor
     assert not article.select_one("#formula-index")
     for name, (count, figures) in PRACTICE_PAGES.items():

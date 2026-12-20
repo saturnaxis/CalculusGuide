@@ -3,9 +3,9 @@
 
 A large fraction of the trigonometry used in physics can be reduced to geometry, sums of angles, and combinations of sinusoids. This section applies the [trigonometric functions](trigonometric-functions.md) and [identity reference](trigonometric-identities.md) to several recurring calculations. These are algebraic and geometric previews; the dynamical models that produce them are developed in physics and the later calculus chapters.
 
-(trig-components)=
 The same trigonometric relationships describe geometric projections and periodic physical signals. Establish the angle convention first: a bearing, a Cartesian direction and a phase shift need not be measured from the same reference axis.
 
+(trig-components)=
 ## Components and directions
 
 Before choosing a sine or a cosine, sketch the reference axis from which the angle is measured. The component along that axis is the adjacent projection. A bearing measured from north therefore puts cosine on the north component.

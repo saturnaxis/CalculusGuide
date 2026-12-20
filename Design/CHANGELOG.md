@@ -2,6 +2,13 @@
 
 Newest release first. Every minor and milestone version receives a concise titled entry; chapter-transition milestones also receive a development narrative entry. Version format: X.Y.ZZ (two-digit minor).
 
+## 0.1.02 — Layout and pedagogical refinement (2026-12-19)
+
+- Refined navigation, limit notation, exposition, related visualization tabs and exercise organization.
+- Migrated Foundations exercises while retaining all 202 questions.
+- Reattached canonical trigonometric heading labels and added source validation to prevent recurrence.
+- Local source tests passed; strict build and rendered acceptance remain pending GitHub Actions.
+
 ## 0.1.01 — Introduction to Limits (2026-12-19)
 
 - Added Section 1.1, seven examples, twelve practice solutions, five figures and a limit interactive.

@@ -5,9 +5,9 @@ These formulas are collected here for quick reference. They are used throughout 
 
 Use radians unless stated otherwise. Angles $A$, $B$, and $\theta$ denote real numbers; $n$ is an integer. A formula with a denominator requires that denominator to be nonzero, and a simplification does not extend the original domain. The notation $\sin^2\theta$ means $(\sin\theta)^2$.
 
-(trig-id-reciprocal)=
 An identity is an equality valid throughout its common domain, unlike an equation that holds only for selected inputs. When rewriting an expression using an identity, retain any original denominator restrictions even if the simplified expression is defined more widely.
 
+(trig-id-reciprocal)=
 ## Reciprocal and quotient identities
 
 When a fraction contains several trigonometric functions, writing everything in terms of sine and cosine often exposes a common factor. Check the denominators before cancelling.

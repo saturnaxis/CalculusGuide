@@ -31,6 +31,7 @@ jobs:
       - run: node scripts/test_function_transform.js
       - run: node scripts/test_trigonometry.js
       - run: node scripts/test_algebra_planes.js
+      - run: node scripts/test_limit_approach.js
       - name: Read version and milestone metadata
         id: metadata
         run: python scripts/release_metadata.py --github-output
