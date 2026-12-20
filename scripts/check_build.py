@@ -105,6 +105,14 @@ def main():
                 verify_number(entry, str(chapter))
             else:
                 verify_number(entry)
+    if any(entry["file"] == "Chapter01/index"
+           for part in toc["parts"] for entry in part["chapters"]):
+        home = BeautifulSoup((base / "home.html").read_text(encoding="utf-8"), "html.parser")
+        chapter_page = BeautifulSoup((base / "Chapter01/index.html").read_text(encoding="utf-8"), "html.parser")
+        assert chapter_page.select_one("article.bd-article #chapter-limits"), "Missing canonical Chapter 1 anchor"
+        assert home.select_one('article.bd-article a[href="Chapter01/index.html"]'), "Missing rendered home link to Chapter 1"
+        sidebar = home.select_one('li.toctree-l1 a[href="Chapter01/index.html"]')
+        assert sidebar and sidebar.get_text(strip=True) == "1. Limits and Continuity", "Chapter 1 sidebar numbering incorrect"
     identities = BeautifulSoup((base / "Preamble/Foundations/trigonometric-identities.html").read_text(encoding="utf-8"), "html.parser")
     article = identities.select_one("article.bd-article")
     for label in ("reciprocal","pythagorean","symmetry","cofunction","addition","double","power","half","products","sums","harmonics","tangent-half","derivations","practice"):

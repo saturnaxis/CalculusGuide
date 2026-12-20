@@ -2,6 +2,14 @@
 
 Newest release first. Every minor and milestone version receives a concise titled entry; chapter-transition milestones also receive a development narrative entry. Version format: X.Y.ZZ (two-digit minor).
 
+## 0.1.00 — Mathematical Foundations complete; enter Chapter 1 (2026-12-19)
+
+- Accepted the complete unnumbered Preamble: 18 topic pages, 202 independent narrated practice solutions, 32 original figures and six local JS interactives.
+- Added the Chapter 1 landing page and home link, with native chapter numbering in the first main calculus part. The seven-section development roadmap is established; no unfinished instructional section or Chapter 2 draft is published.
+- Reconciled current development documents, recorded the transition narrative and handoff, and extended repository and rendered-navigation regressions.
+- Strict Jupyter Book 1.0.4.post1 build, 19 Python tests, five JavaScript suites, relative resource and fragment checks, and local Chromium acceptance across phone, tablet, and desktop widths passed.
+- Prepared both flat milestone ZIPs. No GitHub push, deployment, or remote release was performed.
+
 ## 0.0.11 — Foundations mobile reading fixes (2026-12-19)
 
 - Restored the visible book and page-contents controls on narrow screens.

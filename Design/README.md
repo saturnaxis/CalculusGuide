@@ -18,6 +18,7 @@ This directory is the internal editorial and development reference for the Calcu
 | [CHANGELOG.md](CHANGELOG.md) | Version-specific changes; newest first |
 | [RELEASE_PROTOCOL.md](RELEASE_PROTOCOL.md) | Version rules, chapter acceptance, automatic releases |
 | [CONTINUITY.md](CONTINUITY.md) | Handoff instructions and current state |
+| [CHAPTER01_HANDOFF.md](CHAPTER01_HANDOFF.md) | Chapter 1 continuation from the 0.1.00 milestone |
 | [VERIFICATION.md](VERIFICATION.md) | Initial technical checks and remaining limitations |
 
 Update the specific source-of-truth document when a decision changes. Never silently reinterpret syllabus dates or claim partial work as a completed chapter.

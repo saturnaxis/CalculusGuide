@@ -1,0 +1,18 @@
+(chapter-limits)=
+# Limits and Continuity
+
+A limit describes the behavior of a function as its input approaches a specified value, even when the function is not defined at that value. Limits provide the mathematical basis for differentiation and integration, allowing finite changes and finite sums to describe instantaneous rates and accumulated quantities.
+
+In physics, the average velocity of a particle over a nonzero time interval $\Delta t$ is
+
+$$
+\bar v=\frac{x(t+\Delta t)-x(t)}{\Delta t}.
+$$
+
+The instantaneous velocity is the limit of this average as the time interval approaches zero, provided the limit exists. This is not a substitution of zero into the denominator. Instead, it is a statement about the behavior of the quotient for nonzero intervals. The same distinction between a limiting value and a value at a particular input appears throughout calculus.
+
+Continuity describes when the limiting value agrees with the function value. It is an important property of mathematical models, although physical models can also involve discontinuities or changes in the governing equations.
+
+The chapter develops graphical and numerical interpretations of limits, analytical evaluation methods, trigonometric limits, and behavior near infinity. It then considers continuity and its consequences, the precise mathematical definition of a limit, and applications to physical systems. Differentiation and integration receive their full treatment in subsequent chapters.
+
+Useful preparatory material includes [functions and their graphs](../Preamble/Foundations/functions.md), [algebraic methods](../Preamble/Foundations/algebra.md), [trigonometric functions](../Preamble/Foundations/trigonometric-functions.md), and [approximations and limiting behavior](../Preamble/Foundations/approximations.md).

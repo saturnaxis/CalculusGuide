@@ -13,3 +13,29 @@ The title, chapter numbering, provisional icon, repository name and chapter deve
 Milestone release numbering is X.Y.ZZ: a completed chapter advances Y and resets ZZ to 00; minor updates increment ZZ. The initial version 0.0.01 is not a milestone. The formal release narrative template appears in RELEASE_PROTOCOL.md.
 
 **Current convention (adopted 0.0.03):** The historical 0.0.01 entry above retains the original proposal. Y now denotes the chapter under development; 0.1.00 certifies completed unnumbered Preamble and begins Chapter 1, 0.2.00 certifies completed Chapter 1 and begins Chapter 2. Future milestones use the transition format in RELEASE_PROTOCOL.md. No milestone narrative entry is added for 0.0.03.
+
+## 0.1.00 — Preamble: Mathematical Foundations complete → Chapter 1: Limits and Continuity
+
+Completed chapter: 0
+Entering chapter: 1
+Date: 2026-12-19
+
+### Summary
+
+The Preamble is now a complete, unnumbered Mathematical Foundations reference. Its eighteen topic pages provide precalculus review and mathematical tools that physics students may need before they appear in their concurrently scheduled calculus courses. The first numbered chapter, Limits and Continuity, begins with a concise conceptual introduction and a finite-interval average-velocity model. This milestone accepts the Preamble; it does not claim that Chapter 1's instructional sections are complete.
+
+### Development decisions
+
+The reference-first approach follows conventional calculus organization while preserving the guide's original explanations and physics connections. The Preamble remains unnumbered to let Jupyter Book assign Chapter 1 and subsequent chapter numbers automatically. Key identities are grouped into readable grids with native subsection navigation, not repeated formula indices. Analytical inverse tangent is written as inverse tangent with explicit quadrant and axis cases; computational angle functions remain in code. The PHYS 2425 visual language is retained, including blue and gold contrast, optional interactive examples, and independently expandable narrated solutions. Minor releases now use changed-files archives alone; milestones supply both flat source and changed-files archives.
+
+### Worked problems and media
+
+The Preamble contains 202 practice problems with individual narrated solutions, 32 original diagrams and six original embedded JavaScript demonstrations (function transformations, unit circle, sinusoidal motion, beats, vector addition, complex multiplication). The figures' generation sources remain in the repository. These resources illustrate units, algebra, function behavior, oscillations, geometry, models, and approximations without making embedded media a prerequisite. The earlier secant/tangent and Manim prototype remain available as authoring source for later chapters, not as prematurely published derivative material.
+
+### Verification
+
+The supplied 0.0.11 baseline and saved Chapter 1 introduction were recovered after environment transfer. The Preamble, original stylesheet, all original figures and interactives, and reader-facing README are byte-identical to that baseline. The integrated suite passed: 24 TOC pages, 19 Python tests, five Node test suites, strict Jupyter Book 1.0.4.post1 / Sphinx 7.4.7 build, 34 built HTML/interactive resource checks, and 198 in-article fragment links. Local Chromium 158 inspection covered all 24 public pages at five light-mode widths and at two dark-mode widths (168 page/view/theme combinations). Each viewport/theme pass confirmed 202 solution toggles, 32 loaded images and six working embedded interactives across the Foundations pages; representative screens, keyboard navigation, mode switching, drawer focus return and solution contrast were reviewed. The mathematical source and earlier solution audits were retained; this is not a new line-by-line formal proof of the entire Preamble. MathJax 3.2.2 was served locally for deterministic rendering; live CDN delivery, physical-device testing and GitHub-hosted deployment/release creation were not exercised. See VERIFICATION.md and RELEASE-0.1.00.md.
+
+### Continuation
+
+Use the seven-section Chapter 1 roadmap in DEVELOPMENT_MAP.md. Begin 0.1.01 with Introduction to Limits (finite rates, table/graph approach, one-sided limits). Add only authored pages to the numbered TOC; link back to appropriate Foundations reference material. Continue through the remaining six sections, review practice and integrated chapter audit before advancing to 0.2.00. CHAPTER01_HANDOFF.md provides the next-chat starting instructions.

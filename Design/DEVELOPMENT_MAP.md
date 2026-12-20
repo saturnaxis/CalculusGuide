@@ -1,8 +1,8 @@
 # Development roadmap
 
-## Current release: 0.0.09 — Analytical Foundations, modeling and cumulative practice
+## Current release: 0.1.00 — Mathematical Foundations complete; Chapter 1 begins
 
-The unnumbered Preamble contains eighteen topic pages, 202 narrated exercises, 28 original figures and six local JS interactives. The derivative prototype remains unpublished. Strict build and browser verification remain pending before the transition milestone.
+The unnumbered Preamble contains eighteen topic pages, 202 narrated exercises, 32 original figures and six local JS interactives. The Chapter 1 introduction is the first numbered page; all seven instructional sections are planned and unpublished until authored. The derivative prototype remains unpublished. The integrated acceptance checks passed; see RELEASE-0.1.00.md and VERIFICATION.md. Next: 0.1.01, Introduction to Limits.
 
 ## Foundations minor releases
 
@@ -17,10 +17,30 @@ The unnumbered Preamble contains eighteen topic pages, 202 narrated exercises, 2
 | 0.0.07 | Global equation organization; numbers, algebra, equations, polynomials and rational functions (37 problems) |
 | 0.0.08 | Exponentials/logarithms, analytic geometry, coordinate systems, vectors, complex numbers and finite sums/products (82 problems), followed by a 14-section consistency review |
 | 0.0.09 | Modeling, approximations, cumulative practice and gaps |
-| 0.0.10 if needed | Mathematical verification, browser/media and accessibility polish, repository audit |
-| 0.1.00 | Only after Preamble is verified complete; begin Chapter 1 and create new chat handoff |
+| 0.0.10 | Final Foundations refinement: four figures, inverse-tangent guidance and narrow-column fixes |
+| 0.0.11 | Mobile sidebar controls and long-math reading fixes |
+| 0.1.00 | Verified Preamble complete; Chapter 1 introduction and handoff |
 
 Minor release scope is flexible; do not skip verification. X.Y.ZZ uses Y = chapter currently under development (0 for Preamble). Every chapter transition certifies the preceding chapter as complete and advances Y with ZZ reset to 00.
+
+## Chapter 1 — Limits and Continuity
+
+| Release | Planned work |
+|---|---|
+| 0.1.00 | Foundations acceptance, numbered chapter opening and infrastructure |
+| 0.1.01 | 1.1 Introduction to Limits: finite rates, graphical and numerical approach, one-sided limits |
+| 0.1.02 | 1.2 Limit Laws and Analytical Methods: direct substitution, factoring, rationalization and piecewise expressions |
+| 0.1.03 | 1.3 Trigonometric Limits and the Squeeze Theorem |
+| 0.1.04 | 1.4 Infinite Limits and Limits at Infinity: asymptotes and end behavior |
+| 0.1.05 | 1.5 Continuity: one-sided and interval continuity, IVT and EVT |
+| 0.1.06 | 1.6 Formal Definition of a Limit: epsilon-delta, one-sided and infinite variants as appropriate |
+| 0.1.07 | 1.7 Applications of Limits: physical models, instantaneous rates and limiting approximations |
+| 0.1.08 | Chapter review and cumulative practice (not an eighth numbered instructional section) |
+| 0.1.09 | Integrated mathematical, visual, accessibility and repository audit |
+| 0.1.10+ | Corrections as needed |
+| 0.2.00 | Verified Chapter 1 completion and transition to Chapter 2 |
+
+Only authored instructional sections enter the numbered TOC. Keep the review in an unnumbered arrangement that does not alter the seven instructional section numbers; decide the exact placement when it is authored.
 
 ## Main chapters, in development/publication order
 

@@ -17,6 +17,7 @@ The book is published chapter by chapter. The contents list the currently availa
 - [How to use this reference](Preamble/reference.md)
 - [Notation and conventions](Preamble/notation.md)
 - [Mathematical Foundations](Preamble/Foundations/index.md)
+- [Limits and Continuity](Chapter01/index.md)
 - [Trigonometric identities — formula reference](Preamble/Foundations/trigonometric-identities.md)
 
 Companion books: [Introductory Physics (PHYS 2425)](https://saturnaxis.github.io/IntroPhysics/home.html) and [Modern Physics (PHYS 321)](https://saturnaxis.github.io/ModernPhysics/home.html).

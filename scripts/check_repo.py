@@ -34,9 +34,16 @@ def main():
                     seen.add(val)
                 else: visit(val)
     visit(toc)
+    if int(version.split(".")[1]) >= 1 or "Chapter01/index" in seen:
+        assert parts[1]["caption"] == "Single-variable calculus", "Missing first calculus part"
+        assert parts[1]["chapters"][0]["file"] == "Chapter01/index", "Chapter 1 must be first numbered chapter"
+        chapter = (book / "Chapter01/index.md").read_text(encoding="utf-8")
+        assert chapter.startswith("(chapter-limits)=\n# Limits and Continuity\n"), "Canonical Chapter 1 label or H1 changed"
+        home = (book / "home.md").read_text(encoding="utf-8")
+        assert "[Limits and Continuity](Chapter01/index.md)" in home, "Missing Chapter 1 home link"
     if int(version.split(".")[1]) < 2:
         assert "Chapter02/derivatives" not in seen, "Chapter 2 draft must remain unpublished"
-    for page in ("index", "numbers", "algebra", "equations", "functions", "polynomials-rationals", 'exponentials-logarithms', 'trigonometric-functions', 'trigonometric-identities', 'trigonometric-applications', 'analytic-geometry', 'coordinate-systems', 'vectors', 'complex-numbers', 'sums-products', 'mathematical-modeling', 'dimensional-analysis', 'approximations'):
+    for page in ("index", "numbers", "algebra", "equations", "functions", "polynomials-rationals", 'exponentials-logarithms', 'trigonometric-functions', 'trigonometric-identities', 'trigonometric-applications', 'analytic-geometry', 'coordinate-systems', 'vectors', 'complex-numbers', 'sums-products', 'mathematical-modeling', 'dimensional-analysis', 'approximations', 'cumulative-practice'):
         assert f"Preamble/Foundations/{page}" in seen, f"Missing Foundations page: {page}"
     for name in ("custom.css", "calculus.css", "figures.css", "media.css", "frame-size.js", "interactives/interactive.css", "interactives/measure-frame.js", "calculus-icon.svg", "interactives/secant-tangent.html", "interactives/secant-tangent.js", "interactives/function-transform.html", "interactives/function-transform.js", "interactives/function-transform.css", "figures/polynomial-rational.png", 'interactives/unit-circle.html', 'interactives/sinusoid.html', 'interactives/beats.html', 'interactives/trigonometry.js', 'interactives/trigonometry.css', 'figures/exp-log.png', 'figures/trig-six-functions.png', 'figures/trig-rotations.png', 'figures/conic-sections.png', 'interactives/vector-addition.html', 'interactives/complex-product.html', 'interactives/algebra-planes.js', 'interactives/algebra-planes.css'):
         assert ((book / "_extras" / "_static" if name.startswith("interactives/") else book / "_static") / name).is_file(), f"Missing static asset: {name}"

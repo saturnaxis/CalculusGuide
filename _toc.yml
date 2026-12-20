@@ -26,6 +26,10 @@ parts:
           - file: Preamble/Foundations/dimensional-analysis
           - file: Preamble/Foundations/approximations
           - file: Preamble/Foundations/cumulative-practice
+  - caption: Single-variable calculus
+    numbered: true
+    chapters:
+      - file: Chapter01/index
   - caption: Reference
     numbered: false
     chapters:
