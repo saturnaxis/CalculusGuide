@@ -333,7 +333,7 @@ The first two inequalities follow from $\cos\theta\le\sin\theta/\theta\le1$ and 
 
 For comparison, the following values are relative errors in percent, computed from the exact trigonometric functions (rounded):
 
-| $|\theta|$ (rad) | $\sin\theta\approx\theta$ | $\tan\theta\approx\theta$ | $\cos\theta\approx1$ | $\cos\theta\approx1-\theta^2/2$ |
+| $\lvert\theta\rvert$ (rad) | $\sin\theta\approx\theta$ | $\tan\theta\approx\theta$ | $\cos\theta\approx1$ | $\cos\theta\approx1-\theta^2/2$ |
 |---:|---:|---:|---:|---:|
 | 0.10 | 0.167 | 0.334 | 0.502 | 0.000419 |
 | 0.20 | 0.670 | 1.34 | 2.03 | 0.00679 |

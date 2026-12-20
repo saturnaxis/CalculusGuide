@@ -30,3 +30,6 @@ Begin with [Introduction to Limits](#limits-introduction) for graphical and nume
 
 ```{include} infinite-limits.md
 ```
+
+```{include} continuity.md
+```

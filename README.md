@@ -12,7 +12,7 @@ Companion texts: [Introductory Physics](https://saturnaxis.github.io/IntroPhysic
 
 ## Available material
 
-The unnumbered Mathematical Foundations provides precalculus review and reference exercises. Chapter 1, *Limits and Continuity*, currently covers introduction to limits, limit laws and analytical methods, trigonometric limits and the Squeeze Theorem (including small-angle approximations), and infinite limits and limits at infinity (including asymptotes and physical model accuracy). Open Mathematical Foundations in the book sidebar and use its Contents panel to browse topics; use the chapter Contents panel to navigate numbered sections.
+The unnumbered Mathematical Foundations provides precalculus review and reference exercises. Chapter 1, *Limits and Continuity*, currently covers introduction to limits, limit laws and analytical methods, trigonometric limits and the Squeeze Theorem (including small-angle approximations), infinite limits and limits at infinity (including asymptotes and physical model accuracy), and continuity (including discontinuities, continuity laws, the Intermediate and Extreme Value Theorems, bisection and physical matching conditions). Open Mathematical Foundations in the book sidebar and use its Contents panel to browse topics; use the chapter Contents panel to navigate numbered sections.
 
 ## Read locally
 

@@ -118,3 +118,11 @@ html[data-theme="dark"] figure figcaption, html[data-theme="dark"] figure figcap
     display: none !important;
   }
 }
+
+/* Keep section headings neutral when a URL fragment targets a section.
+   Theme target highlighting must not resemble an admonition title bar. */
+.bd-content article.bd-article section:target > :is(h2,h3,h4),
+.bd-content article.bd-article :is(h2,h3,h4):target,
+.bd-content article.bd-article section:target {
+  background-color: transparent !important;
+}

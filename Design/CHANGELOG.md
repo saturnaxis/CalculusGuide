@@ -2,6 +2,13 @@
 
 Newest release first. Every minor and milestone version receives a concise titled entry; chapter-transition milestones also receive a development narrative entry. Version format: X.Y.ZZ (two-digit minor).
 
+## 0.1.06 — Continuity (2026-12-20)
+
+- Added Section 1.5 with five examples, four worked problems and ten independent exercises.
+- Added three reproducible figures and two original interactive demonstrations.
+- Corrected the small-angle table header and added a scoped heading-target styling safeguard.
+- Source regression and figure audit completed; strict rendered build and browser verification pending.
+
 ## 0.1.05 — Infinite Limits and Limits at Infinity (2026-12-20)
 
 - Added Section 1.4, five examples, four worked problems and ten independent exercises.

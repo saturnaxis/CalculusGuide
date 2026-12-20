@@ -1,8 +1,8 @@
 # Development roadmap
 
-## Current development: 0.1.05 — Infinite Limits and Limits at Infinity
+## Current development: 0.1.06 — Continuity
 
-v0.1.05 packaged at source level. Sections 1.1–1.4 are complete in source; Section 1.5 is next. Strict rendered verification remains pending.
+v0.1.06 packaged at source level. Sections 1.1–1.5 are complete in source; Section 1.6 is next. Strict rendered verification remains pending.
 
 ## Foundations minor releases
 

@@ -126,7 +126,8 @@ def main():
         assert not (base / "Chapter01/introduction-to-limits.html").exists(), "Section fragment published separately"
         assert not (base / "Chapter01/trigonometric-limits.html").exists(), "Section fragment published separately"
         assert not (base / "Chapter01/infinite-limits.html").exists(), "Section fragment published separately"
-        for label, heading, expected in [("limits-infinite", "h2", "1.4"), ("limits-infinite-behavior", "h3", "1.4.1"), ("limits-vertical-asymptotes", "h3", "1.4.2"), ("limits-end-behavior", "h3", "1.4.3"), ("limits-infinity-methods", "h3", "1.4.4"), ("limits-infinity-physics", "h3", "1.4.5"), ("limits-infinity-practice", "h3", "1.4.6"), ("limits-trigonometric", "h2", "1.3"), ("limits-trig-radians", "h3", "1.3.1"), ("limits-squeeze", "h3", "1.3.2"), ("limits-trig-sine", "h3", "1.3.3"), ("limits-trig-derived", "h3", "1.3.4"), ("limits-trig-physics", "h3", "1.3.5"), ("limits-trig-practice", "h3", "1.3.6"), ("limits-introduction", "h2", "1.1"), ("limits-laws", "h2", "1.2"), ("limits-law-rules", "h3", "1.2.1"), ("limits-direct-substitution", "h3", "1.2.2"), ("limits-indeterminate-factoring", "h3", "1.2.3"), ("limits-rationalization", "h3", "1.2.4"), ("limits-method-selection", "h3", "1.2.5"), ("limits-laws-practice", "h3", "1.2.6")] + [
+        assert not (base / "Chapter01/continuity.html").exists(), "Section fragment published separately"
+        for label, heading, expected in [("limits-continuity", "h2", "1.5"), ("limits-continuity-point", "h3", "1.5.1"), ("limits-discontinuities", "h3", "1.5.2"), ("limits-continuity-laws", "h3", "1.5.3"), ("limits-continuity-theorems", "h3", "1.5.4"), ("limits-continuity-physics", "h3", "1.5.5"), ("limits-continuity-practice", "h3", "1.5.6"), ("limits-infinite", "h2", "1.4"), ("limits-infinite-behavior", "h3", "1.4.1"), ("limits-vertical-asymptotes", "h3", "1.4.2"), ("limits-end-behavior", "h3", "1.4.3"), ("limits-infinity-methods", "h3", "1.4.4"), ("limits-infinity-physics", "h3", "1.4.5"), ("limits-infinity-practice", "h3", "1.4.6"), ("limits-trigonometric", "h2", "1.3"), ("limits-trig-radians", "h3", "1.3.1"), ("limits-squeeze", "h3", "1.3.2"), ("limits-trig-sine", "h3", "1.3.3"), ("limits-trig-derived", "h3", "1.3.4"), ("limits-trig-physics", "h3", "1.3.5"), ("limits-trig-practice", "h3", "1.3.6"), ("limits-introduction", "h2", "1.1"), ("limits-laws", "h2", "1.2"), ("limits-law-rules", "h3", "1.2.1"), ("limits-direct-substitution", "h3", "1.2.2"), ("limits-indeterminate-factoring", "h3", "1.2.3"), ("limits-rationalization", "h3", "1.2.4"), ("limits-method-selection", "h3", "1.2.5"), ("limits-laws-practice", "h3", "1.2.6")] + [
             ("limits-" + suffix, "h3", f"1.1.{i}") for i, suffix in enumerate(
                 ("finite-change", "notation", "graphical", "numerical", "one-sided", "nonexistence", "practice"), 1)]:
             target = chapter_page.select_one(f"article.bd-article #{label}")
@@ -138,6 +139,14 @@ def main():
             number = title.select_one(".section-number")
             assert number and number.get_text(strip=True).rstrip(".") == expected, f"Wrong section numbering: {label}"
             assert chapter_page.select_one(f'.toc-entry a[href="#{section["id"]}"]'), f"Missing Contents link: {label}"
+        tables = chapter_page.select("article.bd-article table")
+        matches = [t for t in tables if "0.000419" in t.get_text() and "0.00679" in t.get_text()]
+        assert len(matches) == 1, "Small-angle error table missing or not rendered as a table"
+        rows = matches[0].select("tr")
+        assert len(rows) == 4 and all(len(r.find_all(["th", "td"], recursive=False)) == 5 for r in rows), "Small-angle table dimensions incorrect"
+        for heading in chapter_page.select("article.bd-article h2, article.bd-article h3"):
+            assert not heading.find_parent(class_="admonition"), "Chapter heading nested in admonition"
+            assert "background" not in heading.get("style", "").lower(), "Unexpected inline heading background"
     identities = BeautifulSoup((base / "Preamble/Foundations/index.html").read_text(encoding="utf-8"), "html.parser")
     article = identities.select_one("article.bd-article")
     for label in ("reciprocal","pythagorean","symmetry","cofunction","addition","double","power","half","products","sums","harmonics","tangent-half","derivations","practice"):

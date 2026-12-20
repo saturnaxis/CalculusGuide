@@ -89,7 +89,26 @@ def main():
             assert (book / "_static/figures" / f"limits-{stem}.png").is_file()
         for stem in ("poles", "far-field"):
             assert (book / "_extras/_static/interactives" / f"limits-{stem}.html").is_file()
-        for source in (fragment, laws, trig, infinite):
+        continuity = (book / "Chapter01/continuity.md").read_text(encoding="utf-8")
+        assert "Chapter01/continuity" not in seen
+        assert "```{include} continuity.md\n```" in chapter
+        for label, heading in [("limits-continuity", "## Continuity"), ("limits-continuity-point", "### Continuity at a point and on intervals"), ("limits-discontinuities", "### Classification of discontinuities"), ("limits-continuity-laws", "### Continuity laws"), ("limits-continuity-theorems", "### Intermediate Value Theorem and Extreme Value Theorem"), ("limits-continuity-physics", "### Physical applications"), ("limits-continuity-practice", "### Practice problems")]:
+            assert f"({label})=\n{heading}\n" in continuity
+        assert continuity.count(":::{admonition} Example") == 5
+        assert continuity.count("```{dropdown} Solution ") == 4
+        q, a = continuity.split("::::{admonition} Independent practice problems", 1)[1].split("```{dropdown} Answers", 1)
+        assert re.findall(r"^\*\*(\d+)\.", q, re.M) == [str(i) for i in range(1, 11)]
+        assert re.findall(r"^(\d+)\. ", a, re.M) == [str(i) for i in range(1, 11)]
+        for stem in ("discontinuities", "piecewise-continuity", "bisection"):
+            assert (book / "_static/figures" / f"limits-{stem}.png").is_file()
+        for stem in ("piecewise-continuity", "bisection"):
+            assert (book / "_extras/_static/interactives" / f"limits-{stem}.html").is_file()
+        for path in list((book / "Chapter01").glob("*.md")) + list((book / "Preamble/Foundations").glob("*.md")):
+            for line in path.read_text(encoding="utf-8").splitlines():
+                if line.lstrip().startswith("|"):
+                    for math in re.findall(r"\$([^$]+)\$", line):
+                        assert not re.search(r"(?<!\\)\|", math), f"Unescaped math pipe in table: {path.name}: {line}"
+        for source in (fragment, laws, trig, infinite, continuity):
             for inline in re.finditer(r"(?<!\$)\$(?!\$)([^\n$]+)\$(?!\$)", source):
                 for operator in re.finditer(r"\\lim\b", inline[1]):
                     assert re.search(r"\\displaystyle\s*$", inline[1][:operator.start()]), "Inline limit requires displaystyle"
