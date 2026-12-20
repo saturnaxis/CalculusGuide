@@ -1,8 +1,8 @@
 # Development roadmap
 
-## Current release: 0.1.00 — Mathematical Foundations complete; Chapter 1 begins
+## Current release: 0.1.01 — Introduction to Limits
 
-The unnumbered Preamble contains eighteen topic pages, 202 narrated exercises, 32 original figures and six local JS interactives. The Chapter 1 introduction is the first numbered page; all seven instructional sections are planned and unpublished until authored. The derivative prototype remains unpublished. The integrated acceptance checks passed; see RELEASE-0.1.00.md and VERIFICATION.md. Next: 0.1.01, Introduction to Limits.
+Section 1.1 source complete; strict build and integrated rendering pending. Next: 0.1.02, Limit Laws and Analytical Methods. Foundations remains accepted at the 0.1.00 milestone.
 
 ## Foundations minor releases
 
@@ -67,3 +67,7 @@ The end-of-edition version after Chapter 15 is an author decision, not an invent
 ## Publication and completion
 
 Use RELEASE_PROTOCOL.md. Only actual authored pages appear in the TOC; use native numbering for all main parts when added. Do not expose drafts as if chapters were complete. Prepare the transition release with completed/entering chapter numbers, checked content, media, full repository audit, and clean strict build. Record remaining limitations in VERIFICATION.md. A minor release is not a transition.
+
+## Instant-first subrelease workflow
+
+Default to Instant for this project. Divide each public release into approximately four or more focused internal subreleases, with a final verification and packaging pass. Internal identifiers (for example 0.1.01.01) do not change VERSION. Preserve and verify the working tree between passes. Ask the author for explicit permission before initiating any agentic handoff; describe the blocker and feasible alternatives first.

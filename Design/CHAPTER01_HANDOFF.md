@@ -11,3 +11,7 @@ Refine the section-level textbook crosswalk from the supplied editions; use Open
 Only add authored pages to the public TOC. Keep the traditional reference-first design and native numbering. Apply DESIGN_PRINCIPLES.md, STYLE_GUIDE.md, SECTION_TEMPLATE.md, PHYSICS_DEPENDENCIES.md and RELEASE_PROTOCOL.md. Preserve the upstream stylesheet and reader-facing README. Use one changed-files ZIP per minor release; full-source ZIPs only at milestones. Update CHANGELOG and verification honestly. Evaluate whether the current task requires an agentic handoff; ask the author before any handoff if needed. Do not deploy unless directed.
 
 After the seven sections, produce chapter review and cumulative practice, audit mathematics, render and test the chapter, tidy the repository, and prepare the 0.2.00 milestone only when Chapter 1 is complete.
+
+## Instant-first subrelease workflow
+
+Default to Instant for this project. Divide each public release into approximately four or more focused internal subreleases, with a final verification and packaging pass. Internal identifiers (for example 0.1.01.01) do not change VERSION. Preserve and verify the working tree between passes. Ask the author for explicit permission before initiating any agentic handoff; describe the blocker and feasible alternatives first.

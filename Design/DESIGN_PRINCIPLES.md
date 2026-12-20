@@ -36,3 +36,7 @@ Mathematical Foundations belongs in the unnumbered Preamble, with reference page
 ## Analytical notation and implementation workflow
 
 Analytical explanations use traditional inverse trigonometric notation and explicit quadrant corrections. Keep two-argument angle functions in computational implementations, not analytical equations.
+
+## Compact responsive interactives
+
+Prioritize the mathematical visualization. Where the graph remains legible, place compact controls and numerical readouts beside it on wider embedded frames; stack the visualization above controls on narrow frames. Choose breakpoints based on iframe width and content, not device names. Preserve native keyboard controls, readable labels, touch targets, reset access and automatic frame sizing. Avoid duplicated controls and unnecessary vertical space. Check both layouts and color modes; use wider graphs when the mathematics requires them.

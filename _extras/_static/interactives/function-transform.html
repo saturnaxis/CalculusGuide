@@ -12,7 +12,7 @@
 <body>
 <h1>Function transformations</h1>
 <p>Compare the original and transformed curve on fixed axes.</p>
-<div class="legend"><span class="base">Original (dashed)</span><span class="transformed">Transformed (solid)</span></div>
+<div class="compact-layout "><div class="compact-visual"><div class="legend"><span class="base">Original (dashed)</span><span class="transformed">Transformed (solid)</span></div>
 <svg id="graph" viewBox="0 0 600 320" role="img" aria-label="Graph of original and transformed functions">
  <defs><clipPath id="plot-clip"><rect x="45" y="15" width="530" height="265"/></clipPath></defs>
  <g id="grid"></g>
@@ -22,7 +22,7 @@
    <circle id="mapped-point" r="5" fill="var(--gold)" stroke="var(--fg)" stroke-width="1"/>
  </g>
 </svg>
-<div class="controls transform-controls">
+</div><div class="compact-panel"><div class="controls transform-controls">
  <label for="family">Reference function</label>
  <select id="family"><option value="square">u²</option><option value="abs">|u|</option><option value="cube">u³</option></select>
  <label for="amp">Vertical factor A</label>
@@ -36,6 +36,6 @@
 </div>
 <div class="stats" aria-live="polite"><span id="formula"></span><span id="point"></span></div>
 <p>The marked point corresponds to u = 1 on the original curve and may lie outside the visible graph.</p>
-<button type="button" id="reset">Reset</button>
+<button type="button" id="reset">Reset</button></div></div>
 </body>
 </html>

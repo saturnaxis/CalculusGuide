@@ -1,0 +1,397 @@
+(limits-introduction)=
+# Introduction to Limits
+
+A function describes a relationship between quantities, but its value at a particular input does not always describe its behavior nearby. A limit captures that nearby behavior. This distinction is essential when a mathematical expression becomes undefined at a point or when a physical measurement is considered over progressively shorter intervals.
+
+Review [functions and their graphs](../Preamble/Foundations/functions.md) for the language of domains, graphs, and piecewise rules.
+
+(limits-finite-change)=
+## From finite changes to limiting behavior
+
+For a particle moving along a line, let $s(t)$ denote its position at time $t$. Over a nonzero interval $h$, its average velocity is
+
+$$
+\bar v=\frac{s(t+h)-s(t)}{h},\qquad h\ne0.
+$$
+
+The numerator is a displacement and the denominator is a time interval, so the quotient has dimensions of length divided by time. On a position-versus-time graph, it is the slope of a secant line through the two positions. As the second time approaches the first, the secant slope may approach a definite value. That limiting value describes instantaneous velocity. The quotient itself is undefined when $h=0$; taking a limit is not the same operation as substituting zero.
+
+:::{admonition} Example — Instantaneous velocity
+:class: example
+
+A particle has position $s(t)=At^2$, where $A=2\,\mathrm{m/s^2}$. Find its instantaneous velocity at $t=3\,\mathrm{s}$.
+
+First retain the symbols and simplify the average velocity for $h\ne0$:
+
+$$
+\begin{aligned}
+\bar v&=\frac{A(t+h)^2-At^2}{h}\\
+&=\frac{2Ath+Ah^2}{h}\\
+&=2At+Ah.
+\end{aligned}
+$$
+
+As $h\to0$, the term $Ah$ approaches zero from either side. Thus
+
+$$
+v(t)=\lim_{h\to0}\bar v=2At.
+$$
+
+At the specified time, $v(3\,\mathrm{s})=12\,\mathrm{m/s}$. Both terms in the simplified quotient have dimensions of velocity. The original quotient remains undefined at $h=0$; cancellation was performed only for nonzero $h$.
+:::
+
+:::{figure} ../_static/figures/limits-secant.png
+:alt: Position curve with secant and tangent at three seconds.
+:width: 560px
+
+The secant slope approaches the tangent slope as the time interval shrinks.
+:::
+
+(limits-notation)=
+## Meaning and notation
+
+:::{admonition} Definition — Finite limit (informal)
+:class: definition
+
+Suppose $f$ is defined at inputs arbitrarily close to $a$ on both sides. We write
+
+$$
+\lim_{x\to a}f(x)=L
+$$
+
+when the values of $f(x)$ approach the finite number $L$ as $x$ approaches $a$ through its domain with $x\ne a$.
+:::
+
+The arrow describes the approach of the independent variable; the number on the right describes the limiting output. The function need not be defined at $a$. Even if $f(a)$ exists, it need not equal $L$. Changing only the value at $a$ cannot change this limit. A precise definition will be developed later in the chapter.
+
+:::{admonition} Example — A limit at an undefined input
+:class: example
+
+Consider $f(x)=(x^2-4)/(x-2)$. Its domain excludes $x=2$. For every other input,
+
+$$
+f(x)=\frac{(x-2)(x+2)}{x-2}=x+2,\qquad x\ne2.
+$$
+
+The graph therefore follows the line $y=x+2$ with a hole at $(2,4)$. As $x$ approaches 2 from either side, $x+2$ approaches 4. Hence
+
+$$
+\lim_{x\to2}f(x)=4,
+$$
+
+although $f(2)$ is undefined. The simplified expression describes nearby values without extending the original domain. Section 1.2 will develop this algebraic technique systematically.
+:::
+
+(limits-graphical)=
+## Graphical interpretation
+
+To estimate a limit from a graph, follow the curve toward the specified horizontal coordinate from both sides. Compare the heights approached by the curve rather than reading only the plotted point at that coordinate. An open circle indicates an excluded point of the graph, whereas a filled circle represents an included point. Neither symbol by itself establishes the existence of a limit.
+
+A graph is a useful representation of local behavior, but finite plotting resolution can conceal rapid oscillations, small discontinuities, or unbounded growth.
+
+:::{admonition} Example — The plotted point and the limit
+:class: example
+
+Let
+
+$$
+g(x)=\begin{cases}x+2,&x\ne2,\\1,&x=2.\end{cases}
+$$
+
+The graph has an open circle at $(2,4)$ and a filled circle at $(2,1)$. Following the line from either side gives the same height, 4. Reading the filled point gives 1. Consequently,
+
+$$
+\lim_{x\to2}g(x)=4,\qquad g(2)=1.
+$$
+
+The limit and the function value answer different questions. Assigning a different value at the target does not alter nearby outputs.
+:::
+
+:::{figure} ../_static/figures/limits-hole.png
+:alt: Line with an open point at (2,4) and a filled point at (2,1).
+:width: 560px
+
+The nearby heights approach 4 regardless of the assigned value.
+:::
+
+::::{admonition} Interactive — Approaching a limit
+:class: interactive
+
+Change the side, distance and assigned value. The sample approaches 4 from either side even when the assigned value is 1 or undefined.
+
+```{raw} html
+<iframe data-auto-size class="interactive-frame" src="../_static/interactives/limit-approach.html" title="Approaching a limit from either side" loading="lazy"></iframe>
+<p><a href="../_static/interactives/limit-approach.html">Open the interactive separately</a>.</p>
+```
+::::
+
+(limits-numerical)=
+## Numerical interpretation
+
+A table can reveal a pattern by sampling inputs on both sides of the target. Choose successively smaller nonzero distances from the target and compare the corresponding outputs. Sampling only one side cannot establish a two-sided limit. Rounded values and finite samples provide evidence, not proof; analytical methods are needed to establish a result independently of the sampling choices.
+
+:::{admonition} Example — Approaching a target numerically
+:class: example
+
+Estimate the limit of $q(x)=\sqrt{x+3}$ as $x\to1$. The following values are rounded to six decimal places.
+
+| $x<1$ | $q(x)$ | $x>1$ | $q(x)$ |
+|---:|---:|---:|---:|
+| 0.9 | 1.974842 | 1.1 | 2.024846 |
+| 0.99 | 1.997498 | 1.01 | 2.002498 |
+| 0.999 | 1.999750 | 1.001 | 2.000250 |
+
+The left and right columns suggest the common limit 2. To check the estimate independently, observe that for $x$ near 1,
+
+$$
+|q(x)-2|=\frac{|x-1|}{\sqrt{x+3}+2}\le\frac{|x-1|}{2}.
+$$
+
+The bound approaches zero as $x\to1$, so the output approaches 2. This illustrates why a numerical pattern can be supported by an analytical argument rather than by rounding alone.
+:::
+
+(limits-one-sided)=
+## One-sided limits
+
+A left-hand limit uses domain inputs smaller than $a$, and a right-hand limit uses domain inputs larger than $a$. Their notation is
+
+$$
+\lim_{x\to a^-}f(x)=L_-,\qquad
+\lim_{x\to a^+}f(x)=L_+.
+$$
+
+The superscripts refer to the side of approach, not to the sign of the function value. At a domain endpoint, only the approach from within the domain may be available. In this section, a two-sided limit refers to a point approachable from both sides.
+
+:::{admonition} Theorem — Two-sided limit criterion
+:class: theorem
+
+At a point approachable from both sides, a finite two-sided limit exists if and only if both one-sided limits exist as finite numbers and are equal. Their common value is the two-sided limit.
+:::
+
+:::{admonition} Example — An idealized switching force
+:class: example
+
+A force along a fixed axis changes at $t=2\,\mathrm{s}$ according to
+
+$$
+F(t)=\begin{cases}
+3\,\mathrm{N},&0\le t<2\,\mathrm{s},\\
+-1\,\mathrm{N},&t\ge2\,\mathrm{s}.
+\end{cases}
+$$
+
+Approaching the switching time from earlier times gives $3\,\mathrm{N}$; approaching from later times gives $-1\,\mathrm{N}$. Thus
+
+$$
+\begin{aligned}
+\lim_{t\to(2\,\mathrm{s})^-}F(t)&=3\,\mathrm{N},\\
+\lim_{t\to(2\,\mathrm{s})^+}F(t)&=-1\,\mathrm{N}.
+\end{aligned}
+$$
+
+The one-sided limits are unequal, so no two-sided limit exists, even though $F(2\,\mathrm{s})=-1\,\mathrm{N}$. The negative force denotes the opposite direction, not the side of approach.
+:::
+
+:::{figure} ../_static/figures/limits-jump.png
+:alt: Force jumps from 3 N to negative 1 N at two seconds.
+:width: 560px
+
+The two sides approach different force values.
+:::
+
+(limits-nonexistence)=
+## When a finite limit does not exist
+
+A finite two-sided limit fails to exist when the two sides approach different values, when the function grows without bound on at least one side, or when its values fail to settle toward a single number. Oscillation alone does not imply failure: oscillations whose amplitude tends to zero can have a finite limit. Later sections distinguish infinite limits from finite limits and develop methods for evaluating oscillatory expressions.
+
+The distinction matters in physical modeling. At an idealized abrupt change in an applied force, the force immediately before the change may differ from the force immediately after it. Assigning a particular value at the switching instant does not remove the mismatch between the one-sided limits.
+
+
+:::{admonition} Example — Unbounded behavior
+:class: example
+
+For $f(x)=1/x^2$, inputs $x=\pm0.1$, $\pm0.01$, and $\pm0.001$ give outputs $100$, $10^4$, and $10^6$, respectively. More generally, for any positive threshold $M$, choosing $0<|x|<1/\sqrt M$ gives $f(x)>M$. The function grows without bound on both sides of zero; no finite limit exists. Infinite-limit notation will be developed in Section 1.4.
+:::
+
+:::{admonition} Example — Persistent oscillation
+:class: example
+
+Let $f(x)=\sin(1/x)$ for $x\ne0$, with dimensionless $x$ and angles in radians. For positive integers $n$, choose
+
+$$
+x_n=\frac{1}{2\pi n+\pi/2},\qquad y_n=\frac{1}{2\pi n+3\pi/2}.
+$$
+
+Both input sequences approach zero from the right, but
+
+$$
+f(x_n)=1,\qquad f(y_n)=-1.
+$$
+
+There are therefore outputs equal to both 1 and $-1$ arbitrarily close to zero. No single right-hand limit exists, so neither does a two-sided limit. A finite table might miss this behavior entirely.
+
+In contrast, $g(x)=x\sin(1/x)$ satisfies $|g(x)|\le |x|$ for every nonzero $x$. As $x\to0$, the maximum possible magnitude of the output approaches zero. Thus $g(x)$ approaches zero despite its oscillations. Section 1.3 will formalize this bounding argument with the Squeeze Theorem.
+:::
+
+:::{figure} ../_static/figures/limits-unbounded.png
+:alt: Both branches of one over x squared rise toward zero input.
+:width: 560px
+
+The outputs grow without bound as the input approaches zero.
+:::
+
+:::{figure} ../_static/figures/limits-oscillation.png
+:alt: Persistent oscillations above and shrinking oscillations below.
+:width: 560px
+
+Only the lower curve has amplitude tending to zero.
+:::
+
+(limits-practice)=
+## Practice problems
+
+Work from interpretation to analytical reasoning and physical applications.
+
+::::{admonition} Practice problem 1 — Reading notation
+:class: exercise practice
+
+Explain $\lim_{x\to3}f(x)=7$. Must $f(3)=7$?
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+The outputs approach 7 as the inputs approach 3 through the domain, excluding 3 itself. The value at 3 may be 7, another number, or undefined.
+```
+::::
+
+::::{admonition} Practice problem 2 — Numerical approach
+:class: exercise practice
+
+For $f(x)=2x-1$, evaluate at $x=1.9,1.99,2.01,2.1$. Predict the limit at 2.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+The outputs are $2.8,2.98,3.02,3.2$. Both sides suggest 3. Since $f(x)-3=2(x-2)$ tends to zero, the prediction is exact.
+```
+::::
+
+::::{admonition} Practice problem 3 — Missing point
+:class: exercise practice
+
+Find the limit of $(x^2-9)/(x-3)$ at 3 and state its value at 3.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+For $x\ne3$, factor and cancel to obtain $x+3$. The nearby outputs approach 6. The original expression is undefined at 3.
+```
+::::
+
+::::{admonition} Practice problem 4 — Assigned point
+:class: exercise practice
+
+Let $f(x)=x^2$ for $x\ne2$ and $f(2)=9$. Find the limit and function value at 2.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+The nearby difference from 4 is $(x-2)(x+2)$, which approaches zero. The limit is 4; the assigned value is 9.
+```
+::::
+
+::::{admonition} Practice problem 5 — Unequal sides
+:class: exercise practice
+
+Let $f(x)=2$ for $x<0$ and $f(x)=-3$ for $x\ge0$. Find both one-sided limits and the two-sided limit at zero.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+The left-hand limit is 2 and the right-hand limit is $-3$. Since they differ, no two-sided limit exists. The value at zero is $-3$.
+```
+::::
+
+::::{admonition} Practice problem 6 — Matching sides
+:class: exercise practice
+
+Let $f(x)=x+1$ for $x<2$ and $f(x)=kx-1$ for $x\ge2$. Find $k$ so the two-sided limit exists at 2.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+The left-hand limit is 3 and the right-hand limit is $2k-1$. Equating gives $2k-1=3$, hence $k=2$. The common limit is 3.
+```
+::::
+
+::::{admonition} Practice problem 7 — Domain endpoint
+:class: exercise practice
+
+For $f(x)=\sqrt{x}$, determine the right-hand limit at zero. Is a left-hand approach available in the real domain?
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+For positive $x$ approaching zero, $\sqrt{x}$ approaches zero. Negative inputs are outside the real domain, so there is no left-hand approach. Under this section’s two-sided convention, only the right-hand limit is considered here.
+```
+::::
+
+::::{admonition} Practice problem 8 — Unbounded outputs
+:class: exercise practice
+
+Compare the behavior of $1/x$ and $1/x^2$ as $x$ approaches zero from either side.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+For $1/x$, negative inputs give increasingly negative outputs and positive inputs increasingly positive outputs. For $1/x^2$, both sides grow positively without bound. Neither has a finite two-sided limit.
+```
+::::
+
+::::{admonition} Practice problem 9 — Oscillations
+:class: exercise practice
+
+Explain why $\cos(1/x)$ has no right-hand limit at zero, using two sequences.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+For positive integers $n$, take $x_n=1/(2\pi n)$ and $y_n=1/((2n+1)\pi)$. Both approach zero from the right, but the outputs are 1 and $-1$, respectively. A unique limiting output is impossible.
+```
+::::
+
+::::{admonition} Practice problem 10 — Shrinking amplitude
+:class: exercise practice
+
+Predict and justify the limit of $x^2\cos(1/x)$ at zero.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+Since $|\cos(1/x)|\le1$, the output magnitude is at most $x^2$. This bound approaches zero, so the limit is zero.
+```
+::::
+
+::::{admonition} Practice problem 11 — Instantaneous speed
+:class: exercise practice
+
+A particle has position $s(t)=Bt^2+Ct$, with $B=3\,\mathrm{m/s^2}$ and $C=-2\,\mathrm{m/s}$. Find its instantaneous velocity at $t=2\,\mathrm{s}$ using a difference quotient.
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+For $h\ne0$, the quotient is $[B(2th+h^2)+Ch]/h=2Bt+Bh+C$. As $h\to0$, it approaches $2Bt+C$. Substituting the given values yields $10\,\mathrm{m/s}$ in the positive direction.
+```
+::::
+
+::::{admonition} Practice problem 12 — Switching acceleration
+:class: exercise practice
+
+An acceleration is $a(t)=4\,\mathrm{m/s^2}$ before $t=5\,\mathrm{s}$ and zero afterward. Can assigning a value at the switching time make the two-sided limit exist?
+
+```{dropdown} Solution
+:class-container: etamu-dropdown
+
+The left-hand limit is $4\,\mathrm{m/s^2}$ and the right-hand limit is zero. Neither depends on the value assigned at the switching instant. No assignment makes them equal.
+```
+::::

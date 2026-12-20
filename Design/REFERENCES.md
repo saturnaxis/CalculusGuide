@@ -34,3 +34,5 @@ Maintain item-specific attributions (title, author, source, license, changes if 
 Vector addition and complex multiplication interactives (HTML/shared CSS/JS): original for Calculus Guide, CC BY 4.0.
 
 The 32 Foundations figure PNGs in `_static/figures/` are original Calculus Guide illustrations (CC BY 4.0). Reproducible Matplotlib sources are retained in `scripts/figures_*.py`, including the quadrant-directions, telescoping-cancellation, model-residual and small-angle-error additions from 0.0.10. No textbook figures or third-party media are redistributed.
+
+Section 1.1: five original `limits-*.png` figures (source `scripts/figures_limits_101.py`) and the local `limit-approach` HTML/JS demonstration are original Calculus Guide assets, CC BY 4.0.

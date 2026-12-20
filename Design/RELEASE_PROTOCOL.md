@@ -62,3 +62,7 @@ As of 0.0.05 use `jupyter-book build . --all -W --keep-going` from repository ro
 ## Analytical notation and implementation workflow
 
 Evaluate each requested pass for suitability for Instant. Proceed without additional permission when reliable; stop and request permission before any agentic handoff. Group related changes, verify persistence against the baseline and completed passes, and record blockers. Full builds and release packaging belong to the final pass.
+
+## Instant-first subrelease workflow
+
+Default to Instant for this project. Divide each public release into approximately four or more focused internal subreleases, with a final verification and packaging pass. Internal identifiers (for example 0.1.01.01) do not change VERSION. Preserve and verify the working tree between passes. Ask the author for explicit permission before initiating any agentic handoff; describe the blocker and feasible alternatives first.

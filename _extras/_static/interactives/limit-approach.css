@@ -1,0 +1,21 @@
+/* Scoped responsive layout for the limit demonstration. */
+.limit-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px;align-items:center}
+.limit-visual,.limit-panel{min-width:0}
+.limit-visual svg{max-height:none}
+.limit-panel .controls{margin:0 0 8px;gap:4px}
+.limit-panel label{font-size:.9rem;font-weight:600}
+.limit-panel select{width:100%;min-height:36px;font:inherit;color:var(--fg);background:var(--panel);border:1px solid var(--grid);border-radius:5px;padding:4px 8px}
+.limit-panel .control{flex-wrap:nowrap;gap:8px}
+.limit-panel input{min-width:0;width:100%;margin:0;min-height:32px}
+.limit-panel output{min-width:3.5em;text-align:right;font-variant-numeric:tabular-nums}
+.limit-panel .stats{display:grid;gap:3px;font-size:.86rem;padding:6px 8px}
+.limit-panel .stats span{min-width:0}
+.limit-panel button{margin-top:8px;min-height:36px}
+.limit-note{font-size:.86rem;margin:8px 0 0}
+.limit-visual .legend{justify-content:center;gap:8px}
+.limit-visual .tangent:before{border-top-style:solid!important}
+@media(max-width:559px){.limit-layout{grid-template-columns:minmax(0,1fr);gap:10px}.limit-visual svg{max-height:250px}.limit-panel select,.limit-panel button{min-height:44px}.limit-panel input{min-height:44px}}
+
+:root[data-theme="light"]{color-scheme:light;--bg:#fff;--fg:#17233b;--grid:#d6deeb;--blue:#0033a0;--gold:#9a5900;--curve:#16715c;--panel:#f3f6fa}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1c2028;--fg:#e8eef7;--grid:#475267;--blue:#8bb7ff;--gold:#f2a900;--curve:#83dcbd;--panel:#29313e}
+.limit-panel select:focus-visible{outline:3px solid var(--blue);outline-offset:2px}

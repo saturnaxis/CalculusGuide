@@ -11,12 +11,12 @@
 </head>
 <body data-trig="circle">
 <h1>Unit circle and periodic functions</h1>
-<div class="trig-legend"><span>Cosine (horizontal)</span><span class="gold">Sine (vertical)</span></div>
+<div class="compact-layout circle-layout"><div class="compact-visual"><div class="trig-legend"><span>Cosine (horizontal)</span><span class="gold">Sine (vertical)</span></div>
 <div class="trig-plots">
  <svg id="circle" class="trig-svg" viewBox="0 0 300 300" role="img" aria-label="Unit circle with horizontal and vertical projections"></svg>
  <svg id="wave" class="trig-svg" viewBox="0 0 480 275" role="img" aria-label="Cosine and sine plotted through two revolutions"></svg>
 </div>
-<div class="trig-controls">
+</div><div class="compact-panel"><div class="trig-controls">
  <label for="angle">Angle θ</label>
  <div class="control"><input id="angle" type="range" min="-360" max="360" step="5" value="45"><output id="angle-out" for="angle">45°</output></div>
 </div>
@@ -27,7 +27,7 @@
  <div>tan θ<strong id="tangent">1</strong></div>
 </div>
 <p class="trig-note">At a vertical ray, tangent is undefined. Negative angles rotate clockwise; adding a full revolution preserves both coordinates.</p>
-<button type="button" id="reset">Reset</button>
+<button type="button" id="reset">Reset</button></div></div>
 <noscript><p>JavaScript is required for the controls. At θ = 45°, cosine and sine both equal √2/2 and tangent equals 1.</p></noscript>
 </body>
 </html>

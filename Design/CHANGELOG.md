@@ -2,6 +2,12 @@
 
 Newest release first. Every minor and milestone version receives a concise titled entry; chapter-transition milestones also receive a development narrative entry. Version format: X.Y.ZZ (two-digit minor).
 
+## 0.1.01 — Introduction to Limits (2026-12-19)
+
+- Added Section 1.1, seven examples, twelve practice solutions, five figures and a limit interactive.
+- Refined responsive interactive layouts; 70 standalone browser checks passed.
+- Source checks passed; strict book build and integrated rendering pending.
+
 ## 0.1.00 — Mathematical Foundations complete; enter Chapter 1 (2026-12-19)
 
 - Accepted the complete unnumbered Preamble: 18 topic pages, 202 independent narrated practice solutions, 32 original figures and six local JS interactives.

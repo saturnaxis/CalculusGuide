@@ -16,3 +16,5 @@ Continuity describes when the limiting value agrees with the function value. It 
 The chapter develops graphical and numerical interpretations of limits, analytical evaluation methods, trigonometric limits, and behavior near infinity. It then considers continuity and its consequences, the precise mathematical definition of a limit, and applications to physical systems. Differentiation and integration receive their full treatment in subsequent chapters.
 
 Useful preparatory material includes [functions and their graphs](../Preamble/Foundations/functions.md), [algebraic methods](../Preamble/Foundations/algebra.md), [trigonometric functions](../Preamble/Foundations/trigonometric-functions.md), and [approximations and limiting behavior](../Preamble/Foundations/approximations.md).
+
+Begin with [Introduction to Limits](introduction-to-limits.md) for graphical and numerical interpretations and one-sided limits.

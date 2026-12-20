@@ -61,3 +61,5 @@ The Foundations function-transform interactive is the first live Preamble asset.
 Jupyter Book 1.x scans CSS/JS recursively under _static. To prevent styles and event handlers from leaking into the textbook page, store standalone frames under _extras/_static/interactives; html_extra_path copies them to the same public _static/interactives URL. Only book-global frame-size.js belongs under _static. Thebe is disabled because no kernel launch is required.
 
 In 0.0.04, the three trigonometric interactives share one standalone JS/CSS pair, with static text examples and formula references. Use the unit-circle singularity and equal-frequency beat cases as regression checks. Static mathematical figures have their reproducible Matplotlib source in media/figures/. No third-party animation/video is required in this release.
+
+Use a scoped responsive grid for new interactives when the visualization can share a row with controls. The limit-approach example uses a 560px frame-width breakpoint, graph-first stacking on narrow screens, compact readouts and native controls. Do not force this breakpoint or layout on wide or complex plots.

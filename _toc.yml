@@ -30,6 +30,8 @@ parts:
     numbered: true
     chapters:
       - file: Chapter01/index
+        sections:
+          - file: Chapter01/introduction-to-limits
   - caption: Reference
     numbered: false
     chapters:
