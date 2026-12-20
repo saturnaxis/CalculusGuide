@@ -46,20 +46,57 @@ def main():
         assert fragment.startswith("(limits-introduction)=\n## Introduction to Limits\n")
         assert not re.search(r"^# ", fragment, re.M), "Included section must not contain H1"
         foundations = next(entry for entry in parts[0]["chapters"] if entry["file"] == "Preamble/Foundations/index")
-        assert len(foundations.get("sections", [])) == 18, "Foundations must have 18 nested topics"
-        assert all(entry["file"].startswith("Preamble/Foundations/") for entry in foundations["sections"])
+        assert not foundations.get("sections"), "Foundations must be one published document"
         assert all(not entry.get("sections") for part in parts[1:-1] for entry in part["chapters"]), "Numbered chapters must not have sidebar children"
         assert "Chapter01/limit-laws" not in seen
         assert "```{include} limit-laws.md\n```" in chapter
         laws = (book / "Chapter01/limit-laws.md").read_text(encoding="utf-8")
         assert laws.startswith("(limits-laws)=\n## Limit Laws and Analytical Methods\n")
         assert not re.search(r"^# ", laws, re.M)
+        assert laws.count(":::{admonition} Example") == 5
+        assert laws.count("```{dropdown} Solution ") == 4
+        assert laws.count("```{dropdown} Answers") == 1
+        assert re.search(r"^\(limits-laws-practice\)=\n### ", laws, re.M)
+        for label in ("law-rules", "direct-substitution", "indeterminate-factoring", "rationalization", "method-selection", "laws-practice"):
+            assert re.search(r"^\(limits-" + label + r"\)=\n### ", laws, re.M), f"Detached limit heading: {label}"
+        assert "Chapter01/trigonometric-limits" not in seen
+        assert "```{include} trigonometric-limits.md\n```" in chapter
+        trig = (book / "Chapter01/trigonometric-limits.md").read_text(encoding="utf-8")
+        assert "(limits-trig-derived)=\n### Derived trigonometric limits" in trig
+        assert trig.startswith("(limits-trigonometric)=\n## Trigonometric Limits and the Squeeze Theorem\n")
+        assert not re.search(r"^# ", trig, re.M)
+        for label in ("trig-radians", "squeeze", "trig-sine", "trig-physics", "trig-practice"):
+            assert re.search(r"^\(limits-" + label + r"\)=\n### ", trig, re.M)
+        assert trig.count(":::{admonition} Example") == 5
+        assert trig.count("```{dropdown} Solution ") == 4
+        q, a = trig.split("::::{admonition} Independent practice problems", 1)[1].split("```{dropdown} Answers", 1)
+        assert re.findall(r"^\*\*(\d+)\.", q, re.M) == [str(i) for i in range(1, 11)]
+        assert re.findall(r"^(\d+)\. ", a, re.M) == [str(i) for i in range(1, 11)]
+        for stem in ("squeeze", "small-angle-error"):
+            assert (book / "_static/figures" / f"limits-{stem}.png").is_file()
+            assert (book / "_extras/_static/interactives" / f"limits-{stem}.html").is_file()
+        for source in (fragment, laws, trig):
+            for inline in re.finditer(r"(?<!\$)\$(?!\$)([^\n$]+)\$(?!\$)", source):
+                for operator in re.finditer(r"\\lim\b", inline[1]):
+                    assert re.search(r"\\displaystyle\s*$", inline[1][:operator.start()]), "Inline limit requires displaystyle"
+        independent = laws.split("::::{admonition} Independent practice problems", 1)[1]
+        questions, answers = independent.split("```{dropdown} Answers", 1)
+        assert re.findall(r"^\*\*(\d+)\.", questions, re.M) == [str(i) for i in range(1, 11)]
+        assert re.findall(r"^(\d+)\. ", answers, re.M) == [str(i) for i in range(1, 11)]
         home = (book / "home.md").read_text(encoding="utf-8")
         assert "[Limits and Continuity](Chapter01/index.md)" in home, "Missing Chapter 1 home link"
     if int(version.split(".")[1]) < 2:
         assert "Chapter02/derivatives" not in seen, "Chapter 2 draft must remain unpublished"
     for page in ("index", "numbers", "algebra", "equations", "functions", "polynomials-rationals", 'exponentials-logarithms', 'trigonometric-functions', 'trigonometric-identities', 'trigonometric-applications', 'analytic-geometry', 'coordinate-systems', 'vectors', 'complex-numbers', 'sums-products', 'mathematical-modeling', 'dimensional-analysis', 'approximations', 'cumulative-practice'):
-        assert f"Preamble/Foundations/{page}" in seen, f"Missing Foundations page: {page}"
+        if page == "index":
+            assert f"Preamble/Foundations/{page}" in seen
+        else:
+            assert f"Preamble/Foundations/{page}" not in seen
+            index = (book / "Preamble/Foundations/index.md").read_text(encoding="utf-8")
+            assert index.count(f"```{{include}} {page}.md\n```") == 1
+            topic = (book / "Preamble/Foundations" / (page + ".md")).read_text(encoding="utf-8")
+            assert len(re.findall(r"^## ", topic, re.M)) == 1
+            assert not re.search(r"^# ", topic, re.M)
     for name in ("custom.css", "calculus.css", "figures.css", "media.css", "frame-size.js", "interactives/interactive.css", "interactives/measure-frame.js", "calculus-icon.svg", "interactives/secant-tangent.html", "interactives/secant-tangent.js", "interactives/function-transform.html", "interactives/function-transform.js", "interactives/function-transform.css", "figures/polynomial-rational.png", 'interactives/unit-circle.html', 'interactives/sinusoid.html', 'interactives/beats.html', 'interactives/trigonometry.js', 'interactives/trigonometry.css', 'figures/exp-log.png', 'figures/trig-six-functions.png', 'figures/trig-rotations.png', 'figures/conic-sections.png', 'interactives/vector-addition.html', 'interactives/complex-product.html', 'interactives/algebra-planes.js', 'interactives/algebra-planes.css'):
         assert ((book / "_extras" / "_static" if name.startswith("interactives/") else book / "_static") / name).is_file(), f"Missing static asset: {name}"
     # Canonical heading labels must attach to headings, not inserted prose.
@@ -70,7 +107,7 @@ def main():
         source = (book / "Preamble/Foundations" / (name + ".md")).read_text(encoding="utf-8")
         for label in labels:
             anchor = prefix + label
-            assert re.search(r"^\(" + re.escape(anchor) + r"\)=\n## ", source, re.M), f"Heading label detached: {anchor}"
+            assert re.search(r"^\(" + re.escape(anchor) + r"\)=\n### ", source, re.M), f"Heading label detached: {anchor}"
     content_dirs = [book / name for name in ("Preamble", "_static", "_extras", "media")]
     content_dirs.extend(p for p in book.glob("Chapter*") if p.is_dir())
     assert not any(p.is_file() and p.suffix.lower() == ".pdf"

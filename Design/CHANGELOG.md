@@ -2,6 +2,20 @@
 
 Newest release first. Every minor and milestone version receives a concise titled entry; chapter-transition milestones also receive a development narrative entry. Version format: X.Y.ZZ (two-digit minor).
 
+## 0.1.04 — Trigonometric Limits and the Squeeze Theorem (2026-12-20)
+
+- Added Section 1.3 with geometric continuity and sine-limit proofs, derived ratios, small-angle models and 19 examples and exercises.
+- Added three reproducible figures and two original interactive demonstrations.
+- Preserved consolidated Foundations and chapter navigation.
+- Source tests and mathematical checks passed; strict rendered build and browser interaction pending.
+
+## 0.1.03 — Limit Laws and Analytical Methods (2026-12-19)
+
+- Added Section 1.2 with grouped limit laws, direct substitution, factoring, rationalization, piecewise evaluation and method selection.
+- Added five embedded examples, four worked problems and ten independent exercises with answers.
+- Initially restored nested Foundations navigation; subsequent consolidation patch combined Foundations into one published document.
+- Source regression and symbolic checks passed; strict rendered build remains pending CI.
+
 ## 0.1.02 — Layout and pedagogical refinement (2026-12-19)
 
 - Refined navigation, limit notation, exposition, related visualization tabs and exercise organization.

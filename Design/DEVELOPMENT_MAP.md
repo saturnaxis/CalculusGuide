@@ -1,8 +1,8 @@
 # Development roadmap
 
-## Current development: 0.1.03 — Limit Laws and Analytical Methods
+## Current development: 0.1.04 — Trigonometric Limits and the Squeeze Theorem
 
-Baseline v0.1.02 with sidebar patch verified at source level. Section 1.2 is under development; see ACTIVE_RELEASE.md. Strict rendered verification remains pending.
+v0.1.04 packaged at source level. Sections 1.1–1.3 are complete in source; Section 1.4 is next. Strict rendered verification remains pending.
 
 ## Foundations minor releases
 

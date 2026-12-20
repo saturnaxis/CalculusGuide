@@ -10,6 +10,10 @@ A traditional calculus textbook and reference for students of physics, with math
 
 Companion texts: [Introductory Physics](https://saturnaxis.github.io/IntroPhysics/home.html) and [Modern Physics](https://saturnaxis.github.io/ModernPhysics/home.html).
 
+## Available material
+
+The unnumbered Mathematical Foundations provides precalculus review and reference exercises. Chapter 1, *Limits and Continuity*, currently covers introduction to limits, limit laws and analytical methods, and trigonometric limits and the Squeeze Theorem, including small-angle approximations. Open Mathematical Foundations in the book sidebar and use its Contents panel to browse topics; use the chapter Contents panel to navigate numbered sections.
+
 ## Read locally
 
 With Python 3.11 or 3.12, install the requirements and build the book:

@@ -43,8 +43,9 @@ PRACTICE_PAGES = {
 WORKED_COUNTS = {'analytic-geometry': 5, 'functions': 3, 'coordinate-systems': 4, 'exponentials-logarithms': 4, 'complex-numbers': 4, 'equations': 3, 'sums-products': 4, 'vectors': 3, 'algebra': 3, 'approximations': 2, 'trigonometric-identities': 5, 'trigonometric-functions': 4, 'numbers': 2, 'mathematical-modeling': 2, 'polynomials-rationals': 3, 'dimensional-analysis': 2, 'cumulative-practice': 3, 'trigonometric-applications': 6}
 
 
-def verify_practice(content, name, count, figures, path, base):
-    article = content.select_one("article.bd-article")
+def verify_practice(content, name, count, figures, path, base, article=None):
+    if article is None:
+        article = content.select_one("article.bd-article")
     assert article is not None, f"{name}: missing article"
     boxes = article.select(".exercise.practice")
     assert len(boxes) == 2, f"{name}: expected two exercise groups"
@@ -84,7 +85,7 @@ def verify_practice(content, name, count, figures, path, base):
 
 def main():
     base = Path(sys.argv[1]).resolve() if len(sys.argv)>1 else ROOT / "_build/html"
-    for name in ("index.html", "home.html", "Preamble/Foundations/index.html", "Preamble/Foundations/numbers.html", "Preamble/Foundations/algebra.html", "Preamble/Foundations/equations.html", "Preamble/Foundations/functions.html", "Preamble/Foundations/polynomials-rationals.html", 'Preamble/Foundations/exponentials-logarithms.html', 'Preamble/Foundations/trigonometric-functions.html', 'Preamble/Foundations/trigonometric-identities.html', 'Preamble/Foundations/trigonometric-applications.html', 'Preamble/Foundations/analytic-geometry.html', "_static/custom.css", "_static/calculus.css", "_static/figures.css", "_static/media.css", "_static/frame-size.js", "_static/interactives/interactive.css", "_static/interactives/measure-frame.js", "_static/interactives/secant-tangent.html", "_static/interactives/secant-tangent.js", "_static/interactives/function-transform.html", "_static/interactives/function-transform.css", "_static/interactives/function-transform.js", "_static/figures/polynomial-rational.png", '_static/interactives/unit-circle.html', '_static/interactives/sinusoid.html', '_static/interactives/beats.html', '_static/interactives/trigonometry.js', '_static/interactives/trigonometry.css', '_static/figures/exp-log.png', '_static/figures/trig-six-functions.png', '_static/figures/trig-rotations.png', '_static/figures/conic-sections.png', '_static/interactives/vector-addition.html', '_static/interactives/complex-product.html', '_static/interactives/algebra-planes.js', '_static/interactives/algebra-planes.css'):
+    for name in ("index.html", "home.html", "Preamble/Foundations/index.html", "_static/custom.css", "_static/calculus.css", "_static/figures.css", "_static/media.css", "_static/frame-size.js", "_static/interactives/interactive.css", "_static/interactives/measure-frame.js", "_static/interactives/secant-tangent.html", "_static/interactives/secant-tangent.js", "_static/interactives/function-transform.html", "_static/interactives/function-transform.css", "_static/interactives/function-transform.js", "_static/figures/polynomial-rational.png", '_static/interactives/unit-circle.html', '_static/interactives/sinusoid.html', '_static/interactives/beats.html', '_static/interactives/trigonometry.js', '_static/interactives/trigonometry.css', '_static/figures/exp-log.png', '_static/figures/trig-six-functions.png', '_static/figures/trig-rotations.png', '_static/figures/conic-sections.png', '_static/interactives/vector-addition.html', '_static/interactives/complex-product.html', '_static/interactives/algebra-planes.js', '_static/interactives/algebra-planes.css'):
         assert (base / name).is_file(), f"Missing build output: {name}"
     if int(read_version().split(".")[1]) < 2:
         assert not (base / "Chapter02/derivatives.html").exists(), "Chapter 2 draft published before its chapter"
@@ -119,11 +120,12 @@ def main():
         sidebar = home.select_one('li.toctree-l1 a[href="Chapter01/index.html"]')
         assert sidebar and sidebar.get_text(strip=True) == "1. Limits and Continuity", "Chapter 1 sidebar numbering incorrect"
         foundations = home.select_one('li.toctree-l1 a[href="Preamble/Foundations/index.html"]')
-        assert foundations and len(foundations.find_parent("li").select("li.toctree-l2")) == 18, "Missing Foundations sidebar hierarchy"
+        assert foundations and not foundations.find_parent("li").select("li.toctree-l2"), "Foundations must not have sidebar children"
         assert not sidebar.find_parent("li").select("li.toctree-l2"), "Numbered chapter has sidebar children"
         assert not (base / "Chapter01/limit-laws.html").exists(), "Section fragment published separately"
         assert not (base / "Chapter01/introduction-to-limits.html").exists(), "Section fragment published separately"
-        for label, heading, expected in [("limits-introduction", "h2", "1.1"), ("limits-laws", "h2", "1.2"), ("limits-law-rules", "h3", "1.2.1"), ("limits-direct-substitution", "h3", "1.2.2")] + [
+        assert not (base / "Chapter01/trigonometric-limits.html").exists(), "Section fragment published separately"
+        for label, heading, expected in [("limits-trigonometric", "h2", "1.3"), ("limits-trig-radians", "h3", "1.3.1"), ("limits-squeeze", "h3", "1.3.2"), ("limits-trig-sine", "h3", "1.3.3"), ("limits-trig-derived", "h3", "1.3.4"), ("limits-trig-physics", "h3", "1.3.5"), ("limits-trig-practice", "h3", "1.3.6"), ("limits-introduction", "h2", "1.1"), ("limits-laws", "h2", "1.2"), ("limits-law-rules", "h3", "1.2.1"), ("limits-direct-substitution", "h3", "1.2.2"), ("limits-indeterminate-factoring", "h3", "1.2.3"), ("limits-rationalization", "h3", "1.2.4"), ("limits-method-selection", "h3", "1.2.5"), ("limits-laws-practice", "h3", "1.2.6")] + [
             ("limits-" + suffix, "h3", f"1.1.{i}") for i, suffix in enumerate(
                 ("finite-change", "notation", "graphical", "numerical", "one-sided", "nonexistence", "practice"), 1)]:
             target = chapter_page.select_one(f"article.bd-article #{label}")
@@ -135,7 +137,7 @@ def main():
             number = title.select_one(".section-number")
             assert number and number.get_text(strip=True).rstrip(".") == expected, f"Wrong section numbering: {label}"
             assert chapter_page.select_one(f'.toc-entry a[href="#{section["id"]}"]'), f"Missing Contents link: {label}"
-    identities = BeautifulSoup((base / "Preamble/Foundations/trigonometric-identities.html").read_text(encoding="utf-8"), "html.parser")
+    identities = BeautifulSoup((base / "Preamble/Foundations/index.html").read_text(encoding="utf-8"), "html.parser")
     article = identities.select_one("article.bd-article")
     for label in ("reciprocal","pythagorean","symmetry","cofunction","addition","double","power","half","products","sums","harmonics","tangent-half","derivations","practice"):
         anchor = "trig-id-" + label
@@ -145,10 +147,18 @@ def main():
         assert section and section.get("id"), f"Heading anchor detached: {anchor}"
         assert identities.select_one(f'.toc-entry a[href="#{section["id"]}"]'), anchor
     assert not article.select_one("#formula-index")
+    labels = {'numbers': 'foundations-numbers', 'algebra': 'foundations-algebra', 'equations': 'foundations-equations', 'functions': 'foundations-functions', 'polynomials-rationals': 'foundations-polynomials', 'exponentials-logarithms': 'foundations-exponentials', 'trigonometric-functions': 'foundations-trig', 'trigonometric-identities': 'foundations-trig-identities', 'trigonometric-applications': 'foundations-trig-applications', 'analytic-geometry': 'foundations-geometry', 'coordinate-systems': 'foundations-coordinates', 'vectors': 'foundations-vectors', 'complex-numbers': 'foundations-complex', 'sums-products': 'foundations-sums', 'mathematical-modeling': 'foundations-modeling', 'dimensional-analysis': 'foundations-dimensions', 'approximations': 'foundations-approximations', 'cumulative-practice': 'foundations-cumulative'}
+    path = base / "Preamble/Foundations/index.html"
     for name, (count, figures) in PRACTICE_PAGES.items():
-        path = base / "Preamble/Foundations" / (name + ".html")
-        content = BeautifulSoup(path.read_text(encoding="utf-8"), "html.parser")
-        verify_practice(content, name, count, figures, path, base)
+        assert not (path.parent / (name + ".html")).exists(), f"Separate topic published: {name}"
+        target = article.find(id=labels[name])
+        assert target, f"Missing Foundations topic: {name}"
+        section = target if target.name == "section" else target.find_parent("section")
+        assert section and section.find("h2", recursive=False), f"Wrong topic heading: {name}"
+        assert identities.select_one(f'.toc-entry a[href="#{section["id"]}"]'), f"Missing topic Contents link: {name}"
+        verify_practice(identities, name, count, figures, path, base, article=section)
+    assert len(article.select(".exercise.practice")) == 36
+    assert not article.select(".section-number")
     # Standalone iframe scripts and styles must not leak into ordinary pages.
     for page in base.rglob("*.html"):
         if "_static" in page.relative_to(base).parts or "_downloads" in page.relative_to(base).parts:
