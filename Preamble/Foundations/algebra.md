@@ -1,11 +1,11 @@
 (foundations-algebra)=
-# Algebraic methods
+## Algebraic methods
 
 Algebraic transformations make mathematical expressions easier to evaluate, compare, and eventually differentiate or integrate. An identity must hold for every value in its stated domain; an equation may hold only for particular values.
 
 An algebraic simplification is useful only on the domain where the original expression is defined. In particular, cancellation can hide an excluded input. Keep these restrictions alongside the simplified expression, especially when preparing a difference quotient for calculus.
 
-## Powers, radicals, and fractions
+### Powers, radicals, and fractions
 
 For real $a,b$ and integer exponents $m,n$, the following identities apply when both sides exist.
 
@@ -39,7 +39,7 @@ $$
 
 Division by a fraction also requires its numerator to be nonzero. If a cancellation removes a denominator, remember the original excluded values.
 
-## Factoring polynomials
+### Factoring polynomials
 
 The distributive law in reverse is factoring. Common identities are
 
@@ -74,7 +74,7 @@ $$
 The original expression has no value at either excluded point, even though the simplified formula has a value at $x=3$.
 :::
 
-## Completing the square
+### Completing the square
 
 Isolating a square reveals the location of the vertex of a quadratic and helps solve equations. For $a\ne0$,
 
@@ -105,7 +105,7 @@ $$
 The squared term is nonnegative, so the minimum occurs at $x=F/k$ and has value $U_0-F^2/(2k)$. For $k=20\,\mathrm{N\,m^{-1}}$ and $F=4\,\mathrm N$, the location is $0.20\,\mathrm m$. This conclusion requires no calculus.
 :::
 
-## Conjugates and rationalization
+### Conjugates and rationalization
 
 Because $(u-v)(u+v)=u^2-v^2$, multiplying by a conjugate can remove a radical from a numerator or denominator. This is particularly useful for expressions involving the difference between nearly equal square roots.
 
@@ -125,7 +125,7 @@ $$
 The denominator on the right is positive because both radicals cannot vanish unless $h=0$. The rearrangement is an exact algebraic identity on the stated domain, not yet a calculation of a limit.
 :::
 
-## Finite binomial expansions
+### Finite binomial expansions
 
 Repeated distribution gives $(a+b)^2=a^2+2ab+b^2$ and $(a+b)^3=a^3+3a^2b+3ab^2+b^3$. The coefficients in $(a+b)^n$ count choices of $k$ factors contributing $b$ among $n$ factors:
 
@@ -136,7 +136,7 @@ $$
 
 for positive integers $n$, with $0!=1$. Here $n!=1\cdot2\cdots n$ and the end terms are interpreted as $a^n$ and $b^n$. The finite expansion will reappear in difference quotients and later in approximations.
 
-## Practice problems
+### Practice problems
 
 ::::{admonition} Worked problems
 :class: exercise practice

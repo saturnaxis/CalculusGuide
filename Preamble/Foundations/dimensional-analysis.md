@@ -1,11 +1,11 @@
 (foundations-dimensions)=
-# Dimensional analysis
+## Dimensional analysis
 
 Physical quantities carry dimensions as well as numerical values. Dimensional analysis constrains possible equations and helps detect algebraic mistakes before numerical substitution.
 
 Dimensional analysis is a necessary consistency check, not a substitute for a physical law. Distinct quantities can share dimensions, and dimensionless factors cannot generally be determined from units alone.
 
-## Dimensions and units
+### Dimensions and units
 
 Dimensions describe the type of quantity, whereas units specify a measurement scale. Write $[q]$ for the dimensions of $q$. Length, mass and time have dimensions $L$, $M$ and $T$ respectively. Meters and centimeters are different units of the same dimension.
 
@@ -17,7 +17,7 @@ Dimensions describe the type of quantity, whereas units specify a measurement sc
 | Energy | $ML^2T^{-2}$ | $\mathrm J$ |
 | Power | $ML^2T^{-3}$ | $\mathrm W$ |
 
-## Dimensional homogeneity
+### Dimensional homogeneity
 
 Terms that are added or equated must have the same dimensions. Products and quotients combine dimensions algebraically. For example, in $x=x_0+v_0t+at^2/2$, every term has dimensions of length.
 
@@ -27,13 +27,13 @@ Terms that are added or equated must have the same dimensions. Products and quot
 The expression $v^2=v_0^2+2at$ is dimensionally inconsistent: the first two terms have dimensions $L^2T^{-2}$ but $at$ has dimensions $LT^{-1}$. Replacing time by displacement gives the dimensionally consistent expression $v^2=v_0^2+2a\Delta x$. Dimensional consistency alone does not prove the equation; this kinematic result requires constant acceleration.
 :::
 
-## Dimensionless quantities
+### Dimensionless quantities
 
 Arguments of exponential, logarithmic and trigonometric functions must be dimensionless. For exponential decay $N=N_0e^{-\lambda t}$, the decay constant has dimensions $T^{-1}$. A logarithm of a physical length can be expressed as $\ln(x/x_0)$, where $x_0$ is a reference length and $x/x_0>0$.
 
 Angles in radians are dimensionless ratios of arc length to radius; the unit label radian remains useful for clarity.
 
-## Finding possible scaling laws
+### Finding possible scaling laws
 
 Suppose a pendulum period depends only on length $\ell$ and gravitational acceleration $g$, through $P=C\ell^a g^b$, with dimensionless $C$. Matching dimensions gives
 
@@ -44,7 +44,7 @@ a+b&=0, & -2b&=1.
 
 Thus $a=1/2$ and $b=-1/2$, so $P=C\sqrt{\ell/g}$. Dimensional analysis cannot determine $C$ or rule out dependence on a dimensionless amplitude. The small-amplitude ideal pendulum has $C=2\pi$; that value requires further physical analysis.
 
-## Unit conversions
+### Unit conversions
 
 Multiply by conversion factors equal to one, retaining units until they cancel. For instance,
 
@@ -52,7 +52,7 @@ $$
 72\,\mathrm{km/h}\,(1000\,\mathrm m/1\,\mathrm{km})(1\,\mathrm h/3600\,\mathrm s)=20\,\mathrm{m/s}.
 $$
 
-## Practice problems
+### Practice problems
 
 ::::{admonition} Worked problems
 :class: exercise practice

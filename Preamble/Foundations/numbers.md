@@ -1,11 +1,11 @@
 (foundations-numbers)=
-# Numbers and mathematical notation
+## Numbers and mathematical notation
 
 Real numbers describe positions on a number line, magnitudes, and the values of real-valued functions. Physics calculations also attach units to many of these numbers; the numerical value depends on the chosen unit.
 
 The distinction between exact and approximate numbers matters when an algebraic result is used in a physical calculation. An interval describes a set of admissible values, whereas an absolute-value inequality often expresses a tolerance around a reference value.
 
-## Number systems and intervals
+### Number systems and intervals
 
 The natural numbers are $\mathbb N=\{1,2,3,\ldots\}$ (here zero is excluded), the integers are $\mathbb Z=\{\ldots,-2,-1,0,1,2,\ldots\}$, and the rational numbers $\mathbb Q$ are quotients $p/q$ of integers with $q\ne 0$. Real numbers $\mathbb R$ include rational and irrational numbers such as $\sqrt{2}$ and $\pi$. A terminating or repeating decimal represents a rational number; we need not approximate an irrational number until a numerical result is required.
 
@@ -43,7 +43,7 @@ $$
 The overlap excludes 1 (not in $B$) and 3 (not in $A$); the union has both outer endpoints.
 :::
 
-## Absolute value and distance
+### Absolute value and distance
 
 Intervals describe sets of allowed values; absolute value instead measures how far a value lies from a reference point.
 
@@ -91,7 +91,7 @@ The reverse triangle inequality measures how much a magnitude can change when it
 A length $\ell$ lies within $0.03\,\mathrm{m}$ of $1.20\,\mathrm{m}$, including the endpoints. Express it as $|\ell-1.20\,\mathrm{m}|\le0.03\,\mathrm{m}$, or equivalently $1.17\,\mathrm{m}\le\ell\le1.23\,\mathrm{m}$.
 :::
 
-## Scientific notation and units
+### Scientific notation and units
 
 A nonzero real number can be expressed as $s\times10^n$ with integer $n$ and $1\le|s|<10$. The sign belongs to $s$. Operations follow exponent laws: multiply coefficients and add exponents, or divide coefficients and subtract exponents. To add quantities, first use a common power of ten.
 
@@ -110,7 +110,7 @@ The common length units cancel. The result is expressed with three significant f
 
 Keep exact fractions, radicals, and constants during symbolic calculations. Carry sufficient digits in intermediate numerical work; round at the end. A defined conversion such as $1\,\mathrm{km}=1000\,\mathrm{m}$ is exact, not a measurement with one significant figure. Never add quantities with incompatible dimensions.
 
-## Practice problems
+### Practice problems
 
 ::::{admonition} Worked problems
 :class: exercise practice

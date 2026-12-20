@@ -1,11 +1,11 @@
 (foundations-complex)=
-# Complex numbers and Euler form
+## Complex numbers and Euler form
 
 Complex numbers organize rotations, oscillations, AC circuit quantities and quantum amplitudes. They extend real arithmetic without abandoning its algebraic rules. The imaginary unit satisfies $i^2=-1$; electrical engineering often uses $j$ instead to avoid confusion with electric current.
 
 Cartesian form is convenient for addition, whereas polar form exposes magnitude and rotation. The argument is defined only up to whole revolutions for a nonzero complex number; zero has no defined argument. Choose a principal interval when a unique representative is needed.
 
-## Cartesian form and arithmetic
+### Cartesian form and arithmetic
 
 A complex number is $z=a+ib$ with real $a,b$. Its real and imaginary parts are $\operatorname{Re}z=a$ and $\operatorname{Im}z=b$. In the complex plane it is represented by the point $(a,b)$.
 
@@ -50,7 +50,7 @@ $$
 Multiplying this result by $1-2i$ recovers $3+4i$.
 :::
 
-## Polar form and argument
+### Polar form and argument
 
 :::{figure} ../../_static/figures/complex-polar.png
 :alt: Complex number with real and imaginary projections, modulus and argument.
@@ -71,7 +71,7 @@ $$
 Apply the [quadrant corrections](trig-quadrants) to the inverse tangent, including the axis cases. All arguments differ by integer multiples of $2\pi$. For the principal convention $-\pi<\operatorname{Arg}z\le\pi$, subtract $2\pi$ from a corrected direction greater than $\pi$. At $z=0$ the argument is undefined.
 
 (euler-form)=
-## Euler's formula
+### Euler's formula
 
 Polar form separates magnitude from direction. Euler notation expresses the same two projections using a single complex exponential.
 
@@ -88,7 +88,7 @@ $$
 For real $\phi$, $|e^{i\phi}|=1$. The angle is dimensionless and in radians.
 :::
 
-Here Euler form is introduced through its trigonometric representation. A later chapter on power series will justify the identity by separating even and odd powers in the exponential series. The [trigonometric identities](trigonometric-identities.md) already establish why this notation is useful:
+Here Euler form is introduced through its trigonometric representation. A later chapter on power series will justify the identity by separating even and odd powers in the exponential series. The {ref}`trigonometric identities <foundations-trig-identities>` already establish why this notation is useful:
 
 $$
 \begin{aligned}
@@ -117,7 +117,7 @@ $$
 
 The exponential notation is another route to the product-to-sum identities.
 
-## Products, powers and roots
+### Products, powers and roots
 
 :::{figure} ../../_static/figures/complex-rotation.png
 :alt: Multiplication by i rotates a complex number counterclockwise by a right angle.
@@ -157,7 +157,7 @@ Write $-1=e^{i\pi}$. Its square roots are $e^{i\pi/2}=i$ and $e^{i3\pi/2}=-i$. F
 :::
 
 (complex-phasors)=
-## Phasors and harmonic motion
+### Phasors and harmonic motion
 
 A real sinusoid with angular frequency $\omega$ can be represented by the real part of a rotating complex quantity,
 
@@ -167,7 +167,7 @@ $$
 
 The constant complex amplitude $C$ is called a phasor. With this positive-exponential convention, $q(t)=A\cos(\omega t+\phi)$. A negative-exponential convention is also common; keep signs consistent. The physical real quantity is the real part, not the complex exponential itself.
 
-At fixed frequency, addition becomes ordinary complex addition. The sum of complex representations is $(C_1+C_2)e^{i\omega t}$. Different frequencies cannot be combined into a single constant phasor; see [applications of trigonometry](trigonometric-applications.md) for beats.
+At fixed frequency, addition becomes ordinary complex addition. The sum of complex representations is $(C_1+C_2)e^{i\omega t}$. Different frequencies cannot be combined into a single constant phasor; see {ref}`applications of trigonometry <foundations-trig-applications>` for beats.
 
 :::{admonition} Example — Combine oscillations at one frequency
 :class: example
@@ -194,7 +194,7 @@ For unit magnitudes and phases $30^\circ$ and $60^\circ$, the product is $i$. If
 
 Complex notation is convenient for sinusoidal circuit and electromagnetic quantities. In quantum mechanics complex amplitudes are not generally replaced by their real parts: for amplitude $\psi$, the probability density is $|\psi|^2=\psi^*\psi$ when the wave function is appropriately normalized. Complex amplitudes and real phasor representations serve different purposes.
 
-## Practice problems
+### Practice problems
 
 ::::{admonition} Worked problems
 :class: exercise practice

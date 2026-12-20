@@ -1,11 +1,11 @@
 (foundations-exponentials)=
-# Exponential and logarithmic functions
+## Exponential and logarithmic functions
 
 An exponential function describes change by a constant factor over equal increments of its independent variable. A logarithm answers the inverse question: what exponent produces a specified value? They occur in radioactive decay, electric circuits, attenuation, atmospheric models, sound intensity, and statistical mechanics. This section collects their algebra; their derivatives and integrals are developed in the calculus chapters.
 
 An exponential model changes by a fixed factor over equal input increments, unlike a linear model which changes by a fixed amount. Logarithms undo this multiplicative behavior and allow an unknown exponent to be isolated. In physical models the exponent must be dimensionless.
 
-## Exponential functions
+### Exponential functions
 
 Unlike a polynomial, an exponential places the variable in the exponent. Equal increments of the input therefore produce equal multiplicative changes in the output.
 
@@ -15,7 +15,7 @@ Unlike a polynomial, an exponential places the variable in the exponent. Equal i
 For a real base $b>0$, $b\ne1$, the function $f(x)=b^x$ has domain $\mathbb R$ and range $(0,\infty)$. All such functions pass through $(0,1)$. They increase when $b>1$ and decrease when $0<b<1$. Their horizontal asymptote is $y=0$.
 :::
 
-Real powers of positive bases extend the rational powers discussed in [algebraic methods](algebra.md). In particular,
+Real powers of positive bases extend the rational powers discussed in {ref}`algebraic methods <foundations-algebra>`. In particular,
 
 $$
 \begin{aligned}
@@ -37,7 +37,7 @@ Growth and decay (left); the natural exponential and its inverse (right). The ex
 :::
 
 (exponential-log-rules)=
-## Logarithms and their laws
+### Logarithms and their laws
 
 To recover the exponent from a known exponential value, use the inverse operation: the logarithm.
 
@@ -95,7 +95,7 @@ $$
 on $x>-3$, $x\ne1$. The absolute value retains valid inputs below $1$.
 :::
 
-## Solving equations and inequalities
+### Solving equations and inequalities
 
 An exponential equation with the same base on both sides can be solved by equating exponents, since $b^x$ is one-to-one. Otherwise, isolate the positive exponential and take logarithms. For a logarithmic equation, check the domain before and after solving.
 
@@ -126,7 +126,7 @@ Factoring gives $x=3$ or $x=-4$; only $x=3$ is in the original domain.
 
 For inequalities, the order is preserved when a function is increasing and reversed when it is decreasing. Thus $e^x>5$ means $x>\ln5$, but $(1/2)^x>1/8=(1/2)^3$ means $x<3$. Multiplying or dividing by a negative logarithm likewise reverses an inequality.
 
-## Exponential models in physics
+### Exponential models in physics
 
 A quantity $Q(t)=Q_0e^{kt}$ with $Q_0>0$ has constant ratio
 
@@ -179,7 +179,7 @@ $$
 An increase in intensity by a factor of $100$ is $20\,\mathrm{dB}$. Doubling intensity gives approximately $3.01\,\mathrm{dB}$. An amplitude ratio enters with a factor of $20$ rather than $10$ only when the relevant intensity is proportional to the square of that amplitude with the same proportionality constant.
 :::
 
-## Practice problems
+### Practice problems
 
 ::::{admonition} Worked problems
 :class: exercise practice

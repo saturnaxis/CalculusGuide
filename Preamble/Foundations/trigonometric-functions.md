@@ -1,11 +1,11 @@
 (foundations-trig)=
-# Trigonometric functions
+## Trigonometric functions
 
-Trigonometric functions describe directions, projections, rotations, and periodic phenomena. Although their names originate in triangle geometry, their most useful definitions for calculus are based on the unit circle. The companion [trigonometric identities](trigonometric-identities.md) page collects formulas for direct lookup, and [applications of trigonometry](trigonometric-applications.md) develops their use in physics.
+Trigonometric functions describe directions, projections, rotations, and periodic phenomena. Although their names originate in triangle geometry, their most useful definitions for calculus are based on the unit circle. The companion {ref}`trigonometric identities <foundations-trig-identities>` page collects formulas for direct lookup, and {ref}`applications of trigonometry <foundations-trig-applications>` develops their use in physics.
 
 Trigonometric functions describe signed projections and repeat as the angle advances through complete revolutions. Inverse trigonometric functions return a principal angle rather than every possible angle; solving a trigonometric equation requires considering the full requested interval.
 
-## Angles and radians
+### Angles and radians
 
 An angle in standard position has its vertex at the origin and its initial ray along the positive horizontal axis. Counterclockwise rotation is positive. One revolution is $360^\circ=2\pi\,\mathrm{rad}$. An angle expressed in radians is the ratio of signed arc length to radius,
 
@@ -38,7 +38,7 @@ This is arc length, not the straight-line displacement between the initial and f
 :::
 
 (trig-unit-circle)=
-## Unit circle and the six functions
+### Unit circle and the six functions
 
 On the unit circle $x^2+y^2=1$, the terminal ray of angle $\theta$ meets the circle at
 
@@ -87,7 +87,7 @@ For a static reference, see the special-angle table below. The interactive sampl
 :::::
 
 (trig-special-angles)=
-### Special angles
+#### Special angles
 
 The exact values for $0$, $\pi/6$, $\pi/4$, $\pi/3$, and $\pi/2$ come from right triangles with side ratios $1:\sqrt3:2$ and $1:1:\sqrt2$, together with the axis intercepts.
 
@@ -113,7 +113,7 @@ $$
 $$
 :::
 
-## Domains, ranges, and periods
+### Domains, ranges, and periods
 
 Watch what happens as the radius approaches the vertical axis. The height stays finite while the horizontal coordinate tends toward zero. Their quotient grows in magnitude. This is why the tangent graph has a vertical asymptote where the cosine curve crosses zero.
 
@@ -141,7 +141,7 @@ The six functions over two revolutions centered at zero. Dashed vertical guides 
 :::
 
 (trig-sinusoids)=
-## Sinusoidal functions
+### Sinusoidal functions
 
 Think of the shadow of a point moving uniformly around a wheel. Its horizontal position repeats once per revolution. The axle determines the center of the motion, the radius sets the excursion, and the starting direction fixes the phase. This gives a model for many oscillations,
 
@@ -204,7 +204,7 @@ $$
 :::
 
 (trig-inverse)=
-## Inverse trigonometric functions
+### Inverse trigonometric functions
 
 Periodic functions are not one-to-one on their full domains, so a principal interval must be chosen before defining an inverse. The usual branches are:
 
@@ -253,7 +253,7 @@ For example, $(-1,1)$ has slope $-1$. The inverse tangent gives $-\pi/4$, but ad
 Opposite rays have the same slope but directions differing by $\pi$.
 :::
 
-## Solving trigonometric equations
+### Solving trigonometric equations
 
 First isolate a trigonometric function, then find all points having the required projection or ratio. For integer $n$, the following describe all real solutions when the specified inverse exists:
 
@@ -275,7 +275,7 @@ Some families coincide at endpoints. Restrict to the requested interval and remo
 Find the times $0\le t<2\,\mathrm s$ at which $\cos[(2\pi\,\mathrm{s^{-1}})t+\pi/2]=0$. The argument is $\pi/2+n\pi$, hence $(2\pi\,\mathrm{s^{-1}})t=n\pi$ and $t=n(0.50\,\mathrm s)$. The requested times are $0$, $0.50$, $1.00$, and $1.50\,\mathrm s$.
 :::
 
-## Practice problems
+### Practice problems
 
 ::::{admonition} Worked problems
 :class: exercise practice

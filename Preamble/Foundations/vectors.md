@@ -1,11 +1,11 @@
 (foundations-vectors)=
-# Vector algebra
+## Vector algebra
 
 A scalar is a number with appropriate units. A vector has magnitude and direction. Displacement, velocity, force, electric field and momentum are examples. Here we work in a right-handed orthonormal Cartesian system; vector calculus comes later.
 
 Vector components depend on the chosen axes, but the geometric vector does not. Dot products measure signed alignment, while cross products encode an oriented perpendicular direction. These distinctions determine whether a physical calculation produces a scalar or a vector.
 
-## Components and magnitude
+### Components and magnitude
 
 :::{figure} ../../_static/figures/vector-components.png
 :alt: Vector and its two Cartesian components.
@@ -38,9 +38,9 @@ A&=\sqrt{A_x^2+A_y^2},& \alpha_0&=\tan^{-1}\left(A_y/A_x\right)\quad\text{(befor
 \end{aligned}
 $$
 
-For a nonzero planar vector, apply the [quadrant corrections](trig-quadrants), including the axis cases; see [coordinate systems](coordinate-systems.md) and [applications of trigonometry](trigonometric-applications.md).
+For a nonzero planar vector, apply the [quadrant corrections](trig-quadrants), including the axis cases; see {ref}`coordinate systems <foundations-coordinates>` and {ref}`applications of trigonometry <foundations-trig-applications>`.
 
-## Addition and scaling
+### Addition and scaling
 
 Once vectors share a basis, addition and scalar multiplication can be performed independently along each axis.
 
@@ -74,7 +74,7 @@ For example, $\mathbf A=(3,1)$ and $\mathbf B=(-1,2)$ give $\mathbf A+\mathbf B=
 ::::
 
 (vector-dot)=
-## Dot product and projections
+### Dot product and projections
 
 :::{figure} ../../_static/figures/vector-projection.png
 :alt: Projection of A onto B with a perpendicular dropped to B.
@@ -122,7 +122,7 @@ The negative component contribution reduces the work; work is a scalar. A variab
 :::
 
 (vector-cross)=
-## Cross product
+### Cross product
 
 :::{figure} ../../_static/figures/vector-cross-product.png
 :alt: Two perpendicular vectors in the horizontal plane and their cross product pointing upward.
@@ -183,7 +183,7 @@ $$
 The torque points along positive $z$. The component of $\mathbf r$ parallel to the force contributes no torque. Although torque has the same dimensions as energy, torque is an axial vector, not energy.
 :::
 
-## Three-vector products
+### Three-vector products
 
 The scalar triple product $\mathbf A\cdot(\mathbf B\times\mathbf C)$ is the signed volume of the parallelepiped spanned by the vectors. Its absolute value is ordinary volume. Cyclic permutations preserve sign; interchanging two vectors reverses it. A zero value means the vectors are linearly dependent.
 
@@ -197,7 +197,7 @@ $$
 
 This follows by substituting the component formula twice and collecting terms. The order of the vectors matters.
 
-## Practice problems
+### Practice problems
 
 ::::{admonition} Worked problems
 :class: exercise practice

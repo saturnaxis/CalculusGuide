@@ -1,5 +1,5 @@
 (foundations-trig-identities)=
-# Trigonometric identities
+## Trigonometric identities
 
 These formulas are collected here for quick reference. They are used throughout calculus and physics, especially when rewriting integrands, resolving components, comparing phases, and simplifying products of oscillating quantities. An identity holds for every input in its common domain, unlike an equation whose solutions must be found.
 
@@ -8,7 +8,7 @@ Use radians unless stated otherwise. Angles $A$, $B$, and $\theta$ denote real n
 An identity is an equality valid throughout its common domain, unlike an equation that holds only for selected inputs. When rewriting an expression using an identity, retain any original denominator restrictions even if the simplified expression is defined more widely.
 
 (trig-id-reciprocal)=
-## Reciprocal and quotient identities
+### Reciprocal and quotient identities
 
 When a fraction contains several trigonometric functions, writing everything in terms of sine and cosine often exposes a common factor. Check the denominators before cancelling.
 
@@ -29,7 +29,7 @@ $$
 Reciprocal forms are valid where both functions are defined and the reciprocal denominator is nonzero. In particular, $\cot\theta=1/\tan\theta$ does not cover the angles where $\tan\theta$ is undefined but $\cot\theta=0$ (e.g., $\theta=\pi/2$).
 
 (trig-id-pythagorean)=
-## Pythagorean identities
+### Pythagorean identities
 
 The horizontal and vertical projections of a unit radius form the legs of a right triangle. Their squared lengths add to one. This geometric fact lets you eliminate one of two squared functions without choosing a sign.
 
@@ -54,9 +54,9 @@ $$
 Taking a square root gives a magnitude: for example, $\sqrt{1-\cos^2\theta}=|\sin\theta|$. It is not necessarily $\sin\theta$.
 
 (trig-id-symmetry)=
-## Parity, periodicity, and reflection
+### Parity, periodicity, and reflection
 
-### Negative angles (even/odd)
+#### Negative angles (even/odd)
 
 Reversing the angle reflects the point across the horizontal axis. The horizontal coordinate stays fixed and the vertical coordinate changes sign.
 
@@ -77,7 +77,7 @@ $$
 
 Cosine and secant are even. The other four are odd.
 
-### Periodicity
+#### Periodicity
 
 A full turn restores both coordinates. A half turn changes both signs and therefore preserves their ratio. This shorter repetition matters when counting all solutions of a tangent equation.
 
@@ -89,7 +89,7 @@ $$
 \end{aligned}
 $$
 
-### Supplementary angles and half-turns
+#### Supplementary angles and half-turns
 
 The angles $\theta$ and $\pi-\theta$ share a height. By contrast, adding $\pi$ sends the point through the center to the opposite end of a diameter.
 
@@ -111,7 +111,7 @@ $$
 For tangent and cotangent, the half-turn is already a period.
 
 (trig-id-cofunction)=
-## Cofunction and quarter-turn identities
+### Cofunction and quarter-turn identities
 
 In a right triangle the side opposite one acute angle is adjacent to the other. Changing which acute angle you use interchanges the two legs in the ratios.
 
@@ -145,7 +145,7 @@ $$
 $$
 
 (trig-id-addition)=
-## Angle sums and differences
+### Angle sums and differences
 
 A rotation through $A+B$ can be performed in two steps. Each step mixes the two coordinate projections, which explains why the sine of a sum contains both sines and cosines.
 
@@ -178,7 +178,7 @@ Similarly, $\cos75^\circ=(\sqrt6-\sqrt2)/4$. No decimal approximations are requi
 :::
 
 (trig-id-double)=
-## Double-angle identities
+### Double-angle identities
 
 Set the two angles equal in the addition formulas. Choose the form of $\cos 2\theta$ that uses the quantity you know. For example, knowing only sine is enough to evaluate $1-2\sin^2\theta$.
 
@@ -199,7 +199,7 @@ $$
 The tangent and cotangent formulas above inherit the restrictions of the corresponding sum identities.
 
 (trig-id-power)=
-## Power reduction
+### Power reduction
 
 Squaring a sinusoidal current produces a nonzero average even when the current averages to zero. These identities separate the constant contribution from the oscillation at twice the frequency.
 
@@ -233,7 +233,7 @@ $$
 Power reduction separates a squared sinusoid into a constant and an oscillating part. This is the basis for simplifying mean-square quantities in AC circuits and waves, and for integrating even trigonometric powers later in the book.
 
 (trig-id-half)=
-## Half-angle identities
+### Half-angle identities
 
 To recover an unsquared function, first locate the half-angle on the circle. The quadrant of $\theta/2$ determines the sign of the square root.
 
@@ -267,7 +267,7 @@ The positive square root would give the wrong sign.
 :::
 
 (trig-id-products)=
-## Product-to-sum identities
+### Product-to-sum identities
 
 Multiplying two oscillations introduces a slow difference term and a faster sum term. In an average over many cycles, the slow term can survive long after the fast term has largely cancelled.
 
@@ -283,7 +283,7 @@ $$
 Divide by $2$ to express the corresponding product. These forms are especially useful in oscillatory integrals, interference, signal mixing, and orthogonality calculations.
 
 (trig-id-sums)=
-## Sum-to-product identities
+### Sum-to-product identities
 
 For two waves of nearly equal frequency, the half-sum follows the rapid oscillation while the half-difference controls its envelope. Factoring the sum makes both rates visible.
 
@@ -299,7 +299,7 @@ $$
 For example, a sum of two equal-amplitude oscillations with nearby frequencies becomes a rapidly varying sinusoid multiplied by a slowly varying envelope. See {ref}`trig-beats` for the physical interpretation.
 
 (trig-id-harmonics)=
-## Triple angles and cubic powers
+### Triple angles and cubic powers
 
 A cubic response to a single sinusoid contains a contribution at three times the original frequency. Solve the triple-angle identity for the cubic power to separate these contributions.
 
@@ -319,7 +319,7 @@ $$
 The tangent form requires $\tan\theta$ to exist and its denominator to be nonzero. These identities illustrate how a nonlinear dependence on a sinusoid can generate higher harmonics.
 
 (trig-id-tangent-half)=
-## Tangent half-angle substitution
+### Tangent half-angle substitution
 
 A useful change of variable replaces sine and cosine by fractions of one variable. This allows ordinary algebraic operations such as factoring a polynomial denominator.
 
@@ -342,9 +342,9 @@ The first two formulas follow by substituting $\sin(\theta/2)=u\cos(\theta/2)$ i
 Euler form provides another derivation of angle-addition and product-to-sum identities; see {ref}`euler-form`.
 
 (trig-id-derivations)=
-## Selected derivations
+### Selected derivations
 
-### The angle-difference identity
+#### The angle-difference identity
 
 Two points on the unit circle corresponding to angles $A$ and $B$ have squared separation
 
@@ -373,7 +373,7 @@ $$
 
 Taking the ratio of sine and cosine, then dividing numerator and denominator by $\cos A\cos B$, gives tangent addition when the divisions are allowed.
 
-### Double-angle, power reduction, and half-angle
+#### Double-angle, power reduction, and half-angle
 
 Set $A=B=\theta$ in the sum formulas. The cosine double-angle identity is $\cos2\theta=\cos^2\theta-\sin^2\theta$. Using $\sin^2\theta+\cos^2\theta=1$ gives $\cos2\theta=2\cos^2\theta-1=1-2\sin^2\theta$. Solving for the squared functions gives power reduction. Replacing $\theta$ by $\theta/2$ and taking signed square roots gives the half-angle formulas.
 
@@ -389,7 +389,7 @@ $$
 \end{aligned}
 $$
 
-### Product-to-sum and its inverse
+#### Product-to-sum and its inverse
 
 Add and subtract cosine addition and subtraction:
 
@@ -407,7 +407,7 @@ $$
 =2\cos\frac{A+B}{2}\cos\frac{A-B}{2}.
 $$
 
-### Choosing an identity
+#### Choosing an identity
 
 In an algebraic problem, the appropriate family depends on the desired form. If the expression contains both $\tan$ and $\sec$, the Pythagorean identity may eliminate one. Even powers often benefit from power reduction. A product of waves of different frequencies generally benefits from product-to-sum, while adding nearby frequencies calls for sum-to-product. Use the angle-addition forms to resolve a shifted angle.
 
@@ -437,7 +437,7 @@ If $C=D$, the oscillating term disappears and $E=C$ for all angles. This reveals
 :::
 
 (trig-id-practice)=
-## Practice problems
+### Practice problems
 
 ::::{admonition} Worked problems
 :class: exercise practice

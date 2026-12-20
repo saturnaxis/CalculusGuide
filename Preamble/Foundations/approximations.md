@@ -1,11 +1,11 @@
 (foundations-approximations)=
-# Approximations and limiting behavior
+## Approximations and limiting behavior
 
 An approximation replaces an expression by a simpler one within a specified regime. The symbol $\approx$ indicates approximate equality rather than an exact identity. A useful approximation states its assumptions and provides a way to assess its error.
 
 An approximation is useful only relative to a required accuracy and a specified regime. A small absolute error can still be a large relative error near zero. Whenever possible, compare the neglected terms with the retained terms before using an approximation.
 
-## Absolute and relative error
+### Absolute and relative error
 
 For an exact nonzero value $q$ and an approximation $q_a$,
 
@@ -15,7 +15,7 @@ E_{\rm abs}&=|q_a-q|, & E_{\rm rel}&=\frac{|q_a-q|}{|q|}.
 
 Relative error is dimensionless; multiplying by 100 gives percent error. At $q=0$ use absolute error instead.
 
-## Small dimensionless parameters
+### Small dimensionless parameters
 
 If $|\epsilon|\ll1$, terms proportional to $\epsilon^2$ are much smaller than terms proportional to $\epsilon$. The following approximations follow from exact algebraic identities:
 
@@ -33,7 +33,7 @@ The reciprocal requires $\epsilon\ne-1$, and the real square root requires $\eps
 A square's side increases by $2\%$. Its area factor is exactly $(1.02)^2=1.0404$. Neglecting the quadratic term gives $1.04$, or an approximate area increase of $4\%$ rather than the exact $4.04\%$.
 :::
 
-## Small-angle approximations
+### Small-angle approximations
 
 For angles in radians with $|\theta|\ll1$, the unit-circle geometry gives $\sin\theta\approx\theta$ and $\tan\theta\approx\theta$. For positive angles less than $\pi/2$, the geometric inequality $\sin\theta\le\theta\le\tan\theta$ bounds the arc length between the corresponding projections and tangent length. Odd symmetry extends the approximation to negative angles.
 
@@ -63,7 +63,7 @@ A ray makes an angle of $0.05\,\mathrm{rad}$ with an axis. At an axial distance 
 The difference between $\sin\theta$ and $\theta$ grows away from zero.
 :::
 
-## Dominant terms and limiting regimes
+### Dominant terms and limiting regimes
 
 When $|x|\gg a>0$, the ratio $a/|x|$ is small. For example,
 
@@ -73,7 +73,7 @@ $$
 
 Factoring the dominant scale exposes the small dimensionless parameter. Retain the absolute value because the square root is nonnegative. Near $x=0$ this approximation fails. Limits and systematic series approximations will be developed in later chapters.
 
-## Practice problems
+### Practice problems
 
 ::::{admonition} Worked problems
 :class: exercise practice

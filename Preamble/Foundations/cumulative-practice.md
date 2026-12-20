@@ -1,11 +1,11 @@
 (foundations-cumulative)=
-# Cumulative practice
+## Cumulative practice
 
 These problems combine algebra, geometry, physical modeling and approximation. Identify the relevant assumptions and mathematical domain before calculating; check units and signs afterward.
 
 Choose the mathematical representation before substituting numbers. For multi-step problems, carry exact expressions through intermediate steps and round only the final result. Compare the result with the expected direction, scale and physical units.
 
-## Practice problems
+### Practice problems
 
 ::::{admonition} Worked problems
 :class: exercise practice

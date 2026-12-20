@@ -1,11 +1,11 @@
 (foundations-equations)=
-# Equations and inequalities
+## Equations and inequalities
 
 To solve an equation is to find all values for which the two sides agree, within the original domain. Equivalent operations preserve the solution set. Squaring both sides or multiplying by an expression that can vanish may produce extra candidate solutions; division by such an expression may lose solutions.
 
 Solving an equation means finding every admissible input that makes both sides equal. Reversible operations preserve the solution set; squaring or multiplying by a potentially zero expression may not. Substitution into the original equation is therefore an important final check.
 
-## Linear and quadratic equations
+### Linear and quadratic equations
 
 For $ax+b=c$ with $a\ne0$, $x=(c-b)/a$. If $a=0$, the equation has every real number as a solution if $b=c$, and none otherwise.
 
@@ -53,7 +53,7 @@ $$
 The minus sign gives a negative time, before the initial instant; the plus sign is the physical solution. Using $y_0=5.0\,\mathrm m$, $v_0=3.0\,\mathrm{m\,s^{-1}}$, $g=9.8\,\mathrm{m\,s^{-2}}$ gives $t\approx1.36\,\mathrm s$ before rounding.
 :::
 
-## Rational and radical equations
+### Rational and radical equations
 
 For a rational equation, find the excluded denominator zeros first. Multiply by a common denominator on that restricted domain, solve, and check against the original equation.
 
@@ -71,7 +71,7 @@ For radical equations, isolate the radical, identify sign restrictions, and squa
 Solve $\sqrt{x+6}=x$. The right-hand side must satisfy $x\ge0$. Squaring gives $x^2-x-6=0$, so $x=3$ or $x=-2$. Only $3$ satisfies the original equation: $\sqrt9=3$.
 :::
 
-## Inequalities and signs
+### Inequalities and signs
 
 Adding the same real number to both sides of an inequality preserves its direction. Multiplication or division by a positive number preserves direction; by a negative number it reverses direction. With an unknown sign, distinguish cases instead of multiplying blindly.
 
@@ -98,7 +98,7 @@ The solution is $(-\infty,-1)\cup[2,\infty)$.
 The highlighted intervals satisfy the inequality. The denominator zero is excluded even though equality is allowed at the numerator zero.
 :::
 
-## Simultaneous equations
+### Simultaneous equations
 
 Two linear equations in two unknowns represent two lines. When the lines cross at a unique point, elimination or substitution gives the solution. Parallel distinct lines give no solution; identical lines give infinitely many. For a general system, define the determinant $\Delta=ad-bc$. When $\Delta\ne0$, the equations and their unique solution can be read side by side:
 
@@ -131,7 +131,7 @@ $$
 For $F=12\,\mathrm N$, $m_1=2\,\mathrm{kg}$ and $m_2=4\,\mathrm{kg}$, the results are $a=2\,\mathrm{m\,s^{-2}}$ and $T=8\,\mathrm N$. Substitute into both original equations to check.
 :::
 
-## Practice problems
+### Practice problems
 
 ::::{admonition} Worked problems
 :class: exercise practice

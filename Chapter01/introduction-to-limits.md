@@ -3,7 +3,7 @@
 
 A function describes a relationship between quantities, but its value at a particular input does not always describe its behavior nearby. A limit captures that nearby behavior. This distinction is essential when a mathematical expression becomes undefined at a point or when a physical measurement is considered over progressively shorter intervals.
 
-Review [functions and their graphs](../Preamble/Foundations/functions.md) for the language of domains, graphs, and piecewise rules.
+Review {ref}`functions and their graphs <foundations-functions>` for the language of domains, graphs, and piecewise rules.
 
 (limits-finite-change)=
 ### From finite changes to limiting behavior

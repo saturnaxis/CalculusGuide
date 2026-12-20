@@ -1,11 +1,11 @@
 (foundations-coordinates)=
-# Coordinate systems
+## Coordinate systems
 
-The same point can be described by different numbers depending on the choice of coordinate system. Cartesian coordinates are convenient for rectangular geometry; polar, cylindrical, and spherical coordinates are often simpler when a system has rotational symmetry. A change of coordinates changes the description, not the physical point. The [analytic geometry](analytic-geometry.md) section develops distances and curves in the plane; here we extend these descriptions to space.
+The same point can be described by different numbers depending on the choice of coordinate system. Cartesian coordinates are convenient for rectangular geometry; polar, cylindrical, and spherical coordinates are often simpler when a system has rotational symmetry. A change of coordinates changes the description, not the physical point. The {ref}`analytic geometry <foundations-geometry>` section develops distances and curves in the plane; here we extend these descriptions to space.
 
 Coordinate systems label the same physical point in different ways. Choose a system that matches the symmetry of the problem, and distinguish a coordinate value from a physical distance. Angular coordinates may be nonunique or undefined on an axis.
 
-## Cartesian coordinates
+### Cartesian coordinates
 
 In a right-handed Cartesian system, a point has coordinates $(x,y,z)$ along three mutually perpendicular axes. The distance from the origin is $r=\sqrt{x^2+y^2+z^2}$. For two points $P_1=(x_1,y_1,z_1)$ and $P_2=(x_2,y_2,z_2)$, the separation is
 
@@ -22,7 +22,7 @@ Two detectors are at $(1,-2,3)\,\mathrm m$ and $(4,2,3)\,\mathrm m$. Their coord
 :::
 
 (coordinates-polar)=
-## Plane polar coordinates
+### Plane polar coordinates
 
 :::{figure} ../../_static/figures/polar-coordinates.png
 :alt: Planar radius and azimuth with Cartesian projections.
@@ -58,7 +58,7 @@ $$
 $$
 :::
 
-## Cylindrical coordinates
+### Cylindrical coordinates
 
 Cylindrical coordinates extend plane polar coordinates by adding the unchanged vertical coordinate. The ordered triple is $(\rho,\phi,z)$. The horizontal conversion is the same as for plane polar coordinates:
 
@@ -75,7 +75,7 @@ A wire lies along the $z$-axis. At $(3,4,12)\,\mathrm{cm}$, the perpendicular di
 :::
 
 (coordinates-spherical)=
-## Spherical coordinates
+### Spherical coordinates
 
 :::{figure} ../../_static/figures/spatial-coordinates.png
 :alt: Three spatial coordinate descriptions of the same point, with polar angle measured from positive z.
@@ -110,7 +110,7 @@ A sphere centered at the origin is $r=a$. A cone about the positive $z$-axis has
 Take $r=6\,\mathrm m$, $\theta=\pi/3$ and $\phi=\pi/2$. Then $x=0$, $y=3\sqrt3\,\mathrm m$, and $z=3\,\mathrm m$. The squared components give $0+27+9=36\,\mathrm{m^2}$, recovering the original radius.
 :::
 
-## Choosing coordinates
+### Choosing coordinates
 
 The same geometric surface may have very different equations in different coordinate systems. Choose the coordinates that make its symmetry explicit.
 
@@ -123,7 +123,7 @@ The same geometric surface may have very different equations in different coordi
 
 Coordinates are not interchangeable components of a vector. A change in azimuth is an angular change, not a distance. At fixed planar radius the arc length swept through $\Delta\phi$ radians is $\rho|\Delta\phi|$. At fixed spherical radius and polar angle the horizontal circle has radius $r\sin\theta$. Line, area and volume elements will be developed in the spatial and multiple-integration chapters.
 
-## Practice problems
+### Practice problems
 
 ::::{admonition} Worked problems
 :class: exercise practice

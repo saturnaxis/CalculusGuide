@@ -1,12 +1,12 @@
 (foundations-trig-applications)=
-# Applications of trigonometry
+## Applications of trigonometry
 
-A large fraction of the trigonometry used in physics can be reduced to geometry, sums of angles, and combinations of sinusoids. This section applies the [trigonometric functions](trigonometric-functions.md) and [identity reference](trigonometric-identities.md) to several recurring calculations. These are algebraic and geometric previews; the dynamical models that produce them are developed in physics and the later calculus chapters.
+A large fraction of the trigonometry used in physics can be reduced to geometry, sums of angles, and combinations of sinusoids. This section applies the {ref}`trigonometric functions <foundations-trig>` and {ref}`identity reference <foundations-trig-identities>` to several recurring calculations. These are algebraic and geometric previews; the dynamical models that produce them are developed in physics and the later calculus chapters.
 
 The same trigonometric relationships describe geometric projections and periodic physical signals. Establish the angle convention first: a bearing, a Cartesian direction and a phase shift need not be measured from the same reference axis.
 
 (trig-components)=
-## Components and directions
+### Components and directions
 
 Before choosing a sine or a cosine, sketch the reference axis from which the angle is measured. The component along that axis is the adjacent projection. A bearing measured from north therefore puts cosine on the north component.
 
@@ -42,7 +42,7 @@ The negative horizontal component is consistent with quadrant II. Conversely, a 
 
 Full vector addition and products will be developed in the Foundations section on vectors and later in spatial geometry.
 
-## Non-right triangles
+### Non-right triangles
 
 Drop a perpendicular from a vertex to the line containing the opposite side. This construction recovers right triangles even when the foot of the perpendicular falls outside the original triangle.
 
@@ -94,7 +94,7 @@ If the two paths were perpendicular, the cross term would vanish and the formula
 :::
 
 (trig-rotation)=
-## Rotating a direction or the coordinate axes
+### Rotating a direction or the coordinate axes
 
 Turn a sheet of graph paper under a stationary pencil. The pencil seems to turn clockwise relative to the grid as the paper turns counterclockwise. This reversal distinguishes a change of coordinates from a rotation of the point.
 
@@ -129,7 +129,7 @@ $$
 This is the origin of the familiar $mg\sin\alpha$ and $mg\cos\alpha$ magnitudes. The signs describe the chosen coordinate system.
 :::
 
-## Projectile range and double angles
+### Projectile range and double angles
 
 A steeper launch buys time in the air at the cost of horizontal speed. The range depends on their product. To see how the two effects balance, use the vertical motion to determine the flight time first.
 
@@ -165,7 +165,7 @@ Using $g=9.81\,\mathrm{m\,s^{-2}}$, the range is about $29\,\mathrm m$. The corr
 :::
 
 (trig-phase)=
-## Phase and combining sinusoids
+### Phase and combining sinusoids
 
 Two oscillations at the same frequency keep a fixed phase difference. Represent each by an arrow of length equal to its amplitude. As the arrows turn together, the projection of their sum gives the combined signal.
 
@@ -230,7 +230,7 @@ $$
 For $A>0$, the resultant amplitude is $2A|\cos(\Delta\phi/2)|$. When $\Delta\phi=2n\pi$, the waves add constructively; when $\Delta\phi=(2n+1)\pi$, they cancel entirely in this ideal equal-amplitude case. A negative prefactor is equivalent to a positive amplitude with an additional phase of $\pi$.
 
 (trig-beats)=
-## Beats and sum-to-product
+### Beats and sum-to-product
 
 When the frequencies differ slightly, the relative phase drifts. Starting together, the two tones reinforce each other, then cancel as one gains half a cycle, then reinforce again when it gains a full cycle.
 
@@ -271,7 +271,7 @@ Adjust the two component frequencies. The resultant remains between the upper an
 For $f_1=4\,\mathrm{Hz}$ and $f_2=5\,\mathrm{Hz}$ the mean carrier frequency is $4.5\,\mathrm{Hz}$ and the envelope peaks repeat each second.
 ::::
 
-## Mean-square sinusoidal quantities
+### Mean-square sinusoidal quantities
 
 A resistor heats whether the current flows one way or the other. Since the instantaneous power is $I^2R$, averaging the current before squaring would miss this heating. Square first and average over the cycle.
 
@@ -308,7 +308,7 @@ The voltage's signed average is zero, but its RMS value is $10/\sqrt2\,\mathrm V
 :::
 
 (trig-small-angle)=
-## Small-angle approximations
+### Small-angle approximations
 
 On a unit circle, the arc length is the angle in radians. Near the horizontal axis, a short arc is nearly vertical, so its length is close to the magnitude of its vertical projection. The agreement deteriorates as the arc bends farther away from the vertical.
 
@@ -343,7 +343,7 @@ A ray tilted through $5^\circ=\pi/36\,\mathrm{rad}$ travels to a screen at horiz
 Using $5$ instead of $\pi/36$ in $L\theta$ would be a unit-conversion error, not a small-angle approximation.
 :::
 
-## Practice problems
+### Practice problems
 
 ::::{admonition} Worked problems
 :class: exercise practice

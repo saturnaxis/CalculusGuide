@@ -1,11 +1,11 @@
 (foundations-sums)=
-# Finite sums and products
+## Finite sums and products
 
 Calculus often begins with a finite approximation and then considers a limit. Summation notation expresses these approximations compactly, and describes discrete physical systems such as collections of masses, forces or detector samples.
 
 The index of a finite sum is a placeholder, not an additional physical variable. Reindexing preserves the result only if the summand and bounds are changed together. Finite sums of contributions provide the starting point for integral approximations.
 
-## Sigma notation
+### Sigma notation
 
 Sigma notation identifies the repeated operation, the term to be added, and the range of indices over which the addition takes place.
 
@@ -27,7 +27,7 @@ $$
 $$
 :::
 
-## Linearity, shifting and splitting indices
+### Linearity, shifting and splitting indices
 
 For constants $c,d$ independent of the index,
 
@@ -63,7 +63,7 @@ $$
 =\sum_{k=1}^n\sum_{j=k}^{n}a_{jk}.
 $$
 
-## Common finite sums
+### Common finite sums
 
 Choose a closed-form sum when the summand matches a known power or arithmetic progression; this avoids evaluating each term separately.
 
@@ -92,7 +92,7 @@ $$
 Pairing the order $1+2+\cdots+n$ with its reverse gives $2S=n(n+1)$. To obtain the square sum, telescope $(k+1)^3-k^3=3k^2+3k+1$ for $k=0,\ldots,n$: the left side equals $(n+1)^3$. Insert the linear sum and solve for $\sum k^2$. Similarly, telescoping $(k+1)^4-k^4$ yields the cube sum after substituting the preceding formulas.
 
 (finite-geometric)=
-## Geometric sums
+### Geometric sums
 
 A geometric progression changes by a fixed multiplicative factor rather than a fixed additive difference.
 
@@ -127,7 +127,7 @@ $$
 There are five contributions, including the initial one.
 :::
 
-## Telescoping sums
+### Telescoping sums
 
 Terms with opposite signs cancel:
 
@@ -152,7 +152,7 @@ The two fractions combine to give the original summand. The same cancellation ap
 For three terms, only the first and last reciprocals survive.
 :::
 
-## Product notation and factorials
+### Product notation and factorials
 
 Product notation plays the same role for repeated multiplication that sigma notation plays for repeated addition.
 
@@ -197,7 +197,7 @@ $$
 For $x=0.01$, the first two terms give $1.04$, while the exact expression is $1.04060401$. Later, series and approximation methods will quantify when dropping higher powers is justified.
 :::
 
-## Discrete physical models
+### Discrete physical models
 
 For discrete particles of masses $m_k$ and position vectors $\mathbf r_k$, their total mass and center of mass are
 
@@ -212,7 +212,7 @@ For force readings $F_k$ sampled over $n$ equal displacement steps $\Delta x$, a
 
 A sequence is an ordered list of terms $a_1,a_2,\ldots$ indexed by positive integers. A finite partial sum $S_n=\sum_{k=1}^n a_k$ is itself a sequence indexed by $n$. For example, $a_k=2k$ gives $S_n=n(n+1)$. Whether an infinite sequence or its partial sums approach a finite value is a question for the later chapter on sequences and series.
 
-## Practice problems
+### Practice problems
 
 ::::{admonition} Worked problems
 :class: exercise practice

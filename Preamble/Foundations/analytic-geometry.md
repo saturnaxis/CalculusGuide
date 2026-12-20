@@ -1,11 +1,11 @@
 (foundations-geometry)=
-# Analytic geometry
+## Analytic geometry
 
 Analytic geometry describes geometric figures by equations in a coordinate system. It provides the language for trajectories, fields, optical surfaces, equipotential contours, and orbital paths. Here we consider the plane; the next Foundations topics and later spatial geometry extend these ideas to three dimensions.
 
 A coordinate equation describes a locus: every point satisfying the equation belongs to the curve. Rewriting an equation in standard form exposes geometric parameters without changing that locus. Distances and lengths are nonnegative even when coordinate differences are signed.
 
-## Points, distances, and midpoints
+### Points, distances, and midpoints
 
 In rectangular (Cartesian) coordinates, the displacement from $P_1=(x_1,y_1)$ to $P_2=(x_2,y_2)$ has signed components $\Delta x=x_2-x_1$, $\Delta y=y_2-y_1$. The distance and midpoint are
 
@@ -24,7 +24,7 @@ The distance follows from the Pythagorean theorem; the midpoint averages each co
 A particle moves from $(-2,3)\,\mathrm m$ to $(4,-5)\,\mathrm m$. Its displacement components are $(6,-8)\,\mathrm m$, its displacement magnitude is $10\,\mathrm m$, and the midpoint is $(1,-1)\,\mathrm m$. The distance traveled is at least $10\,\mathrm m$; it equals that value only for motion along the straight segment without backtracking.
 :::
 
-## Equations of a straight line
+### Equations of a straight line
 
 For two distinct points with $x_1\ne x_2$, the slope is
 
@@ -74,7 +74,7 @@ d=\frac{|6+12-10|}{\sqrt{9+16}}\,\mathrm m
 $$
 :::
 
-## Circles
+### Circles
 
 A circle of center $(h,k)$ and radius $r>0$ is the locus of points at distance $r$ from its center. Its implicit equation and parametric representation are
 
@@ -102,7 +102,7 @@ Its center is $(3,-2)$ and radius $5$. If the right-hand side were negative ther
 :::
 
 (geometry-conics)=
-## Conic sections
+### Conic sections
 
 Plane sections of a double cone give circles, ellipses, parabolas, and hyperbolas; special cuts can also be degenerate. The equations below are **axis-aligned** standard forms, with translations indicated by $h,k$. General rotated conics can contain an $xy$ term.
 
@@ -115,7 +115,7 @@ The four nondegenerate conic forms. The solid curves are loci of points; the mar
 :::
 
 (geometry-parabola)=
-### Parabola
+#### Parabola
 
 A parabola is the locus of points equidistant from a fixed point (the focus) and a fixed line (the directrix). For vertex $(h,k)$ and signed focal parameter $p\ne0$,
 
@@ -147,7 +147,7 @@ A parabolic cross-section has equation $y=x^2/(4p)$ with vertex at the origin. I
 :::
 
 (geometry-ellipse)=
-### Ellipse
+#### Ellipse
 
 An ellipse is the locus of points for which the sum of distances to two fixed foci is constant. With semimajor axis $a$, semiminor axis $b$, $a>b>0$, and horizontal major axis,
 
@@ -189,7 +189,7 @@ The center and the attracting body are not the same point when $e>0$.
 :::
 
 (geometry-hyperbola)=
-### Hyperbola
+#### Hyperbola
 
 A hyperbola is the locus of points with constant absolute difference between distances to two fixed foci. With $a,b>0$ and horizontal transverse axis,
 
@@ -221,7 +221,7 @@ approaches the corresponding straight-line magnitude.
 For $(x-2)^2/9-(y+1)^2/16=1$, the center is $(2,-1)$, $a=3$, $b=4$, and $c=5$. Its vertices are $(-1,-1)$ and $(5,-1)$, foci $(-3,-1)$ and $(7,-1)$, and asymptotes $y+1=\pm(4/3)(x-2)$. The eccentricity is $5/3$.
 :::
 
-## Identifying translated conics
+### Identifying translated conics
 
 Completing the square puts an axis-aligned second-degree equation into standard form. Equal nonzero squared coefficients with the same sign indicate a circle if a real positive radius results; unequal same-sign coefficients can produce an ellipse. Opposite signs generally give a hyperbola, unless the equation is degenerate. With only one squared variable and a nonzero linear term in the other variable, the equation is a parabola. Always inspect the resulting equation: an isolated point, empty set, or pair of lines can occur instead of a nondegenerate conic.
 
@@ -245,7 +245,7 @@ It is an ellipse centered at $(1,-2)$ with $a=3$, $b=2$, and $c=\sqrt5$.
 
 For a rotation of coordinate axes, use {ref}`trig-rotation`. More general parametric and polar representations of conics will be developed in the numbered chapters.
 
-## Practice problems
+### Practice problems
 
 ::::{admonition} Worked problems
 :class: exercise practice

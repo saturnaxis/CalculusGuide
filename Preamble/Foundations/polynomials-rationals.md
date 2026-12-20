@@ -1,11 +1,11 @@
 (foundations-polynomials)=
-# Polynomial and rational functions
+## Polynomial and rational functions
 
 Polynomials are built from additions and integer powers of the independent variable. Rational functions are quotients of polynomials. These families are central to mathematical modeling because they can represent simple relationships directly or approximate more complicated ones.
 
 Roots describe where a polynomial vanishes, while multiplicity describes its local behavior near a root. For rational functions, distinguish excluded inputs from zeros: a canceled factor can produce a missing point rather than a vertical asymptote.
 
-## Polynomials, roots, and multiplicity
+### Polynomials, roots, and multiplicity
 
 The powers and coefficients specify the polynomial, while its roots reveal where the graph meets the horizontal axis.
 
@@ -52,7 +52,7 @@ For large $|x|$, the highest-degree term dominates the lower powers: factor $a_n
 | Even | Positive | Rises | Rises |
 | Even | Negative | Falls | Falls |
 
-## Rational functions and excluded points
+### Rational functions and excluded points
 
 A rational function $R(x)=P(x)/Q(x)$ is defined wherever $Q(x)\ne0$, with $Q$ not identically zero. Roots of the numerator are horizontal intercepts only if the denominator is nonzero there. To understand singularities, first factor numerator and denominator and record excluded values.
 
@@ -95,7 +95,7 @@ Polynomial division reveals the oblique asymptote of $R(x)=(x^2+1)/(x-1)$; the r
 
 The precise notion of approaching a value or growing without bound will be developed with limits.
 
-## Physical examples
+### Physical examples
 
 A polynomial often models constant-acceleration motion, while rational functions occur in force and optical calculations.
 
@@ -123,7 +123,7 @@ $$
 When a real object has $d_o>f$, the computed image distance is positive. For $0<d_o<f$, it is negative (virtual image in the usual sign convention). At $d_o=f$, no finite image distance solves the equation. The algebra predicts the asymptote; the physical interpretation is parallel outgoing rays in the ideal model.
 :::
 
-## Practice problems
+### Practice problems
 
 ::::{admonition} Worked problems
 :class: exercise practice

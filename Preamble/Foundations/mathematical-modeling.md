@@ -1,17 +1,17 @@
 (foundations-modeling)=
-# Mathematical modeling
+## Mathematical modeling
 
 A mathematical model represents selected features of a physical system through variables, parameters and relationships. The same system can admit several models, depending on the question and the assumptions made.
 
 A model connects measurable quantities through assumptions about the system. Its parameters may be fitted to observations, but a good fit alone does not establish that the assumptions are valid outside the measured range.
 
-## Variables, parameters and assumptions
+### Variables, parameters and assumptions
 
 A variable changes within the model; a parameter specifies a particular member of a family of models. For example, in $x(t)=x_0+vt$, time is the independent variable, position is the dependent variable, and $x_0$ and $v$ are parameters. This model assumes constant velocity over the time interval considered.
 
 A model's mathematical domain need not coincide with its physical domain. A falling object's position formula may be defined for every real time, but the free-flight model ends at impact.
 
-## From physical relationships to equations
+### From physical relationships to equations
 
 Direct proportionality means $y=kx$; inverse proportionality means $y=k/x$ for nonzero $x$. More generally, a power law $y=kx^n$ describes scaling: multiplying positive $x$ by a factor $a>0$ multiplies $y$ by $a^n$.
 
@@ -27,7 +27,7 @@ $$
 Doubling the distance reduces irradiance by a factor of four. The point-source approximation is not suitable inside an extended source.
 :::
 
-## Parameters from measurements
+### Parameters from measurements
 
 Two distinct input values determine the parameters of an assumed linear model $y=mx+b$:
 
@@ -56,11 +56,11 @@ and the intercept is zero. A measurement at $0.03\,\mathrm m$ can test the predi
 An illustrative third measurement of $6.5\,\mathrm N$ at $0.03\,\mathrm m$ has residual $+0.5\,\mathrm N$.
 :::
 
-## Testing a model
+### Testing a model
 
 Check units, signs, special cases and the range of validity. Interpolation estimates values between measured inputs; extrapolation extends beyond them and may fail when the underlying assumptions change. A discrepancy may indicate measurement uncertainty, an incorrect parameter or an inadequate model.
 
-## Practice problems
+### Practice problems
 
 ::::{admonition} Worked problems
 :class: exercise practice

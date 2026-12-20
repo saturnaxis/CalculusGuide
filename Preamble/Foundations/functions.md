@@ -1,11 +1,11 @@
 (foundations-functions)=
-# Functions and their graphs
+## Functions and their graphs
 
 A function describes how one quantity depends on another. Position may depend on time, force on separation, or temperature on distance. An algebraic formula is one way to describe such a relationship; a table, a graph, and a piecewise rule are other ways.
 
 A function is a rule together with its domain, not merely a formula. Two identical formulas on different domains may describe different functions. This distinction becomes important when studying inverses, continuity and local rates of change.
 
-## Domain, range, and graph
+### Domain, range, and graph
 
 Imagine reading a velocity graph from left to right. The times along the horizontal axis tell you when the model applies. The heights the curve actually reaches tell you which velocities occur. A horizontal stretch of the graph is perfectly acceptable because several times can have the same velocity.
 
@@ -23,7 +23,7 @@ If only a formula is given, its natural real domain consists of all inputs for w
 For $f(x)=\sqrt{4-x}$, the radicand requires $x\le4$. The domain is $(-\infty,4]$ and the range is $[0,\infty)$. The equation $f(x)=y$ can be inverted algebraically to $x=4-y^2$ for $y\ge0$; every nonnegative $y$ is attained.
 :::
 
-### A rule that changes with time
+#### A rule that changes with time
 
 A function may have different formulas on different parts of its domain. For example, a cart starts at rest, accelerates with constant acceleration $a>0$ until time $T$, and then travels at constant speed:
 
@@ -36,7 +36,7 @@ $$
 
 The domain is $[0,\infty)$ and range $[0,aT]$. Both formulas agree at the joining time. Not every piecewise function has this property.
 
-## Operations and composition
+### Operations and composition
 
 On the intersection of their domains, two functions can be added, subtracted, and multiplied. The quotient $f/g$ additionally excludes points where $g(x)=0$. Composition is a different operation. The two orders are
 
@@ -74,7 +74,7 @@ Composition generally does not commute. Domain restrictions from the original in
 Follow each row from left to right. At $x=5$ both orders are allowed, but they give different outputs.
 :::
 
-## Inverse functions
+### Inverse functions
 
 Suppose you know the output of a sensor and want the original input. Draw a horizontal line through the measured value. If it cuts the calibration curve twice, the measurement alone cannot tell you which input produced it. This is the horizontal-line test for invertibility on the range.
 
@@ -108,7 +108,7 @@ $$
 For $V_0=0.50\,\mathrm V$, $S=0.020\,\mathrm{V\,K^{-1}}$ and $V=1.10\,\mathrm V$, $T=30\,\mathrm K$. The inverse is used only within the physical calibration range.
 :::
 
-## Graph transformations and symmetry
+### Graph transformations and symmetry
 
 To track a feature such as a peak, ask which new input gives the old argument $u$. Solving $B(x-h)=u$ gives $x=h+u/B$. This division explains why doubling the factor inside a function cuts horizontal distances in half.
 
@@ -143,7 +143,7 @@ For example, with $f(u)=u^2$, $A=-1$, $B=2$, $h=1$, and $k=3$, the transformed c
 
 A function on a domain symmetric about zero is **even** if $f(-x)=f(x)$ (reflection about the vertical axis), and **odd** if $f(-x)=-f(x)$ (half-turn about the origin). For instance, $x^2$ is even and $x^3$ is odd. Neither condition holds for $x+1$.
 
-## Average rate of change
+### Average rate of change
 
 A graph can rise unevenly between two measurements. The straight line through the endpoints gives the constant rate that would produce the same net change. For the cart above, a line from $0$ to $2T$ includes both the initial acceleration and the subsequent coast.
 
@@ -157,7 +157,7 @@ For physical quantities this has units of output per input, for example metres p
 
 For a nonzero increment $h$, the average rate between $x$ and $x+h$ is the difference quotient $(f(x+h)-f(x))/h$, provided both inputs lie in the domain. For $f(x)=x^2$, expanding and canceling gives $2x+h$. The limiting behavior as $h$ approaches zero will be developed in the calculus chapters.
 
-## Practice problems
+### Practice problems
 
 ::::{admonition} Worked problems
 :class: exercise practice
