@@ -45,7 +45,15 @@ def main():
         fragment = (book / "Chapter01/introduction-to-limits.md").read_text(encoding="utf-8")
         assert fragment.startswith("(limits-introduction)=\n## Introduction to Limits\n")
         assert not re.search(r"^# ", fragment, re.M), "Included section must not contain H1"
-        assert all(not entry.get("sections") for entry in parts[0]["chapters"]), "Preamble navigation must be flat"
+        foundations = next(entry for entry in parts[0]["chapters"] if entry["file"] == "Preamble/Foundations/index")
+        assert len(foundations.get("sections", [])) == 18, "Foundations must have 18 nested topics"
+        assert all(entry["file"].startswith("Preamble/Foundations/") for entry in foundations["sections"])
+        assert all(not entry.get("sections") for part in parts[1:-1] for entry in part["chapters"]), "Numbered chapters must not have sidebar children"
+        assert "Chapter01/limit-laws" not in seen
+        assert "```{include} limit-laws.md\n```" in chapter
+        laws = (book / "Chapter01/limit-laws.md").read_text(encoding="utf-8")
+        assert laws.startswith("(limits-laws)=\n## Limit Laws and Analytical Methods\n")
+        assert not re.search(r"^# ", laws, re.M)
         home = (book / "home.md").read_text(encoding="utf-8")
         assert "[Limits and Continuity](Chapter01/index.md)" in home, "Missing Chapter 1 home link"
     if int(version.split(".")[1]) < 2:

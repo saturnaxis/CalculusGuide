@@ -21,3 +21,6 @@ Begin with [Introduction to Limits](#limits-introduction) for graphical and nume
 
 ```{include} introduction-to-limits.md
 ```
+
+```{include} limit-laws.md
+```

@@ -55,3 +55,5 @@ Use concise connected prose that explains motivation, meaning, interpretation, c
 ## Progressive exercise independence
 
 Use visible embedded examples, one grouped worked-problem admonition with independent solution dropdowns, and one independent-practice admonition with a shared concise answer key. Existing Foundations solutions must be preserved until individually reviewed for migration.
+
+Foundations uses native nested TOC sections under its unnumbered index; numbered chapters have no left-sidebar children.

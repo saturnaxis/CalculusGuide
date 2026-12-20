@@ -63,4 +63,4 @@ When adopting a new design or pedagogical standard, audit previously completed m
 
 ## Sidebar organization correction
 
-Publish one document per numbered chapter. Keep section source files beside the chapter index and assemble them with MyST include directives. Use H1 for the chapter, H2 for sections and H3 for subsections; the native right Contents sidebar provides local navigation. Keep standalone Preamble topics flat and unnumbered in the left sidebar. Do not register included section fragments as separate TOC pages.
+Publish one document per numbered chapter. Keep section source files beside the chapter index and assemble them with MyST include directives. Use H1 for the chapter, H2 for sections and H3 for subsections; the native right Contents sidebar provides local navigation. Keep Foundations topics nested under the unnumbered Foundations index using native TOC sections; other Preamble entries remain standalone. Do not register included section fragments as separate TOC pages.

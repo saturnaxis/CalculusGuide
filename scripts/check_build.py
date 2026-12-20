@@ -118,8 +118,12 @@ def main():
         assert home.select_one('article.bd-article a[href="Chapter01/index.html"]'), "Missing rendered home link to Chapter 1"
         sidebar = home.select_one('li.toctree-l1 a[href="Chapter01/index.html"]')
         assert sidebar and sidebar.get_text(strip=True) == "1. Limits and Continuity", "Chapter 1 sidebar numbering incorrect"
+        foundations = home.select_one('li.toctree-l1 a[href="Preamble/Foundations/index.html"]')
+        assert foundations and len(foundations.find_parent("li").select("li.toctree-l2")) == 18, "Missing Foundations sidebar hierarchy"
+        assert not sidebar.find_parent("li").select("li.toctree-l2"), "Numbered chapter has sidebar children"
+        assert not (base / "Chapter01/limit-laws.html").exists(), "Section fragment published separately"
         assert not (base / "Chapter01/introduction-to-limits.html").exists(), "Section fragment published separately"
-        for label, heading, expected in [("limits-introduction", "h2", "1.1")] + [
+        for label, heading, expected in [("limits-introduction", "h2", "1.1"), ("limits-laws", "h2", "1.2"), ("limits-law-rules", "h3", "1.2.1"), ("limits-direct-substitution", "h3", "1.2.2")] + [
             ("limits-" + suffix, "h3", f"1.1.{i}") for i, suffix in enumerate(
                 ("finite-change", "notation", "graphical", "numerical", "one-sided", "nonexistence", "practice"), 1)]:
             target = chapter_page.select_one(f"article.bd-article #{label}")

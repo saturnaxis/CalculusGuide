@@ -141,3 +141,5 @@ Embed fully explained examples near concepts. Group worked problems in one admon
 ### Layout checks
 
 Keep essential reasoning, restrictions, labels and anchors intact. Place small, purposeful diagrams near their explanation. Check paired grids at desktop, tablet and phone widths in light and dark modes; split wide groups rather than shrinking the math font. Rendered verification belongs in the integrated release check.
+
+Foundations uses native nested TOC sections under its unnumbered index; numbered chapters have no left-sidebar children.

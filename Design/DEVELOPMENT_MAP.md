@@ -1,8 +1,8 @@
 # Development roadmap
 
-## Current release: 0.1.01 — Introduction to Limits
+## Current development: 0.1.03 — Limit Laws and Analytical Methods
 
-Section 1.1 source complete; strict build and integrated rendering pending. Next: finish 0.1.02 layout and pedagogical refinement; 0.1.03 introduces Limit Laws and Analytical Methods. Foundations remains accepted at the 0.1.00 milestone.
+Baseline v0.1.02 with sidebar patch verified at source level. Section 1.2 is under development; see ACTIVE_RELEASE.md. Strict rendered verification remains pending.
 
 ## Foundations minor releases
 
