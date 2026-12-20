@@ -52,3 +52,7 @@ Verified all 23 entries of the 06a patch byte-for-byte, 19 Python tests, six Nod
 ## Cumulative 0.1.02 CI correction
 
 Moved inserted prose before the reciprocal identities and components heading labels. Retained rendered TOC assertions and added source adjacency validation. Strict build and rendered acceptance pending CI.
+
+## Sidebar organization correction
+
+Sidebar correction to v0.1.02: flatten the Preamble TOC, publish Chapter 1 as a single document with its section included, preserve labels and content, and add source/rendered navigation checks. Version remains 0.1.02; strict rendered build pending.

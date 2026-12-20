@@ -8,7 +8,7 @@ Put extensions/overrides in `_static/calculus.css`. No institution analytics ID,
 
 ## Markup
 
-- Prefer MyST Markdown with one H1 per section page; H2 for major divisions and H3 for local structure. Preamble/Foundations and references are unnumbered. Do not put manual chapter or section numbers in H1 headings; main calculus parts use native continuous Jupyter Book numbering.
+- Prefer MyST Markdown with one H1 per published chapter or standalone Preamble page; H2 for chapter sections and H3 for their subsections. Preamble/Foundations and references are unnumbered. Do not put manual chapter or section numbers in H1 headings; main calculus parts use native continuous Jupyter Book numbering.
 - Use inline dollar math and display double-dollar math; align lengthy derivations with aligned environments. Add explicit labels and MyST references for equations repeatedly cited.
 - Definition, theorem, formula, example and exercise boxes use the standard admonition with the respective class (see template). Blue distinguishes definitions/theorems/examples, gold exercises/reference formulas. Reserve highlighting for reference value, not every paragraph.
 - Use `{dropdown}` with `:class-container: etamu-dropdown` for solutions. Never hide the initial problem or principal mathematical derivation in a required dropdown.

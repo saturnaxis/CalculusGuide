@@ -39,6 +39,13 @@ def main():
         assert parts[1]["chapters"][0]["file"] == "Chapter01/index", "Chapter 1 must be first numbered chapter"
         chapter = (book / "Chapter01/index.md").read_text(encoding="utf-8")
         assert chapter.startswith("(chapter-limits)=\n# Limits and Continuity\n"), "Canonical Chapter 1 label or H1 changed"
+        assert not parts[1]["chapters"][0].get("sections"), "Chapter sections belong in the right Contents sidebar"
+        assert "Chapter01/introduction-to-limits" not in seen, "Included section must not be a separate page"
+        assert "```{include} introduction-to-limits.md\n```" in chapter
+        fragment = (book / "Chapter01/introduction-to-limits.md").read_text(encoding="utf-8")
+        assert fragment.startswith("(limits-introduction)=\n## Introduction to Limits\n")
+        assert not re.search(r"^# ", fragment, re.M), "Included section must not contain H1"
+        assert all(not entry.get("sections") for entry in parts[0]["chapters"]), "Preamble navigation must be flat"
         home = (book / "home.md").read_text(encoding="utf-8")
         assert "[Limits and Continuity](Chapter01/index.md)" in home, "Missing Chapter 1 home link"
     if int(version.split(".")[1]) < 2:

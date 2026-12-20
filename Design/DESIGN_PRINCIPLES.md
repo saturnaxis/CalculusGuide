@@ -60,3 +60,7 @@ Use visible embedded examples, one grouped worked-problem admonition with indepe
 ### Retroactive design consistency
 
 When adopting a new design or pedagogical standard, audit previously completed material, including the unnumbered Foundations preamble, and apply relevant changes before closing the release. Preserve mathematical coverage and keep proof-oriented exercises with full solutions where an answer alone would not suffice.
+
+## Sidebar organization correction
+
+Publish one document per numbered chapter. Keep section source files beside the chapter index and assemble them with MyST include directives. Use H1 for the chapter, H2 for sections and H3 for subsections; the native right Contents sidebar provides local navigation. Keep standalone Preamble topics flat and unnumbered in the left sidebar. Do not register included section fragments as separate TOC pages.

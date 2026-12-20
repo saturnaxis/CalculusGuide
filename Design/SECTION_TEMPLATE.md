@@ -1,14 +1,14 @@
 # Section authoring template
 
-Copy and adjust this MyST template. Include only elements needed for the material. Use the conventional section title, no learning objectives.
+Copy and adjust this MyST template for a numbered chapter section included in its chapter index. For standalone unnumbered Preamble pages, promote headings by one level. Include only elements needed for the material. Use the conventional section title, no learning objectives.
 
 ````md
 (topic-label)=
-# Topic title
+## Topic title
 
 Opening paragraph: introduce the mathematical question and the notation.
 
-## Mathematical development
+### Mathematical development
 
 :::{admonition} Definition — Name
 :class: definition
@@ -24,7 +24,7 @@ State hypotheses and conclusion.
 
 Explain or derive result, showing important steps. Give proof when appropriate.
 
-## Worked examples
+### Worked examples
 
 :::{admonition} Example — Descriptive title
 :class: example
@@ -32,7 +32,7 @@ Explain or derive result, showing important steps. Give proof when appropriate.
 State the problem, show reasoning/calculation, and state result. Use units in physical applications.
 :::
 
-## Reference formulas
+### Reference formulas
 
 :::{admonition} Reference formulas
 :class: formula
@@ -40,7 +40,7 @@ State the problem, show reasoning/calculation, and state result. Use units in ph
 Key formulas with conditions and symbol meanings.
 :::
 
-## Practice problems
+### Practice problems
 
 ::::{admonition} Worked problems
 :class: exercise practice
@@ -73,18 +73,18 @@ State a self-contained problem.
 
 For optional media insert near the mathematical passage it illustrates, following MULTIMEDIA_GUIDE.md. Use link targets and explanatory text. Before release check the crosswalk, mathematics, example solutions, relevant course timing and dependency coverage, source attribution, and rendered page.
 
-## Dedicated reference pages
+### Dedicated reference pages
 
 A formula-heavy section may instead start with concise formula groups under stable topic labels. Put conditions beside formulas, then give selected derivations, examples, and exercises below or adjacent. Keep the canonical formula reference directly linked from relevant applications. Use the compact presentation patterns below; do not copy single-column formula lists merely because they already exist.
 
-## Media conventions
+### Media conventions
 
 Optional media uses interactive, watch-video or animation callouts, with a static equivalent and direct link. No PhET; use local JS or permitted oPhysics embeds. Wide and tall figures use custom-wide-figure and custom-tall-figure.
 
 Foundations lives in Preamble/Foundations and uses unnumbered headings. Main chapters use automatic heading numbering; do not manually duplicate it. Use descriptive worked-example titles and locally numbered problems.
 
 
-## Compact mathematical presentation patterns
+### Compact mathematical presentation patterns
 
 Introduce each group with a sentence explaining its purpose. Choose the layout according to the mathematical relationship, not simply the number of equations. Use inline mathematics for short incidental expressions, compact tables for classifications, and equality chains for equivalent forms. Do not duplicate the native Contents sidebar.
 

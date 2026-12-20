@@ -17,4 +17,7 @@ The chapter develops graphical and numerical interpretations of limits, analytic
 
 Useful preparatory material includes [functions and their graphs](../Preamble/Foundations/functions.md), [algebraic methods](../Preamble/Foundations/algebra.md), [trigonometric functions](../Preamble/Foundations/trigonometric-functions.md), and [approximations and limiting behavior](../Preamble/Foundations/approximations.md).
 
-Begin with [Introduction to Limits](introduction-to-limits.md) for graphical and numerical interpretations and one-sided limits.
+Begin with [Introduction to Limits](#limits-introduction) for graphical and numerical interpretations and one-sided limits.
+
+```{include} introduction-to-limits.md
+```

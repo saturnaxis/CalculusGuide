@@ -7,31 +7,28 @@ parts:
       - file: Preamble/reference
       - file: Preamble/notation
       - file: Preamble/Foundations/index
-        sections:
-          - file: Preamble/Foundations/numbers
-          - file: Preamble/Foundations/algebra
-          - file: Preamble/Foundations/equations
-          - file: Preamble/Foundations/functions
-          - file: Preamble/Foundations/polynomials-rationals
-          - file: Preamble/Foundations/exponentials-logarithms
-          - file: Preamble/Foundations/trigonometric-functions
-          - file: Preamble/Foundations/trigonometric-identities
-          - file: Preamble/Foundations/trigonometric-applications
-          - file: Preamble/Foundations/analytic-geometry
-          - file: Preamble/Foundations/coordinate-systems
-          - file: Preamble/Foundations/vectors
-          - file: Preamble/Foundations/complex-numbers
-          - file: Preamble/Foundations/sums-products
-          - file: Preamble/Foundations/mathematical-modeling
-          - file: Preamble/Foundations/dimensional-analysis
-          - file: Preamble/Foundations/approximations
-          - file: Preamble/Foundations/cumulative-practice
+      - file: Preamble/Foundations/numbers
+      - file: Preamble/Foundations/algebra
+      - file: Preamble/Foundations/equations
+      - file: Preamble/Foundations/functions
+      - file: Preamble/Foundations/polynomials-rationals
+      - file: Preamble/Foundations/exponentials-logarithms
+      - file: Preamble/Foundations/trigonometric-functions
+      - file: Preamble/Foundations/trigonometric-identities
+      - file: Preamble/Foundations/trigonometric-applications
+      - file: Preamble/Foundations/analytic-geometry
+      - file: Preamble/Foundations/coordinate-systems
+      - file: Preamble/Foundations/vectors
+      - file: Preamble/Foundations/complex-numbers
+      - file: Preamble/Foundations/sums-products
+      - file: Preamble/Foundations/mathematical-modeling
+      - file: Preamble/Foundations/dimensional-analysis
+      - file: Preamble/Foundations/approximations
+      - file: Preamble/Foundations/cumulative-practice
   - caption: Single-variable calculus
     numbered: true
     chapters:
       - file: Chapter01/index
-        sections:
-          - file: Chapter01/introduction-to-limits
   - caption: Reference
     numbered: false
     chapters:

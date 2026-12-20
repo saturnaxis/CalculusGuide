@@ -1,12 +1,12 @@
 (limits-introduction)=
-# Introduction to Limits
+## Introduction to Limits
 
 A function describes a relationship between quantities, but its value at a particular input does not always describe its behavior nearby. A limit captures that nearby behavior. This distinction is essential when a mathematical expression becomes undefined at a point or when a physical measurement is considered over progressively shorter intervals.
 
 Review [functions and their graphs](../Preamble/Foundations/functions.md) for the language of domains, graphs, and piecewise rules.
 
 (limits-finite-change)=
-## From finite changes to limiting behavior
+### From finite changes to limiting behavior
 
 For a particle moving along a line, let $s(t)$ denote its position at time $t$. Over a nonzero interval $h$, its average velocity is
 
@@ -50,7 +50,7 @@ The secant slope approaches the tangent slope as the time interval shrinks.
 :::
 
 (limits-notation)=
-## Meaning and notation
+### Meaning and notation
 
 :::{admonition} Definition — Finite limit (informal)
 :class: definition
@@ -87,7 +87,7 @@ although $f(2)$ is undefined. The simplified expression describes nearby values 
 :::
 
 (limits-graphical)=
-## Graphical interpretation
+### Graphical interpretation
 
 To estimate a limit from a graph, follow the curve toward the specified horizontal coordinate from both sides. Compare the heights approached by the curve rather than reading only the plotted point at that coordinate. An open circle indicates an excluded point of the graph, whereas a filled circle represents an included point. Neither symbol by itself establishes the existence of a limit.
 
@@ -131,7 +131,7 @@ Change the side, distance and assigned value. The sample approaches 4 from eithe
 :::::
 
 (limits-numerical)=
-## Numerical interpretation
+### Numerical interpretation
 
 A table can reveal a pattern by sampling inputs on both sides of the target. Choose successively smaller nonzero distances from the target and compare the corresponding outputs. Sampling only one side cannot establish a two-sided limit. Rounded values and finite samples provide evidence, not proof; analytical methods are needed to establish a result independently of the sampling choices.
 
@@ -158,7 +158,7 @@ The bound approaches zero as $x\to1$, so the output approaches 2. This illustrat
 :::
 
 (limits-one-sided)=
-## One-sided limits
+### One-sided limits
 
 A left-hand limit uses domain inputs smaller than $a$, and a right-hand limit uses domain inputs larger than $a$. Their notation is
 
@@ -209,7 +209,7 @@ The two sides approach different force values.
 :::
 
 (limits-nonexistence)=
-## When a finite limit does not exist
+### When a finite limit does not exist
 
 A finite two-sided limit fails to exist when the two sides approach different values, when the function grows without bound on at least one side, or when its values fail to settle toward a single number. Oscillation alone does not imply failure: oscillations whose amplitude tends to zero can have a finite limit. Later sections distinguish infinite limits from finite limits and develop methods for evaluating oscillatory expressions.
 
@@ -235,7 +235,7 @@ Only the lower curve has amplitude tending to zero.
 :::
 
 (limits-practice)=
-## Practice problems
+### Practice problems
 
 Work from interpretation to analytical reasoning and physical applications.
 

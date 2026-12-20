@@ -118,6 +118,19 @@ def main():
         assert home.select_one('article.bd-article a[href="Chapter01/index.html"]'), "Missing rendered home link to Chapter 1"
         sidebar = home.select_one('li.toctree-l1 a[href="Chapter01/index.html"]')
         assert sidebar and sidebar.get_text(strip=True) == "1. Limits and Continuity", "Chapter 1 sidebar numbering incorrect"
+        assert not (base / "Chapter01/introduction-to-limits.html").exists(), "Section fragment published separately"
+        for label, heading, expected in [("limits-introduction", "h2", "1.1")] + [
+            ("limits-" + suffix, "h3", f"1.1.{i}") for i, suffix in enumerate(
+                ("finite-change", "notation", "graphical", "numerical", "one-sided", "nonexistence", "practice"), 1)]:
+            target = chapter_page.select_one(f"article.bd-article #{label}")
+            assert target, f"Missing chapter section label: {label}"
+            section = target if target.name == "section" else target.find_parent("section")
+            assert section and section.get("id"), f"Detached chapter section label: {label}"
+            title = section.find(heading, recursive=False)
+            assert title, f"Wrong heading level: {label}"
+            number = title.select_one(".section-number")
+            assert number and number.get_text(strip=True).rstrip(".") == expected, f"Wrong section numbering: {label}"
+            assert chapter_page.select_one(f'.toc-entry a[href="#{section["id"]}"]'), f"Missing Contents link: {label}"
     identities = BeautifulSoup((base / "Preamble/Foundations/trigonometric-identities.html").read_text(encoding="utf-8"), "html.parser")
     article = identities.select_one("article.bd-article")
     for label in ("reciprocal","pythagorean","symmetry","cofunction","addition","double","power","half","products","sums","harmonics","tangent-half","derivations","practice"):
