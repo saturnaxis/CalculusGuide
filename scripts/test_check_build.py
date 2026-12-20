@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from bs4 import BeautifulSoup
-from check_build import verify_practice, PRACTICE_PAGES
+from check_build import verify_practice, PRACTICE_PAGES, WORKED_COUNTS
 from release_metadata import ROOT
 import re
 
@@ -20,12 +20,12 @@ class PracticeChecks(unittest.TestCase):
         for name in self.figures:
             (folder / name).touch()
         self.images = ''.join(f'<figure><img src="_static/figures/{name}" alt="Diagram"><figcaption>Diagram caption</figcaption></figure>' for name in self.figures)
-        self.box = '<div class="exercise practice"><p class="admonition-title">Practice problem 1 — Example</p><details class="etamu-dropdown"><summary>Solution</summary><div class="sd-summary-content"><p>Explain the result.</p></div></details></div>'
+        self.box = '<div class="exercise practice"><p class="admonition-title">Worked problems</p><details class="etamu-dropdown"><summary>Solution 1</summary><div class="sd-summary-content"><p>Explain the result.</p></div></details></div><div class="exercise practice"><p class="admonition-title">Independent practice problems</p><details class="etamu-dropdown"><summary>Answers</summary><div class="sd-summary-content"><ol><li>1</li><li>2</li></ol></div></details></div>'
         self.math = r'<div class="amsmath">\begin{align}\sin \cos \tan \csc \sec \cot\end{align}</div>'
 
     def check(self, name='numbers', box=None, images=None, math=None):
         html = '<article class="bd-article">' + (self.box if box is None else box) + (self.images if images is None else images) + (self.math if math is None else math) + '</article>'
-        verify_practice(BeautifulSoup(html, 'html.parser'), name, 1, self.figures if name == 'numbers' else (), self.page, self.base)
+        verify_practice(BeautifulSoup(html, 'html.parser'), name, 3, self.figures if name == 'numbers' else (), self.page, self.base)
 
     def test_single_align_grid(self):
         self.check('trigonometric-functions')
@@ -49,7 +49,7 @@ class PracticeChecks(unittest.TestCase):
             self.check(box=self.box.replace('<details ', '<details open '))
         with self.assertRaisesRegex(AssertionError, 'narrative'):
             self.check(box=self.box.replace('Explain the result.', ''))
-        with self.assertRaisesRegex(AssertionError, 'expected one solution'):
+        with self.assertRaisesRegex(AssertionError, 'incorrect worked solution count'):
             self.check(box=self.box.replace('etamu-dropdown', 'other'))
 
     def test_no_figures_required(self):
@@ -64,17 +64,17 @@ class PracticeChecks(unittest.TestCase):
             with self.subTest(page=name):
                 path = ROOT / "Preamble/Foundations" / (name + ".md")
                 source = path.read_text(encoding="utf-8")
-                numbers = re.findall(r"^::::\{admonition\} Practice problem (\d+) —", source, re.M)
-                self.assertEqual(numbers, [str(i) for i in range(1, count + 1)])
-                self.assertEqual(source.count("```{dropdown} Solution"), count)
-                self.assertNotIn("{dropdown} Answers and selected solutions", source)
+                independent = count - WORKED_COUNTS[name]
+                self.assertEqual(source.count("```{dropdown} Solution"), count-independent)
+                self.assertEqual(source.count("```{dropdown} Answers"), 1)
+                self.assertEqual(len(re.findall(r"^\*\*\d+\. ", source.split("::::{admonition} Worked problems",1)[1], re.M)), count)
                 self.assertEqual(tuple(re.findall(r"\{figure\} .*?/([^/\n]+\.png)", source)), figures)
                 for filename in figures:
                     self.assertTrue((ROOT / "_static/figures" / filename).is_file())
 
     def test_counts(self):
         self.assertEqual(sum(count for count, _ in PRACTICE_PAGES.values()), 202)
-        with self.assertRaisesRegex(AssertionError, 'expected 1 practice problems'):
+        with self.assertRaisesRegex(AssertionError, 'expected two exercise groups'):
             self.check(box='')
 
 

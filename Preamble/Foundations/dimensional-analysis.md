@@ -3,6 +3,8 @@
 
 Physical quantities carry dimensions as well as numerical values. Dimensional analysis constrains possible equations and helps detect algebraic mistakes before numerical substitution.
 
+Dimensional analysis is a necessary consistency check, not a substitute for a physical law. Distinct quantities can share dimensions, and dimensionless factors cannot generally be determined from units alone.
+
 ## Dimensions and units
 
 Dimensions describe the type of quantity, whereas units specify a measurement scale. Write $[q]$ for the dimensions of $q$. Length, mass and time have dimensions $L$, $M$ and $T$ respectively. Meters and centimeters are different units of the same dimension.
@@ -52,74 +54,59 @@ $$
 
 ## Practice problems
 
-::::{admonition} Practice problem 1 — Momentum
+::::{admonition} Worked problems
 :class: exercise practice
 
-Find the dimensions and SI units of momentum $p=mv$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Multiply mass by velocity: $[p]=MLT^{-1}$. The SI unit is $\mathrm{kg\,m/s}$.
-```
-::::
-
-::::{admonition} Practice problem 2 — Spring constant
-:class: exercise practice
+**1. Spring constant**
 
 Find the dimensions of $k$ in $F=-kx$.
 
-```{dropdown} Solution
+```{dropdown} Solution 1
 :class-container: etamu-dropdown
 
 Divide force dimensions by length: $[k]=MT^{-2}$. Its SI unit is $\mathrm{N/m}$.
 ```
-::::
 
-::::{admonition} Practice problem 3 — Exponential argument
-:class: exercise practice
-
-For $A=A_0e^{-bt^2}$, find the dimensions of $b$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-The exponent must be dimensionless, so $[b]T^2=1$. Therefore $[b]=T^{-2}$.
-```
-::::
-
-::::{admonition} Practice problem 4 — Gravitational constant
-:class: exercise practice
+**2. Gravitational constant**
 
 Find the dimensions of $G$ in $F=Gm_1m_2/r^2$.
 
-```{dropdown} Solution
+```{dropdown} Solution 2
 :class-container: etamu-dropdown
 
 Rearrange to $G=Fr^2/(m_1m_2)$. Combining dimensions gives $M^{-1}L^3T^{-2}$.
 ```
+
 ::::
 
-::::{admonition} Practice problem 5 — Speed conversion
+::::{admonition} Independent practice problems
 :class: exercise practice
+
+**1. Momentum**
+
+Find the dimensions and SI units of momentum $p=mv$.
+
+**2. Exponential argument**
+
+For $A=A_0e^{-bt^2}$, find the dimensions of $b$.
+
+**3. Speed conversion**
 
 Convert $90\,\mathrm{km/h}$ to meters per second.
 
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Multiply by $1000/3600$ with the corresponding unit conversion factors. The speed is $25\,\mathrm{m/s}$.
-```
-::::
-
-::::{admonition} Practice problem 6 — Energy scaling
-:class: exercise practice
+**4. Energy scaling**
 
 Assume kinetic energy scales as $E=Cm^av^b$ with dimensionless $C$. Determine $a,b$.
 
-```{dropdown} Solution
+```{dropdown} Answers
 :class-container: etamu-dropdown
 
-Match $ML^2T^{-2}=M^aL^bT^{-b}$. The exponents are $a=1$, $b=2$. The coefficient $C$ cannot be determined by dimensions alone.
+1. $MLT^{-1}$; $\mathrm{kg\,m/s}$.
+
+2. $T^{-2}$.
+
+3. $25\,\mathrm{m/s}$.
+
+4. $a=1$, $b=2$.
 ```
 ::::

@@ -3,6 +3,8 @@
 
 An approximation replaces an expression by a simpler one within a specified regime. The symbol $\approx$ indicates approximate equality rather than an exact identity. A useful approximation states its assumptions and provides a way to assess its error.
 
+An approximation is useful only relative to a required accuracy and a specified regime. A small absolute error can still be a large relative error near zero. Whenever possible, compare the neglected terms with the retained terms before using an approximation.
+
 ## Absolute and relative error
 
 For an exact nonzero value $q$ and an approximation $q_a$,
@@ -73,74 +75,59 @@ Factoring the dominant scale exposes the small dimensionless parameter. Retain t
 
 ## Practice problems
 
-::::{admonition} Practice problem 1 — Relative error
+::::{admonition} Worked problems
 :class: exercise practice
 
-An exact value is $50\,\mathrm m$ and its approximation is $49\,\mathrm m$. Find absolute and percent error.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-The absolute difference is $1\,\mathrm m$. Dividing by $50\,\mathrm m$ gives $0.02$, or $2\%$.
-```
-::::
-
-::::{admonition} Practice problem 2 — Reciprocal approximation
-:class: exercise practice
+**1. Reciprocal approximation**
 
 Approximate $1/1.04$ to first order in $0.04$ and compare with the exact value.
 
-```{dropdown} Solution
+```{dropdown} Solution 1
 :class-container: etamu-dropdown
 
 Use $1/(1+\epsilon)\approx1-\epsilon$ to obtain $0.96$. The exact value is $25/26\approx0.961538$; the relative error is $0.0016$, or $0.16\%$.
 ```
-::::
 
-::::{admonition} Practice problem 3 — Square root
-:class: exercise practice
-
-Approximate $\sqrt{1.06}$ using the small-parameter formula.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-With $\epsilon=0.06$, use $1+\epsilon/2=1.03$. The exact value is approximately $1.02956$.
-```
-::::
-
-::::{admonition} Practice problem 4 — Angle conversion
-:class: exercise practice
+**2. Angle conversion**
 
 Approximate $\sin 3^\circ$ using the small-angle formula.
 
-```{dropdown} Solution
+```{dropdown} Solution 2
 :class-container: etamu-dropdown
 
 Convert the angle to radians: $3\pi/180=\pi/60$. Hence $\sin 3^\circ\approx0.05236$.
 ```
+
 ::::
 
-::::{admonition} Practice problem 5 — Cosine correction
+::::{admonition} Independent practice problems
 :class: exercise practice
+
+**1. Relative error**
+
+An exact value is $50\,\mathrm m$ and its approximation is $49\,\mathrm m$. Find absolute and percent error.
+
+**2. Square root**
+
+Approximate $\sqrt{1.06}$ using the small-parameter formula.
+
+**3. Cosine correction**
 
 Approximate $\cos(0.1)$, with the angle in radians, retaining the quadratic correction.
 
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Substitute into $1-\theta^2/2$ to obtain $1-0.01/2=0.995$. The exact cosine is approximately $0.995004$.
-```
-::::
-
-::::{admonition} Practice problem 6 — Dominant scale
-:class: exercise practice
+**4. Dominant scale**
 
 Approximate $\sqrt{x^2+4\,\mathrm{m^2}}$ at $x=-100\,\mathrm m$ using the dominant term.
 
-```{dropdown} Solution
+```{dropdown} Answers
 :class-container: etamu-dropdown
 
-The small parameter is $(2/100)^2=0.0004$. The dominant term is $|x|=100\,\mathrm m$, not $-100\,\mathrm m$. The exact result is about $100.020\,\mathrm m$.
+1. $1\,\mathrm m$; $2\%$.
+
+2. $1.03$ (exact approximately $1.02956$).
+
+3. $0.995$.
+
+4. $100\,\mathrm m$.
 ```
 ::::

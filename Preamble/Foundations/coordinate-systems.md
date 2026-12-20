@@ -3,6 +3,8 @@
 
 The same point can be described by different numbers depending on the choice of coordinate system. Cartesian coordinates are convenient for rectangular geometry; polar, cylindrical, and spherical coordinates are often simpler when a system has rotational symmetry. A change of coordinates changes the description, not the physical point. The [analytic geometry](analytic-geometry.md) section develops distances and curves in the plane; here we extend these descriptions to space.
 
+Coordinate systems label the same physical point in different ways. Choose a system that matches the symmetry of the problem, and distinguish a coordinate value from a physical distance. Angular coordinates may be nonunique or undefined on an axis.
+
 ## Cartesian coordinates
 
 In a right-handed Cartesian system, a point has coordinates $(x,y,z)$ along three mutually perpendicular axes. The distance from the origin is $r=\sqrt{x^2+y^2+z^2}$. For two points $P_1=(x_1,y_1,z_1)$ and $P_2=(x_2,y_2,z_2)$, the separation is
@@ -123,146 +125,103 @@ Coordinates are not interchangeable components of a vector. A change in azimuth 
 
 ## Practice problems
 
-::::{admonition} Practice problem 1 — Spatial distance
+::::{admonition} Worked problems
 :class: exercise practice
 
-Find the distance between $(1,2,-1)$ and $(4,6,11)$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Subtract corresponding coordinates to obtain the displacement $(3,4,12)$. Its length is $\sqrt{3^2+4^2+12^2}=13$.
-```
-::::
-
-::::{admonition} Practice problem 2 — Polar to Cartesian
-:class: exercise practice
-
-Convert $(\rho,\phi)=(4,\pi/6)$ to Cartesian coordinates.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Project the radius onto the Cartesian axes: $x=4\cos(\pi/6)=2\sqrt3$ and $y=4\sin(\pi/6)=2$. Thus the point is $(2\sqrt3,2)$.
-```
-::::
-
-::::{admonition} Practice problem 3 — Cartesian to polar
-:class: exercise practice
+**1. Cartesian to polar**
 
 Convert $(-2,2)$ to polar coordinates with principal azimuth in $[0,2\pi)$.
 
-```{dropdown} Solution
+```{dropdown} Solution 1
 :class-container: etamu-dropdown
 
 The planar radius is $\rho=\sqrt{(-2)^2+2^2}=2\sqrt2$. The point lies in quadrant II with reference angle $\pi/4$, so the principal azimuth is $3\pi/4$. The polar coordinates are $(2\sqrt2,3\pi/4)$.
 ```
-::::
 
-::::{admonition} Practice problem 4 — Azimuths of a line
-:class: exercise practice
-
-Find both polar azimuths describing nonzero points of $y=-x$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-The line has slope $-1$ and passes through quadrants II and IV. Its reference angle is $\pi/4$, so the two opposite directions in the chosen range are $3\pi/4$ and $7\pi/4$.
-```
-::::
-
-::::{admonition} Practice problem 5 — Cylindrical to Cartesian
-:class: exercise practice
-
-Convert $(\rho,\phi,z)=(5,\pi,12)$ to Cartesian coordinates and find $r$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Use $x=5\cos\pi=-5$ and $y=5\sin\pi=0$, leaving $z=12$ unchanged. The Cartesian point is $(-5,0,12)$ and its distance from the origin is $r=\sqrt{5^2+12^2}=13$.
-```
-::::
-
-::::{admonition} Practice problem 6 — Distance to an axis
-:class: exercise practice
-
-A wire coincides with the $z$-axis. Find the perpendicular distance from $(6,8,-24)\,\mathrm{cm}$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-The nearest point on the wire has the same $z$ coordinate as the given point. Only the horizontal displacement contributes, so the perpendicular distance is $\rho=\sqrt{6^2+8^2}\,\mathrm{cm}=10\,\mathrm{cm}$.
-```
-::::
-
-::::{admonition} Practice problem 7 — Spherical to Cartesian
-:class: exercise practice
+**2. Spherical to Cartesian**
 
 Convert $(r,\theta,\phi)=(4,\pi/2,3\pi/2)$ to Cartesian coordinates.
 
-```{dropdown} Solution
+```{dropdown} Solution 2
 :class-container: etamu-dropdown
 
 Use $x=r\sin\theta\cos\phi$, $y=r\sin\theta\sin\phi$ and $z=r\cos\theta$. Here the polar angle places the point in the equatorial plane and the azimuth points along negative $y$, giving $(0,-4,0)$.
 ```
-::::
 
-::::{admonition} Practice problem 8 — Polar axis
-:class: exercise practice
-
-Find the spherical coordinates of $(0,0,-7)$, identifying undefined angles.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-The distance from the origin is $r=7$. The point lies on the negative $z$-axis, so $\theta=\pi$. Its planar radius is zero, so the azimuth is undefined.
-```
-::::
-
-::::{admonition} Practice problem 9 — Cartesian to spherical
-:class: exercise practice
+**3. Cartesian to spherical**
 
 Find spherical coordinates of $(1,1,\sqrt2)$.
 
-```{dropdown} Solution
+```{dropdown} Solution 3
 :class-container: etamu-dropdown
 
 The radius is $r=\sqrt{1+1+2}=2$. Since $z/r=1/\sqrt2$, the polar angle is $\theta=\pi/4$. Equal positive horizontal components give $\phi=\pi/4$.
 ```
-::::
 
-::::{admonition} Practice problem 10 — Latitude and polar angle
-:class: exercise practice
+**4. Latitude and polar angle**
 
 A point at latitude $30^\circ$ north on a sphere of radius $R$ has what polar angle and planar radius?
 
-```{dropdown} Solution
+```{dropdown} Solution 4
 :class-container: etamu-dropdown
 
 Latitude is measured from the equator rather than the positive $z$-axis. Thus $\theta=90^\circ-30^\circ=\pi/3$ and $\rho=R\sin\theta=R\sqrt3/2$.
 ```
+
 ::::
 
-::::{admonition} Practice problem 11 — Arc length
+::::{admonition} Independent practice problems
 :class: exercise practice
+
+**1. Spatial distance**
+
+Find the distance between $(1,2,-1)$ and $(4,6,11)$.
+
+**2. Polar to Cartesian**
+
+Convert $(\rho,\phi)=(4,\pi/6)$ to Cartesian coordinates.
+
+**3. Azimuths of a line**
+
+Find both polar azimuths describing nonzero points of $y=-x$.
+
+**4. Cylindrical to Cartesian**
+
+Convert $(\rho,\phi,z)=(5,\pi,12)$ to Cartesian coordinates and find $r$.
+
+**5. Distance to an axis**
+
+A wire coincides with the $z$-axis. Find the perpendicular distance from $(6,8,-24)\,\mathrm{cm}$.
+
+**6. Polar axis**
+
+Find the spherical coordinates of $(0,0,-7)$, identifying undefined angles.
+
+**7. Arc length**
 
 At $\rho=2\,\mathrm m$ a point sweeps through $\pi/3$ radians. Find its arc length.
 
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-At fixed planar radius, multiply the radius by the angular displacement in radians: $s=\rho|\Delta\phi|=2\pi/3\,\mathrm m$.
-```
-::::
-
-::::{admonition} Practice problem 12 — Coordinate surfaces
-:class: exercise practice
+**8. Coordinate surfaces**
 
 Express $x^2+y^2=9$ and $x^2+y^2+z^2=25$ in natural cylindrical or spherical coordinates.
 
-```{dropdown} Solution
+```{dropdown} Answers
 :class-container: etamu-dropdown
 
-Use $\rho^2=x^2+y^2$ for the cylinder and $r^2=x^2+y^2+z^2$ for the sphere. Taking the nonnegative roots gives $\rho=3$ and $r=5$, respectively.
+1. $13$.
+
+2. $(2\sqrt3,2)$.
+
+3. $3\pi/4,7\pi/4$.
+
+4. $(-5,0,12)$; distance $13$.
+
+5. $10\,\mathrm{cm}$.
+
+6. $r=7$, $\theta=\pi$; azimuth undefined.
+
+7. $2\pi/3\,\mathrm m$.
+
+8. $\rho=3$; $r=5$.
 ```
 ::::

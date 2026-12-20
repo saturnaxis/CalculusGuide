@@ -44,6 +44,14 @@ In 0.0.03 standalone interactive assets move to _extras/_static/interactives and
 
 Introduce each group of equations with a question, geometric argument or reason to use it. Interpret the result and state restrictions. Group reciprocal pairs or comparable formulas in a standalone AMS align environment. Keep long expressions on separate lines. Inspect on a narrow screen. Use the native Contents menu and stable subsection labels, without a duplicate formula index.
 
-Keep the full prompt visible in an exercise practice admonition. Place one collapsed Solution dropdown inside it. Explain the choice of method, show the essential step and interpret the answer with domains, signs or units as appropriate. Give local problem numbers in admonition titles, never section headings. Check each toggle independently.
+Keep prompts visible in grouped worked and independent practice admonitions. Worked problems have individually collapsed numbered solutions; independent practice has a shared compact answer key. Retain domains, signs and units. Check each toggle independently.
 
 Use gold bells on blue headers and blue bells on gold headers. Keep guide overrides in calculus.css. Use short figure captions and meaningful alt text. Run python scripts/figures_foundations_06.py with Matplotlib and NumPy to regenerate this release's eight illustrations.
+
+## Conceptual exposition and limit notation
+
+Use concise connected prose that explains motivation, meaning, interpretation, conditions, limitations and relevant applications. Distinguish evidence from proof. In inline math write `$\displaystyle\lim_{x\to a} f(x)$`; display equations need no redundant style command. Check taller inline expressions for clipping and spacing in compact layouts.
+
+## Progressive exercise independence
+
+Use visible embedded examples, one grouped worked-problem admonition with independent solution dropdowns, and one independent-practice admonition with a shared concise answer key. Existing Foundations solutions must be preserved until individually reviewed for migration.

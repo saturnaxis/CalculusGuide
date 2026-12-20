@@ -106,3 +106,15 @@ html[data-theme="dark"] figure figcaption, html[data-theme="dark"] figure figcap
   .bd-content figure { max-width: 100%; margin-inline: auto; }
   .bd-content .practice > details.etamu-dropdown { box-sizing: border-box; min-width: 0; }
 }
+
+/* Navigation economy: hide redundant desktop controls only when the
+   corresponding sidebar is visible. Never hide the search dialog itself. */
+@media (min-width: 1200px) {
+  html.cg-sidebar-search-visible .bd-header :is(.search-button-field, .search-button, .search-button__wrapper) {
+    display: none !important;
+  }
+  html.cg-empty-header .bd-header { display: none !important; }
+  html.cg-contents-visible .bd-article-container button.secondary-toggle {
+    display: none !important;
+  }
+}

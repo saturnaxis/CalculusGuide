@@ -3,6 +3,8 @@
 
 Algebraic transformations make mathematical expressions easier to evaluate, compare, and eventually differentiate or integrate. An identity must hold for every value in its stated domain; an equation may hold only for particular values.
 
+An algebraic simplification is useful only on the domain where the original expression is defined. In particular, cancellation can hide an excluded input. Keep these restrictions alongside the simplified expression, especially when preparing a difference quotient for calculus.
+
 ## Powers, radicals, and fractions
 
 For real $a,b$ and integer exponents $m,n$, the following identities apply when both sides exist.
@@ -136,72 +138,24 @@ for positive integers $n$, with $0!=1$. Here $n!=1\cdot2\cdots n$ and the end te
 
 ## Practice problems
 
-::::{admonition} Practice problem 1 — Exponent laws
+::::{admonition} Worked problems
 :class: exercise practice
 
-Simplify $x^3x^{-5}$ for $x\ne0$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Combine powers with the same base by adding their exponents: $x^3x^{-5}=x^{3-5}=x^{-2}=1/x^2$. The original negative power requires $x\ne0$.
-```
-::::
-
-::::{admonition} Practice problem 2 — Principal square root
-:class: exercise practice
-
-Simplify $\sqrt{16x^2}$ for real $x$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Separate the nonnegative factors: $\sqrt{16x^2}=4\sqrt{x^2}=4|x|$. The absolute value is necessary because the principal square root cannot be negative.
-```
-::::
-
-::::{admonition} Practice problem 3 — Common denominators
-:class: exercise practice
-
-Add $2/x+3/(x+1)$ and state the restrictions.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Use the common denominator $x(x+1)$, excluding $x=0,-1$ from the original fractions. The numerator becomes $2(x+1)+3x=5x+2$, giving $(5x+2)/(x(x+1))$.
-```
-::::
-
-::::{admonition} Practice problem 4 — Factoring
-:class: exercise practice
+**1. Factoring**
 
 Factor $x^2-7x+12$ and $8a^3-b^3$.
 
-```{dropdown} Solution
+```{dropdown} Solution 1
 :class-container: etamu-dropdown
 
 For the quadratic, find two numbers whose sum is $-7$ and product is $12$: $-3$ and $-4$. Thus $x^2-7x+12=(x-3)(x-4)$. For the second expression, recognize $(2a)^3-b^3$ and apply the difference-of-cubes identity to obtain $(2a-b)(4a^2+2ab+b^2)$.
 ```
-::::
 
-::::{admonition} Practice problem 5 — Cancellation and domain
-:class: exercise practice
-
-Simplify $(x^2-4)/(x^2+5x+6)$, preserving its domain.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Factor the numerator as $(x-2)(x+2)$ and denominator as $(x+2)(x+3)$. Cancel the common factor to obtain $(x-2)/(x+3)$, but retain both original exclusions $x\ne-2,-3$.
-```
-::::
-
-::::{admonition} Practice problem 6 — Completing the square
-:class: exercise practice
+**2. Completing the square**
 
 Complete the square in $2x^2-12x+7$ and find its minimum.
 
-```{dropdown} Solution
+```{dropdown} Solution 2
 :class-container: etamu-dropdown
 
 Factor out 2 from the quadratic and linear terms. Half the resulting linear coefficient $-6$ is $-3$; its square is 9. Therefore,
@@ -215,52 +169,65 @@ $$
 
 The squared term is nonnegative and vanishes at $x=3$, so the minimum is $-11$.
 ```
-::::
 
-::::{admonition} Practice problem 7 — Rationalization
-:class: exercise practice
-
-Rationalize $1/(\sqrt7-2)$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Multiply numerator and denominator by the conjugate $\sqrt7+2$. The denominator becomes $7-4=3$, leaving $(\sqrt7+2)/3$.
-```
-::::
-
-::::{admonition} Practice problem 8 — Finite difference
-:class: exercise practice
+**3. Finite difference**
 
 Expand $(x+h)^3-x^3$ and divide by $h\ne0$.
 
-```{dropdown} Solution
+```{dropdown} Solution 3
 :class-container: etamu-dropdown
 
 Expand the cube to obtain $x^3+3x^2h+3xh^2+h^3$. Subtract $x^3$, then factor out and cancel $h$ (which is nonzero). The result is $3x^2+3xh+h^2$.
 ```
+
 ::::
 
-::::{admonition} Practice problem 9 — Kinetic energy change
+::::{admonition} Independent practice problems
 :class: exercise practice
+
+**1. Exponent laws**
+
+Simplify $x^3x^{-5}$ for $x\ne0$.
+
+**2. Principal square root**
+
+Simplify $\sqrt{16x^2}$ for real $x$.
+
+**3. Common denominators**
+
+Add $2/x+3/(x+1)$ and state the restrictions.
+
+**4. Cancellation and domain**
+
+Simplify $(x^2-4)/(x^2+5x+6)$, preserving its domain.
+
+**5. Rationalization**
+
+Rationalize $1/(\sqrt7-2)$.
+
+**6. Kinetic energy change**
 
 For kinetic energy $K=mv^2/2$, write the exact change $K(v+u)-K(v)$, assuming constant $m$.
 
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Substitute $v+u$ for the final velocity and subtract the initial energy: $\Delta K=m[(v+u)^2-v^2]/2$. Expanding and cancelling $v^2$ gives $\Delta K=mvu+mu^2/2$. The first term is linear in the velocity increment and the second is quadratic.
-```
-::::
-
-::::{admonition} Practice problem 10 — Binomial expansion
-:class: exercise practice
+**7. Binomial expansion**
 
 Expand $(1+z)^4$.
 
-```{dropdown} Solution
+```{dropdown} Answers
 :class-container: etamu-dropdown
 
-Apply the finite binomial theorem with $a=1$, $b=z$, and $n=4$. The coefficients are $1,4,6,4,1$, giving $1+4z+6z^2+4z^3+z^4$.
+1. $1/x^2$, $x\ne0$.
+
+2. $4|x|$.
+
+3. $(5x+2)/(x(x+1))$, $x\ne0,-1$.
+
+4. $(x-2)/(x+3)$, $x\ne-2,-3$.
+
+5. $(\sqrt7+2)/3$.
+
+6. $\Delta K=mvu+mu^2/2$.
+
+7. $1+4z+6z^2+4z^3+z^4$.
 ```
 ::::

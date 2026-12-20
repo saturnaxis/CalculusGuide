@@ -3,6 +3,8 @@
 
 A mathematical model represents selected features of a physical system through variables, parameters and relationships. The same system can admit several models, depending on the question and the assumptions made.
 
+A model connects measurable quantities through assumptions about the system. Its parameters may be fitted to observations, but a good fit alone does not establish that the assumptions are valid outside the measured range.
+
 ## Variables, parameters and assumptions
 
 A variable changes within the model; a parameter specifies a particular member of a family of models. For example, in $x(t)=x_0+vt$, time is the independent variable, position is the dependent variable, and $x_0$ and $v$ are parameters. This model assumes constant velocity over the time interval considered.
@@ -60,74 +62,59 @@ Check units, signs, special cases and the range of validity. Interpolation estim
 
 ## Practice problems
 
-::::{admonition} Practice problem 1 — Constant velocity
+::::{admonition} Worked problems
 :class: exercise practice
 
-A cart starts at $x_0=2\,\mathrm m$ and travels at $3\,\mathrm{m/s}$. Write its position model and find its position at $t=4\,\mathrm s$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-With constant velocity, add the displacement $vt$ to the initial position: $x(t)=2\,\mathrm m+(3\,\mathrm{m/s})t$. At four seconds the position is $14\,\mathrm m$.
-```
-::::
-
-::::{admonition} Practice problem 2 — Inverse-square scaling
-:class: exercise practice
-
-An irradiance is $80\,\mathrm{W/m^2}$ at distance $r$. Find it at $3r$ under the point-source model.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-The distance factor is three, so the irradiance factor is $3^{-2}=1/9$. The result is $80/9\,\mathrm{W/m^2}$.
-```
-::::
-
-::::{admonition} Practice problem 3 — Linear calibration
-:class: exercise practice
+**1. Linear calibration**
 
 A sensor reads $2\,\mathrm V$ at $0\,\mathrm N$ and $5\,\mathrm V$ at $6\,\mathrm N$. Assuming a linear response, find its output at $4\,\mathrm N$.
 
-```{dropdown} Solution
+```{dropdown} Solution 1
 :class-container: etamu-dropdown
 
 The slope is $(5-2)/6=0.5\,\mathrm{V/N}$ and the intercept is $2\,\mathrm V$. Substitution gives $4\,\mathrm V$.
 ```
-::::
 
-::::{admonition} Practice problem 4 — Physical domain
-:class: exercise practice
+**2. Physical domain**
 
 A height model is $h(t)=20\,\mathrm m-(5\,\mathrm{m/s^2})t^2$. Determine its physical time domain from release until impact.
 
-```{dropdown} Solution
+```{dropdown} Solution 2
 :class-container: etamu-dropdown
 
 Set the height to zero to find impact: $t^2=4\,\mathrm{s^2}$. The positive root is $2\,\mathrm s$, so the physical interval is $0\le t\le2\,\mathrm s$.
 ```
+
 ::::
 
-::::{admonition} Practice problem 5 — Residual
+::::{admonition} Independent practice problems
 :class: exercise practice
+
+**1. Constant velocity**
+
+A cart starts at $x_0=2\,\mathrm m$ and travels at $3\,\mathrm{m/s}$. Write its position model and find its position at $t=4\,\mathrm s$.
+
+**2. Inverse-square scaling**
+
+An irradiance is $80\,\mathrm{W/m^2}$ at distance $r$. Find it at $3r$ under the point-source model.
+
+**3. Residual**
 
 A model predicts $12\,\mathrm{cm}$ and the measurement is $11.7\,\mathrm{cm}$. Find the residual.
 
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Subtract the prediction from the measurement: $11.7-12=-0.3\,\mathrm{cm}$. The measured value is smaller than predicted.
-```
-::::
-
-::::{admonition} Practice problem 6 — Power-law scaling
-:class: exercise practice
+**4. Power-law scaling**
 
 For a sphere of fixed density, mass is proportional to radius cubed. How does mass change when radius increases by $50\%$?
 
-```{dropdown} Solution
+```{dropdown} Answers
 :class-container: etamu-dropdown
 
-The radius factor is $1.5$. Cubing it gives $1.5^3=3.375$, so the mass is 3.375 times its original value.
+1. $x(t)=2\,\mathrm m+(3\,\mathrm{m/s})t$; $14\,\mathrm m$.
+
+2. $80/9\,\mathrm{W/m^2}$.
+
+3. $-0.3\,\mathrm{cm}$.
+
+4. $3.375$ times the original mass.
 ```
 ::::

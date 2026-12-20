@@ -42,15 +42,31 @@ Key formulas with conditions and symbol meanings.
 
 ## Practice problems
 
-::::{admonition} Practice problem 1 — Descriptive title
+::::{admonition} Worked problems
 :class: exercise practice
 
-State one self-contained problem here.
+**1. Descriptive title**
 
-```{dropdown} Solution
+State a self-contained problem.
+
+```{dropdown} Solution 1
 :class-container: etamu-dropdown
 
-Explain the method, work through the decisive step and interpret the result.
+Show the decisive steps and interpret the result.
+```
+::::
+
+::::{admonition} Independent practice problems
+:class: exercise practice
+
+**1. Descriptive title**
+
+State a self-contained problem.
+
+```{dropdown} Answers
+:class-container: etamu-dropdown
+
+1. Final result with units or domain as needed.
 ```
 ::::
 ````
@@ -65,7 +81,7 @@ A formula-heavy section may instead start with concise formula groups under stab
 
 Optional media uses interactive, watch-video or animation callouts, with a static equivalent and direct link. No PhET; use local JS or permitted oPhysics embeds. Wide and tall figures use custom-wide-figure and custom-tall-figure.
 
-Foundations lives in Preamble/Foundations and uses unnumbered headings. Main chapters use automatic heading numbering; do not manually duplicate it. Use descriptive worked-example titles and locally numbered problem boxes.
+Foundations lives in Preamble/Foundations and uses unnumbered headings. Main chapters use automatic heading numbering; do not manually duplicate it. Use descriptive worked-example titles and locally numbered problems.
 
 
 ## Compact mathematical presentation patterns
@@ -118,29 +134,9 @@ x^2+6x+5 &= x^2+6x+9-9+5 \notag\\
 The equivalent form identifies the vertex as $(-3,-4)$.
 ```
 
-### Individual practice problem with narrated solution
+### Progressive exercise independence
 
-Use four colons for the outer admonition and a nested dropdown without an `open` option. Preserve the original question and local problem number during revisions. Do not use a heading for each problem or a shared answers dropdown.
-
-````md
-::::{admonition} Practice problem 1 — Domain of a quotient
-:class: exercise practice
-
-Find the domain of $f(x)=1/(x^2-9)$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Factor the denominator to identify where division by zero occurs:
-
-$$
-x^2-9=(x-3)(x+3).
-$$
-
-Exclude both zeros, so the domain is $\mathbb R\setminus\{-3,3\}$.
-```
-::::
-````
+Embed fully explained examples near concepts. Group worked problems in one admonition with independently collapsed numbered solutions. Group independent problems separately with a shared compact answer key. Preserve domains, units and mathematical breadth. Use `\displaystyle\lim` in inline mathematics. Explain motivation, meaning, conditions, limitations and applications in connected prose. Use tab-sets only for alternative representations, not sequential reasoning.
 
 ### Layout checks
 

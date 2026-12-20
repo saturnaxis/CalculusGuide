@@ -40,22 +40,27 @@ PRACTICE_PAGES = {
 }
 
 
+WORKED_COUNTS = {'analytic-geometry': 5, 'functions': 3, 'coordinate-systems': 4, 'exponentials-logarithms': 4, 'complex-numbers': 4, 'equations': 3, 'sums-products': 4, 'vectors': 3, 'algebra': 3, 'approximations': 2, 'trigonometric-identities': 5, 'trigonometric-functions': 4, 'numbers': 2, 'mathematical-modeling': 2, 'polynomials-rationals': 3, 'dimensional-analysis': 2, 'cumulative-practice': 3, 'trigonometric-applications': 6}
+
+
 def verify_practice(content, name, count, figures, path, base):
     article = content.select_one("article.bd-article")
     assert article is not None, f"{name}: missing article"
     boxes = article.select(".exercise.practice")
-    assert len(boxes) == count, f"{name}: expected {count} practice problems, found {len(boxes)}"
-    for i, box in enumerate(boxes, 1):
-        context = f"{name}: practice problem {i}"
-        title = box.select_one(".admonition-title")
-        assert title and title.get_text(strip=True).startswith(f"Practice problem {i} —"), f"{context}: missing or incorrect title"
-        solutions = box.select("details.etamu-dropdown")
-        assert len(solutions) == 1, f"{context}: expected one solution dropdown, found {len(solutions)}"
-        solution = solutions[0]
-        assert not solution.has_attr("open"), f"{context}: solution must start collapsed"
-        assert solution.summary and solution.summary.get_text(strip=True) == "Solution", f"{context}: incorrect solution label"
-        narrative = solution.select_one(".sd-summary-content p")
-        assert narrative and narrative.get_text(strip=True), f"{context}: missing solution narrative"
+    assert len(boxes) == 2, f"{name}: expected two exercise groups"
+    worked = WORKED_COUNTS[name] if count == PRACTICE_PAGES[name][0] else count - 2
+    independent = count - worked
+    for box, title in zip(boxes, ("Worked problems", "Independent practice problems")):
+        assert box.select_one(".admonition-title").get_text(strip=True) == title
+    solutions = boxes[0].select("details.etamu-dropdown")
+    assert len(solutions) == worked, f"{name}: incorrect worked solution count"
+    keys = boxes[1].select("details.etamu-dropdown")
+    assert len(keys) == 1, f"{name}: expected one answer key"
+    for solution, label in zip(solutions + keys, [f"Solution {i}" for i in range(1, worked+1)] + ["Answers"]):
+        assert not solution.has_attr("open"), f"{name}: dropdown must start collapsed"
+        assert solution.summary and solution.summary.get_text(strip=True) == label
+        assert solution.select_one(".sd-summary-content").get_text(strip=True), f"{name}: missing narrative"
+    assert len(keys[0].select("ol > li")) == independent, f"{name}: incorrect answer count"
     images = article.select("figure img")
     assert len(images) >= len(figures), f"{name}: missing expected illustrations"
     for filename in figures:

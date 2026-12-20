@@ -3,6 +3,8 @@
 
 Real numbers describe positions on a number line, magnitudes, and the values of real-valued functions. Physics calculations also attach units to many of these numbers; the numerical value depends on the chosen unit.
 
+The distinction between exact and approximate numbers matters when an algebraic result is used in a physical calculation. An interval describes a set of admissible values, whereas an absolute-value inequality often expresses a tolerance around a reference value.
+
 ## Number systems and intervals
 
 The natural numbers are $\mathbb N=\{1,2,3,\ldots\}$ (here zero is excluded), the integers are $\mathbb Z=\{\ldots,-2,-1,0,1,2,\ldots\}$, and the rational numbers $\mathbb Q$ are quotients $p/q$ of integers with $q\ne 0$. Real numbers $\mathbb R$ include rational and irrational numbers such as $\sqrt{2}$ and $\pi$. A terminating or repeating decimal represents a rational number; we need not approximate an irrational number until a numerical result is required.
@@ -110,102 +112,71 @@ Keep exact fractions, radicals, and constants during symbolic calculations. Carr
 
 ## Practice problems
 
-::::{admonition} Practice problem 1 — Number systems
+::::{admonition} Worked problems
 :class: exercise practice
 
-Classify each of $-7$, $3/8$, $\sqrt{49}$, and $\sqrt{5}$ as rational or irrational. Identify which are integers.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-A rational number can be written as a quotient of integers. The numbers $-7$, $3/8$, and $\sqrt{49}=7$ are rational; $-7$ and $7$ are also integers. Since 5 is not a perfect square, $\sqrt5$ is irrational.
-```
-::::
-
-::::{admonition} Practice problem 2 — Interval notation
-:class: exercise practice
-
-Express $\{x\in\mathbb R:-4<x\le2\}$ in interval notation.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-The strict lower bound excludes $-4$, while the inclusive upper bound includes $2$. Use a parenthesis on the left and a bracket on the right: $(-4,2]$.
-```
-::::
-
-::::{admonition} Practice problem 3 — Combining intervals
-:class: exercise practice
-
-Find the intersection and union of $(-3,1]$ and $[0,4)$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-The intersection contains only the shared points, from 0 through 1 inclusive: $[0,1]$. The intervals overlap, so their union spans both outer endpoints without a gap. Neither outer endpoint is included, giving $(-3,4)$.
-```
-::::
-
-::::{admonition} Practice problem 4 — Distance inequalities
-:class: exercise practice
+**1. Distance inequalities**
 
 Solve $|x-4|\le3$ and $|x+2|>5$.
 
-```{dropdown} Solution
+```{dropdown} Solution 1
 :class-container: etamu-dropdown
 
 The first inequality selects points at most 3 units from 4, so $4-3\le x\le4+3$, or $[1,7]$. The second selects points more than 5 units from $-2$, so $x<-7$ or $x>3$. Its solution is $(-\infty,-7)\cup(3,\infty)$. If both inequalities must hold simultaneously, their intersection is $(3,7]$.
 ```
-::::
 
-::::{admonition} Practice problem 5 — Absolute values
-:class: exercise practice
-
-Simplify $|{-6}|-|2-7|$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Evaluate the expression inside each absolute value first. Since $2-7=-5$, the difference of magnitudes is $6-5=1$.
-```
-::::
-
-::::{admonition} Practice problem 6 — Scientific notation
-:class: exercise practice
+**2. Scientific notation**
 
 Express $(3.2\times10^{-4})(6.0\times10^7)$ in scientific notation.
 
-```{dropdown} Solution
+```{dropdown} Solution 2
 :class-container: etamu-dropdown
 
 Multiply the coefficients and add the exponents: $3.2(6.0)\times10^{-4+7}=19.2\times10^3$. Normalize the coefficient and round to two significant figures, giving $1.9\times10^4$.
 ```
+
 ::::
 
-::::{admonition} Practice problem 7 — Average speed
+::::{admonition} Independent practice problems
 :class: exercise practice
+
+**1. Number systems**
+
+Classify each of $-7$, $3/8$, $\sqrt{49}$, and $\sqrt{5}$ as rational or irrational. Identify which are integers.
+
+**2. Interval notation**
+
+Express $\{x\in\mathbb R:-4<x\le2\}$ in interval notation.
+
+**3. Combining intervals**
+
+Find the intersection and union of $(-3,1]$ and $[0,4)$.
+
+**4. Absolute values**
+
+Simplify $|{-6}|-|2-7|$.
+
+**5. Average speed**
 
 A distance of $0.0450\,\mathrm{km}$ is covered in $3.00\,\mathrm{s}$. Find the average speed in $\mathrm{m\,s^{-1}}$.
 
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Convert the distance using the exact factor $1000\,\mathrm{m/km}$ to obtain $45.0\,\mathrm{m}$. Divide the distance by the elapsed time:
-
-$$
-v=45.0\,\mathrm{m}/(3.00\,\mathrm{s})=15.0\,\mathrm{m\,s^{-1}}.
-$$
-```
-::::
-
-::::{admonition} Practice problem 8 — Frequency tolerance
-:class: exercise practice
+**6. Frequency tolerance**
 
 Write a frequency interval centered on $440\,\mathrm{Hz}$ with a maximum deviation of $2\,\mathrm{Hz}$ as an absolute-value inequality.
 
-```{dropdown} Solution
+```{dropdown} Answers
 :class-container: etamu-dropdown
 
-The absolute difference from the central frequency measures the deviation. A maximum deviation of 2 Hz includes equality, so $|f-440\,\mathrm{Hz}|\le2\,\mathrm{Hz}$.
+1. $-7,3/8,7$ rational; $\sqrt5$ irrational; integers $-7,7$.
+
+2. $(-4,2]$.
+
+3. Intersection $[0,1]$; union $(-3,4)$.
+
+4. $1$.
+
+5. $15.0\,\mathrm{m/s}$.
+
+6. $|f-440\,\mathrm{Hz}|\le2\,\mathrm{Hz}$.
 ```
 ::::

@@ -3,6 +3,8 @@
 
 Polynomials are built from additions and integer powers of the independent variable. Rational functions are quotients of polynomials. These families are central to mathematical modeling because they can represent simple relationships directly or approximate more complicated ones.
 
+Roots describe where a polynomial vanishes, while multiplicity describes its local behavior near a root. For rational functions, distinguish excluded inputs from zeros: a canceled factor can produce a missing point rather than a vertical asymptote.
+
 ## Polynomials, roots, and multiplicity
 
 The powers and coefficients specify the polynomial, while its roots reveal where the graph meets the horizontal axis.
@@ -123,72 +125,24 @@ When a real object has $d_o>f$, the computed image distance is positive. For $0<
 
 ## Practice problems
 
-::::{admonition} Practice problem 1 — Degree and leading coefficient
+::::{admonition} Worked problems
 :class: exercise practice
 
-Identify the degree and leading coefficient of $-3x^4+2x^2-x+7$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-The largest exponent with a nonzero coefficient is 4. Its coefficient is $-3$, so the degree is 4 and the leading coefficient is $-3$.
-```
-::::
-
-::::{admonition} Practice problem 2 — Roots and multiplicities
-:class: exercise practice
-
-Find the roots and multiplicities of $P(x)=x(x-2)^3(x+1)^2$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Set each factor equal to zero and read its exponent to determine multiplicity. The roots are $0$ (one), $2$ (three), and $-1$ (two). The graph crosses at the first two roots and touches at the third.
-```
-::::
-
-::::{admonition} Practice problem 3 — End behavior
-:class: exercise practice
-
-Determine both end directions for $2x^5-4x^2$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-The leading term $2x^5$ dominates for large $|x|$. Its odd degree and positive coefficient imply that the left end falls and the right end rises.
-```
-::::
-
-::::{admonition} Practice problem 4 — Polynomial division
-:class: exercise practice
+**1. Polynomial division**
 
 Divide $x^3-1$ by $x-1$ and identify the excluded value of the quotient function.
 
-```{dropdown} Solution
+```{dropdown} Solution 1
 :class-container: etamu-dropdown
 
 Factor the difference of cubes: $x^3-1=(x-1)(x^2+x+1)$. Cancel the common factor to obtain $x^2+x+1$, but retain $x\ne1$ from the original denominator. The graph has a hole at $(1,3)$.
 ```
-::::
 
-::::{admonition} Practice problem 5 — Domain and intercepts
-:class: exercise practice
-
-Find the domain and intercepts of $(x-4)/(x+3)$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-The denominator vanishes at $-3$, so the domain is $\mathbb R\setminus\{-3\}$. Set the numerator to zero for the horizontal intercept $(4,0)$. Substitute $x=0$ for the vertical intercept $(0,-4/3)$.
-```
-::::
-
-::::{admonition} Practice problem 6 — Holes and asymptotes
-:class: exercise practice
+**2. Holes and asymptotes**
 
 Find any holes and vertical/horizontal asymptotes of $(x^2-9)/[(x-3)(x+1)]$.
 
-```{dropdown} Solution
+```{dropdown} Solution 2
 :class-container: etamu-dropdown
 
 Factor the numerator as $(x-3)(x+3)$ and cancel the common factor, retaining $x\ne3,-1$. The reduced expression is
@@ -199,41 +153,60 @@ $$
 
 At $x=3$ its value is $3/2$, giving a hole at $(3,3/2)$. The remaining denominator zero gives the vertical asymptote $x=-1$. The remainder term $2/(x+1)$ tends to zero at large $|x|$, so the horizontal asymptote is $y=1$.
 ```
-::::
 
-::::{admonition} Practice problem 7 — Oblique asymptote
-:class: exercise practice
+**3. Oblique asymptote**
 
 Find the oblique asymptote of $(x^2+1)/(x-1)$ using division.
 
-```{dropdown} Solution
+```{dropdown} Solution 3
 :class-container: etamu-dropdown
 
 Polynomial division gives $x^2+1=(x-1)(x+1)+2$. Thus the quotient function is $x+1+2/(x-1)$ for $x\ne1$. The remainder term tends to zero as $|x|$ increases, so the oblique asymptote is $y=x+1$.
 ```
+
 ::::
 
-::::{admonition} Practice problem 8 — Inverse-square scaling
+::::{admonition} Independent practice problems
 :class: exercise practice
+
+**1. Degree and leading coefficient**
+
+Identify the degree and leading coefficient of $-3x^4+2x^2-x+7$.
+
+**2. Roots and multiplicities**
+
+Find the roots and multiplicities of $P(x)=x(x-2)^3(x+1)^2$.
+
+**3. End behavior**
+
+Determine both end directions for $2x^5-4x^2$.
+
+**4. Domain and intercepts**
+
+Find the domain and intercepts of $(x-4)/(x+3)$.
+
+**5. Inverse-square scaling**
 
 For the inverse-square model above, by what factor does the force change when the separation triples?
 
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-The force is proportional to $r^{-2}$. Replacing $r$ with $3r$ multiplies the force by $1/3^2=1/9$.
-```
-::::
-
-::::{admonition} Practice problem 9 — Thin lens
-:class: exercise practice
+**6. Thin lens**
 
 A lens has $f=10\,\mathrm{cm}$. Compute $d_i$ for $d_o=30\,\mathrm{cm}$ and $d_o=5\,\mathrm{cm}$.
 
-```{dropdown} Solution
+```{dropdown} Answers
 :class-container: etamu-dropdown
 
-Use $d_i=fd_o/(d_o-f)$. For $d_o=30\,\mathrm{cm}$, substitution gives $10(30)/(30-10)=15\,\mathrm{cm}$. For $d_o=5\,\mathrm{cm}$, it gives $10(5)/(5-10)=-10\,\mathrm{cm}$. The negative image distance indicates a virtual image.
+1. Degree $4$; leading coefficient $-3$.
+
+2. $0$ (1), $2$ (3), $-1$ (2); crosses at $0,2$, touches at $-1$.
+
+3. Left end falls; right end rises.
+
+4. Domain $\mathbb R\setminus\{-3\}$; intercepts $(4,0),(0,-4/3)$.
+
+5. $1/9$.
+
+6. $15\,\mathrm{cm}$; $-10\,\mathrm{cm}$.
 ```
 ::::
 

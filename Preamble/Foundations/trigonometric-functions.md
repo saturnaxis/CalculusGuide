@@ -3,6 +3,8 @@
 
 Trigonometric functions describe directions, projections, rotations, and periodic phenomena. Although their names originate in triangle geometry, their most useful definitions for calculus are based on the unit circle. The companion [trigonometric identities](trigonometric-identities.md) page collects formulas for direct lookup, and [applications of trigonometry](trigonometric-applications.md) develops their use in physics.
 
+Trigonometric functions describe signed projections and repeat as the angle advances through complete revolutions. Inverse trigonometric functions return a principal angle rather than every possible angle; solving a trigonometric equation requires considering the full requested interval.
+
 ## Angles and radians
 
 An angle in standard position has its vertex at the origin and its initial ray along the positive horizontal axis. Counterclockwise rotation is positive. One revolution is $360^\circ=2\pi\,\mathrm{rad}$. An angle expressed in radians is the ratio of signed arc length to radius,
@@ -46,12 +48,6 @@ $$
 
 For an acute angle in a right triangle, $\sin\theta$ is opposite over hypotenuse and $\cos\theta$ is adjacent over hypotenuse. On a circle of radius $r>0$, $x=r\cos\theta$, $y=r\sin\theta$. This generalizes the triangle ratios to all real angles.
 
-:::{figure} ../../_static/figures/unit-projections.png
-:alt: A unit radius forms a right triangle with horizontal leg cosine and vertical leg sine.
-:width: 390px
-
-The radius has length one. Read the horizontal leg first to locate the point, then the vertical leg to recover its height.
-:::
 
 For a circle of any radius, divide each signed coordinate by $r$ to recover the unit circle. The ratio of the two coordinates gives the slope of the ray. Each row below pairs a ratio with its reciprocal.
 
@@ -69,9 +65,16 @@ Here $(x,y)$ lies on a circle of radius $r>0$. The denominators must be nonzero.
 
 Sine is the vertical projection and cosine the horizontal projection. In the first quadrant both are positive; in the second only sine is positive; in the third both are negative; in the fourth only cosine is positive. The tangent is positive exactly when sine and cosine have the same nonzero sign. The reciprocal functions have the signs of their denominators.
 
-::::{admonition} Interactive — Unit circle and periodic functions
-:class: interactive
+:::::{tab-set}
+::::{tab-item} Figure
+:::{figure} ../../_static/figures/unit-projections.png
+:alt: A unit radius forms a right triangle with horizontal leg cosine and vertical leg sine.
+:width: 390px
 
+The radius has length one. Read the horizontal leg first to locate the point, then the vertical leg to recover its height.
+:::
+::::
+::::{tab-item} Interactive demonstration
 Move the angle through positive and negative revolutions. The two coordinate projections and the sine and cosine curves show the same signed values. At $\theta=\pi/2$ the horizontal projection vanishes, the vertical projection is $1$, and the tangent is undefined.
 
 ```{raw} html
@@ -81,6 +84,7 @@ Move the angle through positive and negative revolutions. The two coordinate pro
 
 For a static reference, see the special-angle table below. The interactive samples angles in degree increments and displays their radian equivalents.
 ::::
+:::::
 
 (trig-special-angles)=
 ### Special angles
@@ -273,162 +277,109 @@ Find the times $0\le t<2\,\mathrm s$ at which $\cos[(2\pi\,\mathrm{s^{-1}})t+\pi
 
 ## Practice problems
 
-::::{admonition} Practice problem 1 — Changing angular units
+::::{admonition} Worked problems
 :class: exercise practice
 
-Convert $225^\circ$ to radians and $-2\pi/3$ to degrees.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-A half turn measures both $\pi$ radians and $180^\circ$. Multiply $225$ by $\pi/180$ to get $5\pi/4$ radians. For the reverse conversion, $(-2\pi/3)(180^\circ/\pi)=-120^\circ$. The negative sign preserves the sense of rotation.
-```
-::::
-
-::::{admonition} Practice problem 2 — A circular sector
-:class: exercise practice
-
-Find the arc length and sector area for $r=2\,\mathrm m$, $\theta=\pi/3$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-The sector occupies $(\pi/3)/(2\pi)=1/6$ of the disk. Take one sixth of $2\pi r$ for the arc, $2\pi/3\,\mathrm m$, and one sixth of $\pi r^2$ for the area, $2\pi/3\,\mathrm{m^2}$. The units distinguish the two results.
-```
-::::
-
-::::{admonition} Practice problem 3 — Reference angles
-:class: exercise practice
-
-Evaluate $\sin(7\pi/6)$, $\cos(7\pi/6)$, and $\tan(7\pi/6)$ exactly.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-The angle is $\pi+\pi/6$, in quadrant III. Both projections reverse sign relative to $\pi/6$, giving sine $-1/2$ and cosine $-\sqrt3/2$. Their ratio gives tangent $1/\sqrt3$.
-```
-::::
-
-::::{admonition} Practice problem 4 — Reciprocal functions
-:class: exercise practice
-
-Find $\sec(3\pi/4)$ and $\csc(3\pi/4)$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-At $3\pi/4$ the unit circle point is $(-\sqrt2/2,\sqrt2/2)$. Invert the horizontal coordinate for $\sec(3\pi/4)=-\sqrt2$ and the vertical one for $\csc(3\pi/4)=\sqrt2$.
-```
-::::
-
-::::{admonition} Practice problem 5 — Poles of cotangent
-:class: exercise practice
-
-At which angles in $[0,2\pi)$ is $\cot\theta$ undefined?
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Write $\cot\theta=\cos\theta/\sin\theta$. Its denominator vanishes on the horizontal axis, at $0$ and $\pi$ in this interval. The right endpoint $2\pi$ is excluded.
-```
-::::
-
-::::{admonition} Practice problem 6 — A compressed tangent graph
-:class: exercise practice
+**1. A compressed tangent graph**
 
 Find the domain of $\tan(2x)$.
 
-```{dropdown} Solution
+```{dropdown} Solution 1
 :class-container: etamu-dropdown
 
 Tangent fails when its cosine denominator vanishes. Set $2x=\pi/2+n\pi$ and divide the whole equation by two. The domain contains all real numbers except $x=\pi/4+n\pi/2$ for integers $n$.
 ```
-::::
 
-::::{admonition} Practice problem 7 — Selecting principal angles
-:class: exercise practice
+**2. Selecting principal angles**
 
 Evaluate $\cos^{-1}(-1/2)$ and $\sin^{-1}(-\sqrt2/2)$.
 
-```{dropdown} Solution
+```{dropdown} Solution 2
 :class-container: etamu-dropdown
 
 For arccosine, choose the angle in $[0,\pi]$ with horizontal projection $-1/2$, namely $2\pi/3$. For arcsine use $[-\pi/2,\pi/2]$. The required negative vertical projection occurs at $-\pi/4$.
 ```
-::::
 
-::::{admonition} Practice problem 8 — Returning to the principal interval
-:class: exercise practice
-
-Evaluate $\tan^{-1}(\tan(3\pi/4))$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Tangent repeats every $\pi$. Subtract $\pi$ from $3\pi/4$ to obtain $-\pi/4$, which lies in the range of arctangent and has the same tangent. The result is $-\pi/4$.
-```
-::::
-
-::::{admonition} Practice problem 9 — Two points at one height
-:class: exercise practice
+**3. Two points at one height**
 
 Solve $\sin\theta=-1/2$ for $0\le\theta<2\pi$.
 
-```{dropdown} Solution
+```{dropdown} Solution 3
 :class-container: etamu-dropdown
 
 The reference angle for a sine of magnitude $1/2$ is $\pi/6$. Negative height selects quadrants III and IV. The angles are $\pi+\pi/6=7\pi/6$ and $2\pi-\pi/6=11\pi/6$.
 ```
-::::
 
-::::{admonition} Practice problem 10 — Counting zeros
-:class: exercise practice
-
-Solve $\cos(2\theta)=0$ for $0\le\theta<2\pi$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-As $\theta$ covers one turn, $2\theta$ covers two. Solve $2\theta=\pi/2+n\pi$ and keep $n=0,1,2,3$. This gives $\pi/4$, $3\pi/4$, $5\pi/4$ and $7\pi/4$.
-```
-::::
-
-::::{admonition} Practice problem 11 — Reading a cosine model
-:class: exercise practice
+**4. Reading a cosine model**
 
 For $y(t)=2\cos(3\pi t-\pi/4)+1$ with time in seconds, give amplitude, equilibrium, period, frequency, time shift, and range.
 
-```{dropdown} Solution
+```{dropdown} Solution 4
 :class-container: etamu-dropdown
 
 Factor the phase as $3\pi(t-1/12)$ with $t$ in seconds. The shift is $1/12\,\mathrm s$ to the right. One cycle takes $T=2\pi/(3\pi)\,\mathrm s=2/3\,\mathrm s$, giving $f=1/T=1.5\,\mathrm{Hz}$. The amplitude $2$ puts the extrema two units on either side of equilibrium $1$, giving range $[-1,3]$.
 ```
+
 ::::
 
-::::{admonition} Practice problem 12 — Placing a maximum
+::::{admonition} Independent practice problems
 :class: exercise practice
+
+**1. Changing angular units**
+
+Convert $225^\circ$ to radians and $-2\pi/3$ to degrees.
+
+**2. A circular sector**
+
+Find the arc length and sector area for $r=2\,\mathrm m$, $\theta=\pi/3$.
+
+**3. Reference angles**
+
+Evaluate $\sin(7\pi/6)$, $\cos(7\pi/6)$, and $\tan(7\pi/6)$ exactly.
+
+**4. Reciprocal functions**
+
+Find $\sec(3\pi/4)$ and $\csc(3\pi/4)$.
+
+**5. Poles of cotangent**
+
+At which angles in $[0,2\pi)$ is $\cot\theta$ undefined?
+
+**6. Returning to the principal interval**
+
+Evaluate $\tan^{-1}(\tan(3\pi/4))$.
+
+**7. Counting zeros**
+
+Solve $\cos(2\theta)=0$ for $0\le\theta<2\pi$.
+
+**8. Placing a maximum**
 
 Find a cosine model with positive amplitude $4\,\mathrm{cm}$, period $0.20\,\mathrm s$, equilibrium $0$, and a maximum at $t=0.05\,\mathrm s$.
 
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-A positive cosine peaks at zero phase. Measure time from the requested peak and use $\omega=2\pi/T=10\pi\,\mathrm{s^{-1}}$. One model is
-
-$$
-x(t)=(4\,\mathrm{cm})\cos[(10\pi\,\mathrm{s^{-1}})(t-0.05\,\mathrm s)].
-$$
-```
-::::
-
-::::{admonition} Practice problem 13 — First equilibrium crossing
-:class: exercise practice
+**9. First equilibrium crossing**
 
 For $x(t)=(0.10\,\mathrm m)\cos[(5\pi\,\mathrm{s^{-1}})t]$, when does it first reach $x=0$ after $t=0$?
 
-```{dropdown} Solution
+```{dropdown} Answers
 :class-container: etamu-dropdown
 
-The motion starts at its positive maximum. The first zero is a quarter cycle later, when the phase reaches $\pi/2$. Dividing by $5\pi\,\mathrm{s^{-1}}$ gives $t=0.10\,\mathrm s$.
+1. $5\pi/4$; $-120^\circ$.
+
+2. Arc $2\pi/3\,\mathrm m$; area $2\pi/3\,\mathrm{m^2}$.
+
+3. $-1/2,-\sqrt3/2,1/\sqrt3$.
+
+4. $-\sqrt2,\sqrt2$.
+
+5. $0,\pi$.
+
+6. $-\pi/4$.
+
+7. $\pi/4,3\pi/4,5\pi/4,7\pi/4$.
+
+8. $x(t)=(4\,\mathrm{cm})\cos[(10\pi\,\mathrm{s^{-1}})(t-0.05\,\mathrm s)]$.
+
+9. $0.10\,\mathrm s$.
 ```
 ::::

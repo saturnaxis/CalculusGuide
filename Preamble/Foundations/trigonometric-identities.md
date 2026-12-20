@@ -6,6 +6,8 @@ These formulas are collected here for quick reference. They are used throughout 
 Use radians unless stated otherwise. Angles $A$, $B$, and $\theta$ denote real numbers; $n$ is an integer. A formula with a denominator requires that denominator to be nonzero, and a simplification does not extend the original domain. The notation $\sin^2\theta$ means $(\sin\theta)^2$.
 
 (trig-id-reciprocal)=
+An identity is an equality valid throughout its common domain, unlike an equation that holds only for selected inputs. When rewriting an expression using an identity, retain any original denominator restrictions even if the simplified expression is defined more widely.
+
 ## Reciprocal and quotient identities
 
 When a fraction contains several trigonometric functions, writing everything in terms of sine and cosine often exposes a common factor. Check the denominators before cancelling.
@@ -437,104 +439,24 @@ If $C=D$, the oscillating term disappears and $E=C$ for all angles. This reveals
 (trig-id-practice)=
 ## Practice problems
 
-::::{admonition} Practice problem 1 — Keeping the original domain
+::::{admonition} Worked problems
 :class: exercise practice
 
-Simplify $\sin\theta\csc\theta$ and state its domain.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Replace cosecant by $1/\sin\theta$. The factors cancel to give $1$ wherever the original expression exists. At $\theta=n\pi$ the reciprocal is undefined, so these angles remain excluded for every integer $n$.
-```
-::::
-
-::::{admonition} Practice problem 2 — Simplifying a quotient
-:class: exercise practice
+**1. Simplifying a quotient**
 
 Simplify $(\sec^2\theta-1)/\tan\theta$, retaining the original exclusions.
 
-```{dropdown} Solution
+```{dropdown} Solution 1
 :class-container: etamu-dropdown
 
 Use $\sec^2\theta-1=\tan^2\theta$. Cancelling one factor gives $\tan\theta$. The original quotient also requires tangent to be finite and nonzero. Exclude both axis directions, or $\theta=n\pi/2$ for any integer $n$.
 ```
-::::
 
-::::{admonition} Practice problem 3 — Reversing an angle
-:class: exercise practice
-
-Simplify $\cos(-\theta)\sin(-\theta)$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Cosine is even and sine is odd, so only the sine changes sign. The product becomes $-\cos\theta\sin\theta=-\tfrac12\sin(2\theta)$ by the double-angle identity.
-```
-::::
-
-::::{admonition} Practice problem 4 — Reflection and rotation
-:class: exercise practice
-
-Evaluate $\sin(\pi-\pi/6)$ and $\cos(\pi+\pi/3)$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Reflection across the vertical axis preserves height, so $\sin(\pi-\pi/6)=\sin(\pi/6)=1/2$. A half turn reverses the horizontal coordinate, giving
-
-$$
-\cos(\pi+\pi/3)=-\cos(\pi/3)=-1/2.
-$$
-```
-::::
-
-::::{admonition} Practice problem 5 — A complementary angle
-:class: exercise practice
-
-Write $\sec(\pi/2-\theta)$ as a single function of $\theta$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Express secant as a reciprocal. The cofunction identity gives $\cos(\pi/2-\theta)=\sin\theta$, so the result is $1/\sin\theta=\csc\theta$ wherever $\sin\theta\ne0$.
-```
-::::
-
-::::{admonition} Practice problem 6 — A difference of familiar angles
-:class: exercise practice
-
-Find $\cos(15^\circ)$ exactly.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Write $15^\circ=45^\circ-30^\circ$. The cosine difference rule adds the two products, giving
-
-$$
-(\sqrt2/2)(\sqrt3/2)+(\sqrt2/2)(1/2)=(\sqrt6+\sqrt2)/4.
-$$
-```
-::::
-
-::::{admonition} Practice problem 7 — A tangent sum
-:class: exercise practice
-
-Use the sum identity to find $\tan(75^\circ)$ exactly.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Use $75^\circ=45^\circ+30^\circ$. Substituting the two tangents gives $(1+1/\sqrt3)/(1-1/\sqrt3)$. Multiply top and bottom by $\sqrt3$, then rationalize $(\sqrt3+1)/(\sqrt3-1)$ to obtain $2+\sqrt3$.
-```
-::::
-
-::::{admonition} Practice problem 8 — Choosing the sign of cosine
-:class: exercise practice
+**2. Choosing the sign of cosine**
 
 If $\sin\theta=3/5$ and $\theta$ is in quadrant II, find $\sin2\theta$ and $\cos2\theta$.
 
-```{dropdown} Solution
+```{dropdown} Solution 2
 :class-container: etamu-dropdown
 
 The Pythagorean identity gives $|\cos\theta|=4/5$. Quadrant II selects $-4/5$. Thus
@@ -546,106 +468,28 @@ $$
 \end{aligned}
 $$
 ```
-::::
 
-::::{admonition} Practice problem 9 — Doubling the entire phase
-:class: exercise practice
-
-Reduce $\sin^2(3x)$ to a constant and a single cosine.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Use $\sin^2 u=(1-\cos 2u)/2$ with $u=3x$. Doubling the argument gives $6x$, so the result is $(1-\cos 6x)/2$.
-```
-::::
-
-::::{admonition} Practice problem 10 — Two stages of power reduction
-:class: exercise practice
+**3. Two stages of power reduction**
 
 Reduce $\sin^2\theta\cos^2\theta$ to a constant and a cosine.
 
-```{dropdown} Solution
+```{dropdown} Solution 3
 :class-container: etamu-dropdown
 
 Group the product as $(\sin\theta\cos\theta)^2$. The double-angle rule turns this into $\tfrac14\sin^2(2\theta)$. Reducing the remaining square gives $(1-\cos4\theta)/8$.
 ```
-::::
 
-::::{admonition} Practice problem 11 — A half-angle sign
-:class: exercise practice
+**4. A half-angle sign**
 
 Find $\sin(5\pi/8)$ using a half-angle identity.
 
-```{dropdown} Solution
+```{dropdown} Solution 4
 :class-container: etamu-dropdown
 
 Double the given angle to get $5\pi/4$, whose cosine is $-\sqrt2/2$. The half-angle formula gives $\sin^2(5\pi/8)=(2+\sqrt2)/4$. The angle $5\pi/8$ lies in quadrant II, so take the positive root $\sqrt{2+\sqrt2}/2$.
 ```
-::::
 
-::::{admonition} Practice problem 12 — Two frequencies from a product
-:class: exercise practice
-
-Express $6\cos(4t)\cos(7t)$ as a sum.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-The product of cosines gives half the sum of cosines at the difference and sum of the arguments. Because cosine is even, $\cos(-3t)=\cos(3t)$. The result is $3\cos(3t)+3\cos(11t)$.
-```
-::::
-
-::::{admonition} Practice problem 13 — Factoring a sine difference
-:class: exercise practice
-
-Express $\sin(8x)-\sin(2x)$ as a product.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-The half-sum is $5x$ and the half-difference is $3x$. For a sine difference, put the half-sum in cosine and the half-difference in sine. This gives $2\cos(5x)\sin(3x)$.
-```
-::::
-
-::::{admonition} Practice problem 14 — Factoring a cosine difference
-:class: exercise practice
-
-Express $\cos(9x)-\cos(3x)$ as a product.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-The half-sum and half-difference are $6x$ and $3x$. Subtracting the cosine addition formulas leaves the negative sine product $-2\sin(6x)\sin(3x)$.
-```
-::::
-
-::::{admonition} Practice problem 15 — Isolating a cubic power
-:class: exercise practice
-
-Rewrite $\cos^3x$ as a sum of cosines of multiple angles.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Start with $\cos3x=4\cos^3x-3\cos x$. Add $3\cos x$ to both sides and divide by four to obtain $\cos^3x=(3\cos x+\cos3x)/4$.
-```
-::::
-
-::::{admonition} Practice problem 16 — Rational forms
-:class: exercise practice
-
-If $u=\tan(\theta/2)=2$, find $\sin\theta$ and $\cos\theta$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Both fractions have denominator $1+u^2=5$. The sine numerator is $2u=4$ and the cosine numerator is $1-u^2=-3$. Thus $\sin\theta=4/5$ and $\cos\theta=-3/5$.
-```
-::::
-
-::::{admonition} Practice problem 17 — Length of a sum
-:class: exercise practice
+**5. Length of a sum**
 
 Prove that
 
@@ -656,7 +500,7 @@ $$
 \end{aligned}
 $$
 
-```{dropdown} Solution
+```{dropdown} Solution 5
 :class-container: etamu-dropdown
 
 Expand both squares. Pair the squared terms for each angle using $\sin^2 A+\cos^2 A=1$ and the same relation for $B$. Together they contribute $2$. The cross terms give
@@ -667,22 +511,91 @@ $$
 
 proving the result.
 ```
+
 ::::
 
-::::{admonition} Practice problem 18 — Constant and oscillating terms
+::::{admonition} Independent practice problems
 :class: exercise practice
+
+**1. Keeping the original domain**
+
+Simplify $\sin\theta\csc\theta$ and state its domain.
+
+**2. Reversing an angle**
+
+Simplify $\cos(-\theta)\sin(-\theta)$.
+
+**3. Reflection and rotation**
+
+Evaluate $\sin(\pi-\pi/6)$ and $\cos(\pi+\pi/3)$.
+
+**4. A complementary angle**
+
+Write $\sec(\pi/2-\theta)$ as a single function of $\theta$.
+
+**5. A difference of familiar angles**
+
+Find $\cos(15^\circ)$ exactly.
+
+**6. A tangent sum**
+
+Use the sum identity to find $\tan(75^\circ)$ exactly.
+
+**7. Doubling the entire phase**
+
+Reduce $\sin^2(3x)$ to a constant and a single cosine.
+
+**8. Two frequencies from a product**
+
+Express $6\cos(4t)\cos(7t)$ as a sum.
+
+**9. Factoring a sine difference**
+
+Express $\sin(8x)-\sin(2x)$ as a product.
+
+**10. Factoring a cosine difference**
+
+Express $\cos(9x)-\cos(3x)$ as a product.
+
+**11. Isolating a cubic power**
+
+Rewrite $\cos^3x$ as a sum of cosines of multiple angles.
+
+**12. Rational forms**
+
+If $u=\tan(\theta/2)=2$, find $\sin\theta$ and $\cos\theta$.
+
+**13. Constant and oscillating terms**
 
 Rewrite $K_0\sin^2\theta+U_0\cos^2\theta$ so its constant and oscillating parts are apparent. Under what condition is it independent of $\theta$?
 
-```{dropdown} Solution
+```{dropdown} Answers
 :class-container: etamu-dropdown
 
-Replace each square by its power-reduction formula. The constant halves add, while the cosine terms have opposite signs. This yields
+1. $1$, $\theta\ne n\pi$.
 
-$$
-(K_0+U_0)/2+[(U_0-K_0)/2]\cos(2\theta).
-$$
+2. $-\tfrac12\sin(2\theta)$.
 
-The coefficient of the varying term vanishes exactly when $K_0=U_0$.
+3. $1/2$; $-1/2$.
+
+4. $\csc\theta$, $\sin\theta\ne0$.
+
+5. $(\sqrt6+\sqrt2)/4$.
+
+6. $2+\sqrt3$.
+
+7. $(1-\cos6x)/2$.
+
+8. $3\cos(3t)+3\cos(11t)$.
+
+9. $2\cos(5x)\sin(3x)$.
+
+10. $-2\sin(6x)\sin(3x)$.
+
+11. $(3\cos x+\cos3x)/4$.
+
+12. $\sin\theta=4/5$, $\cos\theta=-3/5$.
+
+13. $(K_0+U_0)/2+[(U_0-K_0)/2]\cos(2\theta)$; $K_0=U_0$.
 ```
 ::::

@@ -3,6 +3,8 @@
 
 To solve an equation is to find all values for which the two sides agree, within the original domain. Equivalent operations preserve the solution set. Squaring both sides or multiplying by an expression that can vanish may produce extra candidate solutions; division by such an expression may lose solutions.
 
+Solving an equation means finding every admissible input that makes both sides equal. Reversible operations preserve the solution set; squaring or multiplying by a potentially zero expression may not. Substitution into the original equation is therefore an important final check.
+
 ## Linear and quadratic equations
 
 For $ax+b=c$ with $a\ne0$, $x=(c-b)/a$. If $a=0$, the equation has every real number as a solution if $b=c$, and none otherwise.
@@ -131,60 +133,24 @@ For $F=12\,\mathrm N$, $m_1=2\,\mathrm{kg}$ and $m_2=4\,\mathrm{kg}$, the result
 
 ## Practice problems
 
-::::{admonition} Practice problem 1 — Linear equation
+::::{admonition} Worked problems
 :class: exercise practice
 
-Solve $5x-7=2x+8$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Subtract $2x$ from both sides and add 7 to obtain $3x=15$. Dividing by 3 gives $x=5$.
-```
-::::
-
-::::{admonition} Practice problem 2 — Factoring
-:class: exercise practice
-
-Solve $x^2-4x-5=0$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Find two numbers with product $-5$ and sum $-4$: $-5$ and $1$. Factor as $(x-5)(x+1)=0$. The zero-product property gives $x=5$ or $x=-1$.
-```
-::::
-
-::::{admonition} Practice problem 3 — Discriminant
-:class: exercise practice
-
-Solve $2x^2+4x+3=0$ over the real numbers.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Compute the discriminant: $D=4^2-4(2)(3)=-8$. Since it is negative, the quadratic has no real roots.
-```
-::::
-
-::::{admonition} Practice problem 4 — Rational equation
-:class: exercise practice
+**1. Rational equation**
 
 Solve $1/(x-2)=2/(x+1)$.
 
-```{dropdown} Solution
+```{dropdown} Solution 1
 :class-container: etamu-dropdown
 
 Exclude $x=2,-1$ before multiplying by the common denominator. This gives $x+1=2(x-2)$, hence $x=5$. It is allowed and both original sides equal $1/3$.
 ```
-::::
 
-::::{admonition} Practice problem 5 — Radical equation
-:class: exercise practice
+**2. Radical equation**
 
 Solve $\sqrt{x+2}=x$ over the real numbers.
 
-```{dropdown} Solution
+```{dropdown} Solution 2
 :class-container: etamu-dropdown
 
 The right side must be nonnegative, so $x\ge0$. Squaring gives
@@ -195,71 +161,66 @@ $$
 
 Reject $-1$ and check $\sqrt{2+2}=2$. Thus $x=2$.
 ```
-::::
 
-::::{admonition} Practice problem 6 — Reversing inequalities
-:class: exercise practice
-
-Solve $-3x+6>12$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Subtract 6 to obtain $-3x>6$. Dividing by $-3$ reverses the inequality, giving $x<-2$.
-```
-::::
-
-::::{admonition} Practice problem 7 — Polynomial inequality
-:class: exercise practice
-
-Solve $(x-3)(x+2)\le0$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-The factors vanish at $-2$ and $3$. Their product is negative between these roots and positive outside. Include both roots because equality is allowed: $[-2,3]$.
-```
-::::
-
-::::{admonition} Practice problem 8 — Rational inequality
-:class: exercise practice
+**3. Rational inequality**
 
 Solve $(x+4)/(x-1)<0$.
 
-```{dropdown} Solution
+```{dropdown} Solution 3
 :class-container: etamu-dropdown
 
 The numerator vanishes at $-4$ and the denominator at $1$. The factors have opposite signs only between these points. Exclude both endpoints (strict inequality and undefined denominator), giving $(-4,1)$.
 ```
+
 ::::
 
-::::{admonition} Practice problem 9 — Simultaneous equations
+::::{admonition} Independent practice problems
 :class: exercise practice
+
+**1. Linear equation**
+
+Solve $5x-7=2x+8$.
+
+**2. Factoring**
+
+Solve $x^2-4x-5=0$.
+
+**3. Discriminant**
+
+Solve $2x^2+4x+3=0$ over the real numbers.
+
+**4. Reversing inequalities**
+
+Solve $-3x+6>12$.
+
+**5. Polynomial inequality**
+
+Solve $(x-3)(x+2)\le0$.
+
+**6. Simultaneous equations**
 
 Solve $3x+2y=16$ and $x-y=2$.
 
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-From the second equation, $x=y+2$. Substitute into the first to obtain $5y+6=16$, so $y=2$ and $x=4$. Both original equations hold at $(4,2)$.
-```
-::::
-
-::::{admonition} Practice problem 10 — Particle position
-:class: exercise practice
+**7. Particle position**
 
 A particle's position in metres is $x=4+3t-t^2$ with $t$ in seconds. At what nonnegative time is $x=0$?
 
-```{dropdown} Solution
+```{dropdown} Answers
 :class-container: etamu-dropdown
 
-Set the position to zero and multiply by $-1$:
+1. $x=5$.
 
-$$
-t^2-3t-4=(t-4)(t+1)=0.
-$$
+2. $x=5,-1$.
 
-The roots are $4$ and $-1$ seconds. Only $t=4\,\mathrm s$ satisfies the nonnegative-time restriction.
+3. $D=-8$; no real roots.
+
+4. $x<-2$.
+
+5. $[-2,3]$.
+
+6. $x=4$, $y=2$.
+
+7. $4\,\mathrm s$.
 ```
 ::::
 

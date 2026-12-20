@@ -8,7 +8,7 @@ This is a traditional calculus reference for undergraduate physics students and 
 2. **Complete mathematical coverage.** Cover the conventional Calculus I–III topics regardless of local omissions. Include differential equations at survey depth and connect them to physics. The local calendar is advisory, not the architecture of the book.
 3. **One canonical treatment.** Introduce a concise preview when an application precedes formal instruction. Link back to the full topic instead of silently teaching it twice. Make extensions from scalar to vector and multivariable calculus explicit.
 4. **Mathematical accuracy and physical modeling.** Distinguish assumptions from results, finite changes from differentials, scalar from vector quantities, partial from total derivatives, and indefinite from definite integrals. Show domains and convergence conditions. In physical examples work symbolically first, substitute numbers last, and report units and interpretation.
-5. **Readable solutions.** Provide enough algebra for a reader to follow, including intermediate transformations and why a method is chosen. Add proofs appropriate to an undergraduate calculus text; technical extensions may be optional. Present separate formula references and a graduated set of exercises, with an independently expandable worked solution inside every problem box.
+5. **Readable solutions.** Provide enough algebra for a reader to follow, including intermediate transformations and why a method is chosen. Add proofs appropriate to an undergraduate calculus text; technical extensions may be optional. Present separate formula references and a graduated set of exercises, with grouped worked problems and a separate independent answer key.
 6. **Optional modern media.** JS interactives allow direct mathematical exploration, custom Manim animations communicate geometric and temporal processes, and curated external videos provide another explanation. All essential arguments and results remain in the text, and media never block access to the next page.
 7. **Visual continuity.** Start with the actual PHYS 2425 course stylesheet and existing book theme. Keep ETAMU blue/gold, readable equations and layout, recognizable exercise boxes and expandable solutions. Introduce only necessary guide-specific styles, without course-specific branding or analytics reuse.
 8. **Original and attributable.** Independently write prose, examples, problems, code, and illustrations. Use references for scope and verification. Do not distribute proprietary source books or import OpenStax adaptations into the BY-only material without checking the individual license.
@@ -40,3 +40,23 @@ Analytical explanations use traditional inverse trigonometric notation and expli
 ## Compact responsive interactives
 
 Prioritize the mathematical visualization. Where the graph remains legible, place compact controls and numerical readouts beside it on wider embedded frames; stack the visualization above controls on narrow frames. Choose breakpoints based on iframe width and content, not device names. Preserve native keyboard controls, readable labels, touch targets, reset access and automatic frame sizing. Avoid duplicated controls and unnecessary vertical space. Check both layouts and color modes; use wider graphs when the mathematics requires them.
+
+## Selective tab-sets
+
+Group alternative representations of the same mathematical concept (for example a static figure and its interactive) using native Sphinx Design tab-sets. Default to the static figure; preserve its caption, numbering and reference labels. Keep sequential explanations and essential derivations outside tabs. Use short labels, responsive controls and accessible native tab behavior; verify hidden iframe activation, resizing, theme and keyboard access. Do not use tabs merely to conceal unrelated material.
+
+## Complete, concise conceptual exposition
+
+Explain each concept in connected prose: motivation, mathematical meaning, interpretation, conditions, limitations and relevant applications where appropriate. Do not impose repetitive headings for these elements. Expand thin explanations modestly; prioritize understanding over length or additional examples. Distinguish numerical or graphical evidence from proof.
+
+## Display-style limits
+
+Use `\displaystyle\lim` in inline mathematics throughout the book so the approach condition appears beneath the operator. Ordinary display equations already use display style. Check compact tables, captions, tab-sets and exercises for clipping and line spacing.
+
+## Progressive exercise independence
+
+Use visible embedded examples, one grouped worked-problem admonition with independent solution dropdowns, and one independent-practice admonition with a shared concise answer key. Existing Foundations solutions must be preserved until individually reviewed for migration.
+
+### Retroactive design consistency
+
+When adopting a new design or pedagogical standard, audit previously completed material, including the unnumbered Foundations preamble, and apply relevant changes before closing the release. Preserve mathematical coverage and keep proof-oriented exercises with full solutions where an answer alone would not suffice.

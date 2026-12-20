@@ -4,6 +4,8 @@
 A large fraction of the trigonometry used in physics can be reduced to geometry, sums of angles, and combinations of sinusoids. This section applies the [trigonometric functions](trigonometric-functions.md) and [identity reference](trigonometric-identities.md) to several recurring calculations. These are algebraic and geometric previews; the dynamical models that produce them are developed in physics and the later calculus chapters.
 
 (trig-components)=
+The same trigonometric relationships describe geometric projections and periodic physical signals. Establish the angle convention first: a bearing, a Cartesian direction and a phase shift need not be measured from the same reference axis.
+
 ## Components and directions
 
 Before choosing a sine or a cosine, sketch the reference axis from which the angle is measured. The component along that axis is the adjacent projection. A bearing measured from north therefore puts cosine on the north component.
@@ -343,194 +345,135 @@ Using $5$ instead of $\pi/36$ in $L\theta$ would be a unit-conversion error, not
 
 ## Practice problems
 
-::::{admonition} Practice problem 1 — Force components
+::::{admonition} Worked problems
 :class: exercise practice
 
-A $16\,\mathrm N$ force points $210^\circ$ counterclockwise from positive $x$. Find its components.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-The force points into quadrant III with reference angle $30^\circ$, so both components are negative. Multiply the magnitude by $(-\sqrt3/2,-1/2)$ to get $(F_x,F_y)=(-8\sqrt3,-8)\,\mathrm N$.
-```
-::::
-
-::::{admonition} Practice problem 2 — Recovering a direction
-:class: exercise practice
+**1. Recovering a direction**
 
 A displacement has components $(-3,4)\,\mathrm m$. Find magnitude and direction measured counterclockwise from positive $x$, to the nearest degree.
 
-```{dropdown} Solution
+```{dropdown} Solution 1
 :class-container: etamu-dropdown
 
 The magnitude is $\sqrt{(-3)^2+4^2}\,\mathrm m=5\,\mathrm m$. The vector points left and up. Subtract the reference angle from a half turn to get $180^\circ-\tan^{-1}(4/3)\approx127^\circ$.
 ```
-::::
 
-::::{admonition} Practice problem 3 — A bearing from north
-:class: exercise practice
-
-A ship travels $10\,\mathrm{km}$ at bearing $30^\circ$ east of north. Find the east and north components.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-The angle starts at the north axis, so north is the adjacent leg. East is $(10\,\mathrm{km})\sin30^\circ=5\,\mathrm{km}$ and north is $(10\,\mathrm{km})\cos30^\circ=5\sqrt3\,\mathrm{km}$.
-```
-::::
-
-::::{admonition} Practice problem 4 — An obtuse triangle
-:class: exercise practice
+**2. An obtuse triangle**
 
 Two sides of a triangle are $8$ and $12$ with included angle $120^\circ$. Find the opposite side.
 
-```{dropdown} Solution
+```{dropdown} Solution 2
 :class-container: etamu-dropdown
 
 Two sides and their included angle call for the cosine law. Since $\cos120^\circ=-1/2$, the opposite side satisfies $a^2=8^2+12^2+96=304$. Take the positive length $a=4\sqrt{19}$.
 ```
-::::
 
-::::{admonition} Practice problem 5 — Height and area
-:class: exercise practice
-
-A triangle has sides $b=6$, $c=10$ and included angle $A=30^\circ$. Find its area.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Choose $c=10$ as the base. The perpendicular height is $b\sin A=6/2=3$. Half the base times the height gives $15$ square units.
-```
-::::
-
-::::{admonition} Practice problem 6 — Turning the point
-:class: exercise practice
-
-Rotate $(2,-1)$ actively through $\pi/2$. Find the new coordinates in the original axes.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-A counterclockwise quarter turn sends the positive horizontal direction up and the positive vertical direction left. Thus $(x,y)$ becomes $(-y,x)$, taking $(2,-1)$ to $(1,2)$.
-```
-::::
-
-::::{admonition} Practice problem 7 — Turning the axes
-:class: exercise practice
-
-Instead rotate the axes through $\pi/2$, holding $(2,-1)$ fixed. Find the new coordinates.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-The new horizontal axis points up, and the new vertical axis points left. Project the fixed point onto these axes to obtain $(y,-x)=(-1,-2)$. This reverses the sign of the angle used for the active rotation.
-```
-::::
-
-::::{admonition} Practice problem 8 — Weight on a slope
-:class: exercise practice
+**3. Weight on a slope**
 
 For an incline of $30^\circ$, express the gravitational components along uphill and outward normal in terms of $mg$.
 
-```{dropdown} Solution
+```{dropdown} Solution 3
 :class-container: etamu-dropdown
 
 Weight points downhill and into the surface relative to the chosen axes. Its downhill magnitude is $mg\sin30^\circ$ and its inward magnitude is $mg\cos30^\circ$. Both chosen components are negative, giving $F_{x'}=-mg/2$ and $F_{y'}=-\sqrt3mg/2$.
 ```
-::::
 
-::::{admonition} Practice problem 9 — Equal ranges
-:class: exercise practice
-
-An ideal projectile with speed $v_0$ launches at $20^\circ$. What other angle in $(0,90^\circ)$ gives the same range?
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Assuming negligible drag and equal launch and landing heights, the range is proportional to $\sin(2\theta)$. The supplementary angle to $40^\circ$ is $140^\circ$ and has the same sine. Divide by two to obtain $70^\circ$.
-```
-::::
-
-::::{admonition} Practice problem 10 — Quadrant of a phase
-:class: exercise practice
+**4. Quadrant of a phase**
 
 Combine $-5\cos\theta+5\sin\theta$ into a cosine with positive amplitude in the form $R\cos(\theta-\delta)$.
 
-```{dropdown} Solution
+```{dropdown} Solution 4
 :class-container: etamu-dropdown
 
 Expanding the shifted cosine gives $R\cos\delta=-5$ and $R\sin\delta=5$. The length of this coefficient pair is $5\sqrt2$ and its direction is in quadrant II. The result is $5\sqrt2\cos(\theta-3\pi/4)$.
 ```
-::::
 
-::::{admonition} Practice problem 11 — Partial cancellation
-:class: exercise practice
-
-Two equal-amplitude sinusoids have phase difference $2\pi/3$. What is the resultant amplitude in terms of the individual amplitude $A>0$?
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Two equal contributions combine with amplitude $2A|\cos(\Delta\phi/2)|$. The half-difference is $\pi/3$, so the resultant amplitude is $2A(1/2)=A$.
-```
-::::
-
-::::{admonition} Practice problem 12 — Beats between nearby tones
-:class: exercise practice
+**5. Beats between nearby tones**
 
 Two equal-amplitude tones have frequencies $398\,\mathrm{Hz}$ and $402\,\mathrm{Hz}$. Find the carrier and beat frequencies, and the beat period.
 
-```{dropdown} Solution
+```{dropdown} Solution 5
 :class-container: etamu-dropdown
 
 Average the frequencies to obtain the carrier, $400\,\mathrm{Hz}$. The beat frequency is the absolute difference, $4\,\mathrm{Hz}$, since both signs of the envelope produce loud peaks. Their spacing is $1/(4\,\mathrm{Hz})=0.25\,\mathrm s$.
 ```
-::::
 
-::::{admonition} Practice problem 13 — Effective current
-:class: exercise practice
-
-A sinusoidal current has peak magnitude $6\,\mathrm A$. What is its RMS value?
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Over a cycle the mean of the squared sine is $1/2$. The mean square current is therefore $36\,\mathrm{A^2}/2=18\,\mathrm{A^2}$. Taking its positive square root gives $3\sqrt2\,\mathrm A$.
-```
-::::
-
-::::{admonition} Practice problem 14 — An oscillation with an offset
-:class: exercise practice
+**6. An oscillation with an offset**
 
 Find the whole-period mean square of $q(t)=3+4\cos\omega t$, with nonzero $\omega$.
 
-```{dropdown} Solution
+```{dropdown} Solution 6
 :class-container: etamu-dropdown
 
 Expand the square to get $9+24\cos\omega t+16\cos^2\omega t$. Over a period the middle term averages to zero and the last averages to eight. The mean square is $17$ in squared units of $q$.
 ```
+
 ::::
 
-::::{admonition} Practice problem 15 — Checking an approximation
+::::{admonition} Independent practice problems
 :class: exercise practice
+
+**1. Force components**
+
+A $16\,\mathrm N$ force points $210^\circ$ counterclockwise from positive $x$. Find its components.
+
+**2. A bearing from north**
+
+A ship travels $10\,\mathrm{km}$ at bearing $30^\circ$ east of north. Find the east and north components.
+
+**3. Height and area**
+
+A triangle has sides $b=6$, $c=10$ and included angle $A=30^\circ$. Find its area.
+
+**4. Turning the point**
+
+Rotate $(2,-1)$ actively through $\pi/2$. Find the new coordinates in the original axes.
+
+**5. Turning the axes**
+
+Instead rotate the axes through $\pi/2$, holding $(2,-1)$ fixed. Find the new coordinates.
+
+**6. Equal ranges**
+
+An ideal projectile with speed $v_0$ launches at $20^\circ$. What other angle in $(0,90^\circ)$ gives the same range?
+
+**7. Partial cancellation**
+
+Two equal-amplitude sinusoids have phase difference $2\pi/3$. What is the resultant amplitude in terms of the individual amplitude $A>0$?
+
+**8. Effective current**
+
+A sinusoidal current has peak magnitude $6\,\mathrm A$. What is its RMS value?
+
+**9. Checking an approximation**
 
 For $\theta=0.20\,\mathrm{rad}$, find the absolute error of approximating $\sin\theta$ by $\theta$.
 
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Evaluate the sine in radians before rounding. Since $\sin(0.20)\approx0.19866933$, the absolute difference $|0.20-\sin(0.20)|$ is about $0.001331$. Here the linear approximation is slightly high.
-```
-::::
-
-::::{admonition} Practice problem 16 — A spot on a screen
-:class: exercise practice
+**10. A spot on a screen**
 
 A ray reaching a screen at distance $3\,\mathrm m$ has a small angle of $2^\circ$. Find the approximate displacement from the optical axis.
 
-```{dropdown} Solution
+```{dropdown} Answers
 :class-container: etamu-dropdown
 
-The right triangle gives $y=L\tan\theta$. Convert the angle to $\pi/90$ radians before using $\tan\theta\approx\theta$. The displacement is approximately $(3\,\mathrm m)(\pi/90)\approx0.105\,\mathrm m$.
+1. $(-8\sqrt3,-8)\,\mathrm N$.
+
+2. East $5\,\mathrm{km}$; north $5\sqrt3\,\mathrm{km}$.
+
+3. $15$ square units.
+
+4. $(1,2)$.
+
+5. $(-1,-2)$.
+
+6. $70^\circ$.
+
+7. $A$.
+
+8. $3\sqrt2\,\mathrm A$; mean square $18\,\mathrm{A^2}$.
+
+9. $0.001331$.
+
+10. $0.105\,\mathrm m$.
 ```
 ::::

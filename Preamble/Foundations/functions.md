@@ -3,6 +3,8 @@
 
 A function describes how one quantity depends on another. Position may depend on time, force on separation, or temperature on distance. An algebraic formula is one way to describe such a relationship; a table, a graph, and a piecewise rule are other ways.
 
+A function is a rule together with its domain, not merely a formula. Two identical formulas on different domains may describe different functions. This distinction becomes important when studying inverses, continuity and local rates of change.
+
 ## Domain, range, and graph
 
 Imagine reading a velocity graph from left to right. The times along the horizontal axis tell you when the model applies. The heights the curve actually reaches tell you which velocities occur. A horizontal stretch of the graph is perfectly acceptable because several times can have the same velocity.
@@ -157,122 +159,87 @@ For a nonzero increment $h$, the average rate between $x$ and $x+h$ is the diffe
 
 ## Practice problems
 
-::::{admonition} Practice problem 1 — Zeros of a denominator
+::::{admonition} Worked problems
 :class: exercise practice
 
-Find the domain of $f(x)=1/(x^2-16)$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Factor the denominator as $(x-4)(x+4)$. Either factor can make the quotient undefined, so remove both roots. The domain is $\mathbb R\setminus\{-4,4\}$.
-```
-::::
-
-::::{admonition} Practice problem 2 — A shifted square root
-:class: exercise practice
+**1. A shifted square root**
 
 Find the domain and range of $g(x)=\sqrt{x+1}-2$.
 
-```{dropdown} Solution
+```{dropdown} Solution 1
 :class-container: etamu-dropdown
 
 The square root requires $x+1\ge0$, giving the domain $[-1,\infty)$. Its smallest value is zero at $x=-1$. Subtracting two moves that minimum to $-2$ and leaves the function unbounded above, so the range is $[-2,\infty)$.
 ```
-::::
 
-::::{admonition} Practice problem 3 — Order of operations
-:class: exercise practice
-
-If $f(x)=2x+1$ and $g(x)=x^2$, compute both compositions.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-For $f\circ g$, square first and then double and add one, giving $2x^2+1$. For $g\circ f$, the entire output of $f$ gets squared. This gives $(2x+1)^2=4x^2+4x+1$.
-```
-::::
-
-::::{admonition} Practice problem 4 — Domain of a composition
-:class: exercise practice
-
-For $f(x)=1/x$ and $g(x)=x-3$, determine the domain of $f\circ g$.
-
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-The inner function accepts every real input. Its output becomes the denominator in $f(g(x))=1/(x-3)$. Exclude the input that makes $x-3=0$, leaving $(-\infty,3)\cup(3,\infty)$.
-```
-::::
-
-::::{admonition} Practice problem 5 — Undoing a linear rule
-:class: exercise practice
+**2. Undoing a linear rule**
 
 Find the inverse of $f(x)=3x-4$ over the reals.
 
-```{dropdown} Solution
+```{dropdown} Solution 2
 :class-container: etamu-dropdown
 
 Write $y=3x-4$. Undo the subtraction first by adding four, then divide by three. Since $x=(y+4)/3$, the inverse is $f^{-1}(x)=(x+4)/3$.
 ```
-::::
 
-::::{admonition} Practice problem 6 — Choosing an inverse branch
-:class: exercise practice
+**3. Choosing an inverse branch**
 
 Explain why $f(x)=|x|$ has no inverse over the entire real line. Give one restriction that makes it invertible.
 
-```{dropdown} Solution
+```{dropdown} Solution 3
 :class-container: etamu-dropdown
 
 Both $1$ and $-1$ produce the output $1$, so that output cannot identify a unique input. Restricting the domain to $[0,\infty)$ gives $f(x)=x$ there, with inverse $f^{-1}(x)=x$ for $x\ge0$.
 ```
+
 ::::
 
-::::{admonition} Practice problem 7 — Locating a vertex
+::::{admonition} Independent practice problems
 :class: exercise practice
+
+**1. Zeros of a denominator**
+
+Find the domain of $f(x)=1/(x^2-16)$.
+
+**2. Order of operations**
+
+If $f(x)=2x+1$ and $g(x)=x^2$, compute both compositions.
+
+**3. Domain of a composition**
+
+For $f(x)=1/x$ and $g(x)=x-3$, determine the domain of $f\circ g$.
+
+**4. Locating a vertex**
 
 Describe the transformations and vertex of $y=2(x+3)^2-1$.
 
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-The square is smallest when $x+3=0$. The graph of $x^2$ shifts left three units, stretches vertically by a factor of two and moves down one unit. Its vertex is $(-3,-1)$.
-```
-::::
-
-::::{admonition} Practice problem 8 — Testing symmetry
-:class: exercise practice
+**5. Testing symmetry**
 
 Determine whether $x^4-3x^2$, $x^5+x$, and $x^2+x$ are even, odd, or neither.
 
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Replace $x$ by $-x$. The even powers in the first polynomial leave it unchanged, so it is even. Both terms in the second reverse sign, so it is odd. The third becomes $x^2-x$, which is neither the original nor its negative.
-```
-::::
-
-::::{admonition} Practice problem 9 — Average velocity
-:class: exercise practice
+**6. Average velocity**
 
 A particle has $x(t)=ct^2$ with $c=2\,\mathrm{m\,s^{-2}}$. Find the average velocity from $t=1\,\mathrm s$ to $t=3\,\mathrm s$.
 
-```{dropdown} Solution
-:class-container: etamu-dropdown
-
-Use displacement divided by elapsed time. The positions are $2\,\mathrm m$ and $18\,\mathrm m$, so the average velocity is $(18-2)\,\mathrm m/(2\,\mathrm s)=8\,\mathrm{m\,s^{-1}}$.
-```
-::::
-
-::::{admonition} Practice problem 10 — A cart that coasts
-:class: exercise practice
+**7. A cart that coasts**
 
 For the cart's piecewise velocity above, express the average rate of change of $v$ between $0$ and $2T$, assuming $T>0$.
 
-```{dropdown} Solution
+```{dropdown} Answers
 :class-container: etamu-dropdown
 
-The cart gains speed only up to $T$, so $v(2T)=aT$ while $v(0)=0$. Divide the change by the full elapsed time, including the coast. The average acceleration is $aT/(2T)=a/2$.
+1. $\mathbb R\setminus\{-4,4\}$.
+
+2. $2x^2+1$; $4x^2+4x+1$.
+
+3. $\mathbb R\setminus\{3\}$.
+
+4. Vertex $(-3,-1)$.
+
+5. Even; odd; neither.
+
+6. $8\,\mathrm{m/s}$.
+
+7. $a/2$.
 ```
 ::::
