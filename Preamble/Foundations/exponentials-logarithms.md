@@ -78,7 +78,16 @@ $$
 $$
 :::
 
-The product law follows by writing $u=b^p$, $v=b^q$; then $uv=b^{p+q}$. Taking the logarithm gives $p+q=\log_bu+\log_bv$. The quotient and power laws follow in the same way. Changing base follows from taking $\ln$ of $b^y=u$.
+The product law follows by writing $u=b^p$ and $v=b^q$ for positive $u,v$ and a valid logarithmic base. Then
+
+$$
+\begin{aligned}
+uv&=b^{p+q},\\
+\log_b(uv)&=p+q=\log_bu+\log_bv.
+\end{aligned}
+$$
+
+The quotient and power laws follow in the same way. Changing base follows from taking $\ln$ of $b^y=u$.
 
 There is no general rule that splits a logarithm of a sum: $\ln(u+v)\ne\ln u+\ln v$ in general. Likewise, $\ln(x^2)=2\ln |x|$ for nonzero real $x$, not necessarily $2\ln x$.
 

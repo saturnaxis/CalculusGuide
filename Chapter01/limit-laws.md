@@ -87,7 +87,16 @@ This procedure is called **direct substitution**. It is justified by the structu
 :::{admonition} Example — A physical model
 :class: example
 
-A particle has momentum $p(t)=m(v_0+bt)$, where its constant mass is $m=2\,\mathrm{kg}$, initial velocity is $v_0=3\,\mathrm{m/s}$ and constant acceleration is $b=4\,\mathrm{m/s^2}$. Determine the limiting momentum as $t$ approaches $T=2\,\mathrm{s}$.
+A particle has momentum $p(t)=m(v_0+bt)$, with constant mass, initial velocity and constant acceleration given by
+
+$$
+\begin{aligned}
+m&=2\,\mathrm{kg},&v_0&=3\,\mathrm{m/s},\\
+b&=4\,\mathrm{m/s^2},&T&=2\,\mathrm{s}.
+\end{aligned}
+$$
+
+Determine the limiting momentum as $t$ approaches $T$.
 
 Since the expression is polynomial in time, direct substitution is justified:
 
@@ -285,7 +294,13 @@ $$
 \end{aligned}
 $$
 
-Equating the results gives $4+k=5$, or $k=1$. For this value, the two-sided limit is 5. For any other value of $k$, the one-sided limits disagree. Although $f(2)=5$ for every $k$, this assigned value alone does not establish the limit.
+Equating the results gives
+
+$$
+4+k=5\implies k=1.
+$$
+
+For this value, the two-sided limit is 5. For any other value of $k$, the one-sided limits disagree. Although $f(2)=5$ for every $k$, this assigned value alone does not establish the limit.
 :::
 
 #### Physical switching models

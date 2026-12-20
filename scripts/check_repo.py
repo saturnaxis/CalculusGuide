@@ -105,10 +105,30 @@ def main():
             assert (book / "_extras/_static/interactives" / f"limits-{stem}.html").is_file()
         for path in list((book / "Chapter01").glob("*.md")) + list((book / "Preamble/Foundations").glob("*.md")):
             for line in path.read_text(encoding="utf-8").splitlines():
+                assert not re.match(r"^\s*\$\$\s+\S", line), f"Prose on display delimiter: {path.name}: {line}"
                 if line.lstrip().startswith("|"):
                     for math in re.findall(r"\$([^$]+)\$", line):
                         assert not re.search(r"(?<!\\)\|", math), f"Unescaped math pipe in table: {path.name}: {line}"
-        for source in (fragment, laws, trig, infinite, continuity):
+        formal = (book / "Chapter01/formal-definition.md").read_text(encoding="utf-8")
+        assert "Chapter01/formal-definition" not in seen
+        assert "```{include} formal-definition.md\n```" in chapter
+        assert "(limits-formal-definition)=\n## Formal Definition of a Limit\n" in formal
+        assert "(limits-formal-finite)=\n### Finite limits and quantifiers\n" in formal
+        assert "(limits-formal-delta)=\n### Selecting delta\n" in formal
+        assert "(limits-formal-proofs)=\n### Formal proofs and failure of limits\n" in formal
+        assert "(limits-formal-variants)=\n### One-sided and infinite variants\n" in formal
+        assert "(limits-formal-physics)=\n### Physical measurement tolerances\n" in formal
+        assert formal.count(":::{admonition} Example") == 5
+        assert "(limits-formal-practice)=\n### Practice problems\n" in formal
+        assert formal.count("```{dropdown} Solution ") == 4
+        q, a = formal.split("::::{admonition} Independent practice problems", 1)[1].split("```{dropdown} Answers", 1)
+        assert re.findall(r"^\*\*(\d+)\.", q, re.M) == [str(i) for i in range(1, 11)]
+        assert re.findall(r"^(\d+)\. ", a, re.M) == [str(i) for i in range(1, 11)]
+        for stem in ("epsilon-delta", "divergence-threshold"):
+            assert (book / "_static/figures" / f"limits-{stem}.png").is_file()
+        assert (book / "_extras/_static/interactives/limits-epsilon-delta.html").is_file()
+
+        for source in (fragment, laws, trig, infinite, continuity, formal):
             for inline in re.finditer(r"(?<!\$)\$(?!\$)([^\n$]+)\$(?!\$)", source):
                 for operator in re.finditer(r"\\lim\b", inline[1]):
                     assert re.search(r"\\displaystyle\s*$", inline[1][:operator.start()]), "Inline limit requires displaystyle"

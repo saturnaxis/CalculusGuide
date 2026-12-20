@@ -23,13 +23,25 @@ The second condition requires agreement of the two one-sided limits. The third c
 
 #### One-sided and interval continuity
 
-A function is continuous from the right at $a$ if $\displaystyle\lim_{x\to a^+}f(x)=f(a)$, and continuous from the left if $\displaystyle\lim_{x\to a^-}f(x)=f(a)$. In each case the value and the finite limit must exist. At an interior point of an interval both tests are required.
+The one-sided continuity conditions are
+
+$$
+\begin{aligned}\text{Right:}\quad &\lim_{x\to a^+}f(x)=f(a),\\\text{Left:}\quad &\lim_{x\to a^-}f(x)=f(a).\end{aligned}
+$$
+
+In each case the value and the finite limit must exist. At an interior point of an interval both tests are required.
 
 Continuity on an open interval means continuity at every point of that interval. On $[a,b]$, with $a<b$, require continuity at every interior point, right continuity at $a$, and left continuity at $b$. For half-open intervals apply the corresponding test only at the included endpoint. For example, $\sqrt{x}$ is continuous on $[0,\infty)$: its right limit at zero is zero, and no negative inputs belong to its real domain. More generally continuity on a domain uses approaches restricted to that domain; isolated domain points are continuous in this relative-domain sense.
 
 #### Continuity does not require smoothness
 
-A corner does not by itself violate continuity. For $f(x)=|x|$, both one-sided limits at zero equal $f(0)=0$. However, the difference quotient at zero is $|h|/h$ for $h\ne0$, with left limit $-1$ and right limit $1$. Thus the derivative at zero does not exist. Differentiability requires more than continuity; derivative rules will be developed in the next chapter.
+A corner does not by itself violate continuity. For $f(x)=|x|$, both one-sided limits at zero equal $f(0)=0$. However, the difference quotient at zero has distinct one-sided limits:
+
+$$
+\begin{aligned}\lim_{h\to0^-}\frac{|h|}{h}&=-1,\\\lim_{h\to0^+}\frac{|h|}{h}&=1.\end{aligned}
+$$
+
+Thus the derivative at zero does not exist. Differentiability requires more than continuity; derivative rules will be developed in the next chapter.
 
 :::{admonition} Example — Matching a piecewise function
 :class: example
@@ -42,7 +54,13 @@ $$
 
 is continuous at $x=2$.
 
-The left limit is $4+c$, while the right limit and the function value are both $5$. Matching these values gives
+Evaluate the one-sided limits and the assigned value:
+
+$$
+\begin{aligned}\lim_{x\to2^-}f(x)&=4+c,\\\lim_{x\to2^+}f(x)&=f(2)=5.\end{aligned}
+$$
+
+Matching these values gives
 
 $$
 4+c=5\qquad\Longrightarrow\qquad c=1.
@@ -78,7 +96,19 @@ A removable discontinuity occurs when the two-sided limit exists and is finite, 
 
 #### Unbounded and oscillatory behavior
 
-An infinite discontinuity occurs when at least one one-sided limit is positive or negative infinity. Such a point is a vertical asymptote, as discussed in {ref}`limits-vertical-asymptotes`. For oscillatory behavior, the function can repeatedly visit separated values arbitrarily close to the point, preventing a finite or signed infinite limit. For instance, $\sin(1/x)$ takes values $1$ and $-1$ along the positive sequences $x_n=1/(\pi/2+2\pi n)$ and $y_n=1/(3\pi/2+2\pi n)$, both tending to zero. Hence even its right limit fails to exist. Oscillation alone is not sufficient for discontinuity: $x\sin(1/x)$ has limit zero by the Squeeze Theorem.
+An infinite discontinuity occurs when at least one one-sided limit is positive or negative infinity. Such a point is a vertical asymptote, as discussed in {ref}`limits-vertical-asymptotes`. For oscillatory behavior, the function can repeatedly visit separated values arbitrarily close to the point, preventing a finite or signed infinite limit. For instance, consider the positive sequences
+
+$$
+\begin{aligned}x_n&=\frac{1}{\pi/2+2\pi n},\\y_n&=\frac{1}{3\pi/2+2\pi n}.\end{aligned}
+$$
+
+Both approach zero as $n\to\infty$, but
+
+$$
+\begin{aligned}\sin(1/x_n)&=1,\\\sin(1/y_n)&=-1.\end{aligned}
+$$
+
+Hence even the right limit of $\sin(1/x)$ fails to exist. Oscillation alone is not sufficient for discontinuity: $x\sin(1/x)$ has limit zero by the Squeeze Theorem.
 
 | Type | Nearby behavior | Can a single value repair it? |
 |---|---|---|
@@ -99,9 +129,21 @@ R(x)=\frac{(x-1)(x+2)}{(x-1)(x-3)},\qquad
 J(x)=\begin{cases}x,&x<0,\\x+2,&x\ge0.\end{cases}
 $$
 
-The original domain of $R$ excludes $1$ and $3$. For other inputs, cancellation gives $(x+2)/(x-3)$. At $1$ the limit is $-3/2$, so the excluded point is removable by assigning that value. At $3$ the numerator approaches $5$ while the denominator approaches zero with opposite signs. The left limit is $-\infty$ and the right limit is $+\infty$: this is an infinite discontinuity, not a hole.
+The original domain of $R$ excludes $1$ and $3$. For other inputs, cancellation gives $(x+2)/(x-3)$. At $1$ the limit is $-3/2$, so the excluded point is removable by assigning that value. At $3$ the numerator approaches $5$ while the denominator approaches zero with opposite signs. The one-sided limits are
 
-For $J$, the left limit at zero is $0$, the right limit is $2$, and $J(0)=2$. The unequal finite limits establish a jump. No reassignment of $J(0)$ can make the function continuous there.
+$$
+\begin{aligned}\lim_{x\to3^-}R(x)&=-\infty,\\\lim_{x\to3^+}R(x)&=+\infty.\end{aligned}
+$$
+
+This is an infinite discontinuity, not a hole.
+
+For $J$, compare the one-sided limits:
+
+$$
+\begin{aligned}\lim_{x\to0^-}J(x)&=0,\\\lim_{x\to0^+}J(x)&=J(0)=2.\end{aligned}
+$$
+
+The unequal finite limits establish a jump. No reassignment of $J(0)$ can make the function continuous there.
 :::
 
 
@@ -151,7 +193,50 @@ The inner function approaches $g(a)$, and continuity of the outer function ensur
 
 #### Elementary functions and their domains
 
-The algebraic laws establish polynomial and rational continuity. The geometric argument in {ref}`limits-trig-radians` establishes continuity of sine and cosine, and the quotient law extends this to the other trigonometric functions wherever their denominators are nonzero. Exponential and logarithmic functions are continuous on their natural real domains. To see the exponential result without differentiation, take $b>1$ and any $\epsilon>0$. For $0<\eta<\min(1,\epsilon)$, monotonicity gives $1-\eta<b^h<1+\eta$ whenever $\log_b(1-\eta)<h<\log_b(1+\eta)$. Thus $b^h\to1$ as $h\to0$, and $b^{a+h}=b^a b^h\to b^a$. For $0<b<1$, use $b^x=(1/b)^{-x}$; the base-one exponential is constant. For the logarithm with $b>1$ and $a>0$, the bounds $ab^{-\epsilon}<x<ab^{\epsilon}$ imply $|\log_b x-\log_b a|<\epsilon$. Both bounds surround $a$, proving continuity there; bases between zero and one follow by change of base. These arguments use the inverse and monotonicity properties reviewed in {ref}`foundations-exponentials`.
+The algebraic laws establish polynomial and rational continuity. The geometric argument in {ref}`limits-trig-radians` establishes continuity of sine and cosine, and the quotient law extends this to the other trigonometric functions wherever their denominators are nonzero. Exponential and logarithmic functions are continuous on their natural real domains.  
+
+**Exponential continuity.** Take $b>1$ and any tolerance $\epsilon>0$. Choose $\eta$ with
+
+$$
+0<\eta<\min(1,\epsilon).
+$$
+
+Monotonicity gives the implication
+
+$$
+\begin{gathered}
+\log_b(1-\eta)<h<\log_b(1+\eta)\\
+\Longrightarrow\quad 1-\eta<b^h<1+\eta.
+\end{gathered}
+$$
+
+For fixed $\eta$, the input bounds strictly surround zero. Thus all sufficiently small increments satisfy $|b^h-1|<\epsilon$, proving the limit at zero without assuming logarithmic continuity. The addition law gives continuity at any real $a$:
+
+$$
+\begin{aligned}
+\lim_{h\to0}b^{a+h}&=b^a\lim_{h\to0}b^h\\
+&=b^a.
+\end{aligned}
+$$
+
+For $0<b<1$, use $b^x=(1/b)^{-x}$; the base-one exponential is constant.
+
+**Logarithmic continuity.** For $b>1$, $a>0$ and any $\epsilon>0$, take inputs satisfying
+
+$$
+ab^{-\epsilon}<x<ab^\epsilon.
+$$
+
+Taking logarithms gives
+
+$$
+\begin{aligned}
+\log_b a-\epsilon&<\log_b x<\log_b a+\epsilon,\\
+|\log_b x-\log_b a|&<\epsilon.
+\end{aligned}
+$$
+
+For fixed positive tolerance, the input bounds strictly surround $a$. Hence every sufficiently nearby input satisfies the output tolerance, proving continuity there. Bases between zero and one follow by change of base. These arguments use the inverse and monotonicity properties reviewed in {ref}`foundations-exponentials`.
 
 | Family | Function | Real domain of continuity |
 |---|---|---|
@@ -178,7 +263,13 @@ $$
 F(x)=\frac{\sqrt{x+2}}{\ln(x+3)}.
 $$
 
-The square root requires $x\ge-2$. The logarithm requires $x>-3$, and the denominator must not vanish: $\ln(x+3)=0$ exactly when $x=-2$. Intersecting these restrictions gives $x>-2$. Both components are continuous there by composition, and the denominator is nonzero. The quotient law therefore establishes continuity on $(-2,\infty)$.
+The three domain restrictions are
+
+$$
+\begin{aligned}x+2\ge0&\implies x\ge-2,\\x+3>0&\implies x>-3,\\\ln(x+3)\ne0&\implies x\ne-2.\end{aligned}
+$$
+
+Their intersection is $x>-2$. Both components are continuous there by composition, and the denominator is nonzero. The quotient law therefore establishes continuity on $(-2,\infty)$.
 
 Although the numerator is defined at $-2$, the quotient is not. The zero denominator prevents applying the quotient law there; no endpoint continuity claim follows from that law. The domain must be determined from the entire expression, not just its numerator.
 :::
@@ -198,11 +289,23 @@ $$
 
 If $K$ lies strictly between the endpoint values, then $c\in(a,b)$. Continuity at the endpoints means right continuity at $a$ and left continuity at $b$. Intuitively, the function cannot pass from one side of the target value to the other without attaining it. It may attain the same value several times.
 
-For root finding, set $K=0$. If $f(a)f(b)<0$, continuity guarantees at least one root in $(a,b)$. An endpoint value of zero already supplies a root. Equal endpoint signs do not rule out roots: $f(x)=x^2$ on $[-1,1]$ has a root at zero. Opposite signs do not guarantee uniqueness: $f(x)=x^3-x$ on $[-2,2]$ has three roots, $-1,0,1$. Strict monotonicity throughout a bracket is one sufficient additional condition for uniqueness.
+For root finding, set $K=0$. If the endpoint signs differ,
+
+$$
+f(a)f(b)<0,
+$$
+
+continuity guarantees at least one root in $(a,b)$. An endpoint value of zero already supplies a root. Equal endpoint signs do not rule out roots: $f(x)=x^2$ on $[-1,1]$ has a root at zero. Opposite signs do not guarantee uniqueness: $f(x)=x^3-x$ on $[-2,2]$ has three roots, $-1,0,1$. Strict monotonicity throughout a bracket is one sufficient additional condition for uniqueness.
 
 #### Root bracketing and bisection
 
-Bisection converts the existence guarantee into a systematic numerical method. Begin with a continuous function and a sign-changing bracket $[a,b]$. Compute its midpoint $m=(a+b)/2$. If $f(m)=0$, stop. Otherwise retain the half whose endpoints have opposite signs. The IVT applies again to that smaller closed interval.
+Bisection converts the existence guarantee into a systematic numerical method. Begin with a continuous function and a sign-changing bracket $[a,b]$. Compute its midpoint:
+
+$$
+m=\frac{a+b}{2}.
+$$
+
+If $f(m)=0$, stop. Otherwise retain the half whose endpoints have opposite signs. The IVT applies again to that smaller closed interval.
 
 After $n$ successful halvings the retained bracket has width $(b-a)/2^n$. Its midpoint $m_n$ is within half that width of at least one root $c$ in the bracket:
 
@@ -210,7 +313,13 @@ $$
 \lvert m_n-c\rvert\le\frac{b-a}{2^{n+1}}.
 $$
 
-For an input tolerance $\epsilon>0$, choose a nonnegative integer $n$ such that $(b-a)/2^{n+1}\le\epsilon$. This bounds input error, not the residual $\lvert f(m_n)\rvert$. A small residual alone need not imply a small input error. The guarantee assumes exact signs and continuity; in floating-point computation, rounding can make a sign uncertain or a midpoint indistinguishable from an endpoint. Numerical samples alone cannot certify continuity or uniqueness.
+For an input tolerance $\epsilon>0$, choose a nonnegative integer $n$ satisfying
+
+$$
+\frac{b-a}{2^{n+1}}\le\epsilon.
+$$
+
+This bounds input error, not the residual $\lvert f(m_n)\rvert$. A small residual alone need not imply a small input error. The guarantee assumes exact signs and continuity; in floating-point computation, rounding can make a sign uncertain or a midpoint indistinguishable from an endpoint. Numerical samples alone cannot certify continuity or uniqueness.
 
 :::{admonition} Example — Bracketing a root by bisection
 :class: example
@@ -222,7 +331,17 @@ Locate a positive solution of $x^3=2$ to within $0.125$ using bisection. Define 
 | $3/2$ | $11/8$ | $[1,3/2]$ |
 | $5/4$ | $-3/64$ | $[5/4,3/2]$ |
 
-After two halvings the midpoint is $11/8=1.375$ and the error bound is $1/8=0.125$. Thus this midpoint satisfies the requested tolerance. The IVT guarantees existence; uniqueness follows separately because the cube function is strictly increasing on positive inputs. Indeed, for $0<u<v$, $v^3-u^3=(v-u)(v^2+uv+u^2)>0$.
+After two halvings,
+
+$$
+\begin{aligned}m_2&=11/8=1.375,\\E_{\max}&=1/8=0.125.\end{aligned}
+$$
+
+Thus this midpoint satisfies the requested tolerance. The IVT guarantees existence; uniqueness follows separately because the cube function is strictly increasing on positive inputs. Indeed, for $0<u<v$,
+
+$$
+\begin{aligned}v^3-u^3&=(v-u)(v^2+uv+u^2)\\&>0.\end{aligned}
+$$
 :::
 
 
@@ -308,7 +427,13 @@ $$
 
 Thus the two one-sided velocity limits agree only if $u=w$. This conclusion uses the exact linear segments, not derivative rules.
 
-Now substitute $x_0=1.00\,\mathrm{m}$, $u=2.00\,\mathrm{m/s}$, $w=-1.00\,\mathrm{m/s}$, $t_c=3.00\,\mathrm{s}$ and $T=5.00\,\mathrm{s}$:
+Now substitute the supplied parameters:
+
+$$
+\begin{aligned}x_0&=1.00\,\mathrm{m},\\u&=2.00\,\mathrm{m/s},\\w&=-1.00\,\mathrm{m/s},\\t_c&=3.00\,\mathrm{s},\\T&=5.00\,\mathrm{s}.\end{aligned}
+$$
+
+The resulting positions are:
 
 $$
 \begin{align}
@@ -334,7 +459,13 @@ Here $\ell$ is the length of the spring, and $k$ has units of force per length. 
 
 The Intermediate Value Theorem applies to the cart trajectory above on $[0,t_c]$. For any target position $X$ strictly between $x_0$ and $C$, there is a time in $(0,t_c)$ at which $x(t)=X$. The theorem guarantees a crossing, not a unique crossing over the entire observation: a returning cart may pass the same location again. For numerical root bracketing use the continuous residual $x(t)-X$, which has units of length, and specify a time tolerance for the bracket, not a length tolerance.
 
-The Extreme Value Theorem applies on the entire closed observation interval $[0,T]$ because the position branches are continuous and match at $t_c$. It guarantees attained maximum and minimum positions. For $u>0$ and $w<0$, the first segment increases and the second decreases, so the maximum is $C$ and the minimum is the smaller of $x_0$ and $x(T)$. For the example these are $7.00\,\mathrm{m}$ and $1.00\,\mathrm{m}$, respectively. These locations follow from the supplied linear models, not from the theorem alone.
+The Extreme Value Theorem applies on the entire closed observation interval $[0,T]$ because the position branches are continuous and match at $t_c$. It guarantees attained maximum and minimum positions. For $u>0$ and $w<0$, the first segment increases and the second decreases, so the extrema are
+
+$$
+\begin{aligned}x_{\max}&=C,\\x_{\min}&=\min\{x_0,x(T)\}.\end{aligned}
+$$
+
+For the example these are $7.00\,\mathrm{m}$ and $1.00\,\mathrm{m}$, respectively. These locations follow from the supplied linear models, not from the theorem alone.
 
 Neither theorem certifies that a model accurately describes an experiment. Their guarantees apply only on intervals where the mathematical hypotheses hold and the model is being used within its intended physical domain.
 
@@ -349,7 +480,13 @@ Neither theorem certifies that a model accurately describes an experiment. Their
 ```{dropdown} Solution 1
 :class-container: etamu-dropdown
 
-For $x\ne2$, cancellation gives $f(x)=x+2$. Both one-sided limits equal 4, so assigning $k=4$ restores continuity.
+For $x\ne2$, cancellation gives
+
+$$
+\begin{aligned}f(x)&=\frac{(x-2)(x+2)}{x-2}=x+2,\\\lim_{x\to2}f(x)&=4.\end{aligned}
+$$
+
+Assigning $k=4$ restores continuity.
 ```
 
 **2. Composite domain:** Determine the intervals of continuity of $g(x)=\sqrt{4-x^2}/(x-1)$.
@@ -357,7 +494,13 @@ For $x\ne2$, cancellation gives $f(x)=x+2$. Both one-sided limits equal 4, so as
 ```{dropdown} Solution 2
 :class-container: etamu-dropdown
 
-The radicand requires $-2\le x\le2$ and the denominator excludes 1. The continuity laws therefore give $[-2,1)$ and $(1,2]$, with one-sided continuity at the outer endpoints.
+The radicand and denominator impose
+
+$$
+\begin{aligned}4-x^2\ge0&\implies -2\le x\le2,\\x-1\ne0&\implies x\ne1.\end{aligned}
+$$
+
+The continuity laws therefore give $[-2,1)$ and $(1,2]$, with one-sided continuity at the outer endpoints.
 ```
 
 **3. Existence and accuracy:** Show that $x^2-3$ has a root in $[1,2]$. How many bisection halvings guarantee a midpoint error no greater than $0.01$?
@@ -365,7 +508,13 @@ The radicand requires $-2\le x\le2$ and the denominator excludes 1. The continui
 ```{dropdown} Solution 3
 :class-container: etamu-dropdown
 
-The polynomial is continuous and its endpoint values are $-2$ and $1$, so IVT guarantees a root. After $n$ halvings the midpoint error is at most $2^{-n-1}$. Five halvings give $1/64>0.01$; six give $1/128<0.01$. Thus six suffice. Strict increase on positive inputs establishes uniqueness separately.
+The polynomial is continuous and its endpoint values are $-2$ and $1$, so IVT guarantees a root. After $n$ halvings the midpoint error is at most $2^{-n-1}$. Compare the bounds:
+
+$$
+\begin{aligned}n=5:\quad E_{\max}&=1/64>0.01,\\n=6:\quad E_{\max}&=1/128<0.01.\end{aligned}
+$$
+
+Thus six suffice. Strict increase on positive inputs establishes uniqueness separately.
 ```
 
 **4. Physical matching:** A cart has position $x_0+ut$ before time $t_c$ and $A+wt$ afterward. Find $A$ for continuity. Use $x_0=2.00\,\mathrm{m}$, $u=3.00\,\mathrm{m/s}$, $w=1.00\,\mathrm{m/s}$ and $t_c=4.00\,\mathrm{s}$.
@@ -373,7 +522,13 @@ The polynomial is continuous and its endpoint values are $-2$ and $1$, so IVT gu
 ```{dropdown} Solution 4
 :class-container: etamu-dropdown
 
-Matching gives $x_0+ut_c=A+wt_c$, hence $A=x_0+(u-w)t_c$. Each term has units of length. Substitution gives $A=10.0\,\mathrm{m}$ and the join position is $14.0\,\mathrm{m}$. The slopes differ, so the position is continuous but not smooth at the join.
+Matching gives
+
+$$
+\begin{aligned}x_0+ut_c&=A+wt_c,\\A&=x_0+(u-w)t_c.\end{aligned}
+$$
+
+Each term has units of length. Substitution gives $A=10.0\,\mathrm{m}$ and the join position is $14.0\,\mathrm{m}$. The slopes differ, so the position is continuous but not smooth at the join.
 ```
 ::::
 

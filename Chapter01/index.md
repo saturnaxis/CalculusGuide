@@ -33,3 +33,6 @@ Begin with [Introduction to Limits](#limits-introduction) for graphical and nume
 
 ```{include} continuity.md
 ```
+
+```{include} formal-definition.md
+```

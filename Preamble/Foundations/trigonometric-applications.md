@@ -77,7 +77,16 @@ $$
 $$
 :::
 
-The cosine law follows by placing adjacent sides along directions separated by $C$: subtract the endpoints $(a,0)$ and $(b\cos C,b\sin C)$ and compute the squared distance. The sine law follows by equating the three area formulas and dividing by $abc/2$. The cosine law handles two sides and their included angle, or three known sides. The sine law handles a known opposite side-angle pair, but two sides and a nonincluded angle can give zero, one, or two triangles: $\sin B$ alone may not distinguish $B$ from $\pi-B$.
+The cosine law follows by placing adjacent sides along directions separated by $C$. Subtract the endpoints $(a,0)$ and $(b\cos C,b\sin C)$ and compute the squared distance:
+
+$$
+\begin{aligned}
+c^2&=(a-b\cos C)^2+(b\sin C)^2\\
+&=a^2+b^2-2ab\cos C.
+\end{aligned}
+$$
+
+The sine law follows by equating the three area formulas and dividing by $abc/2$. The cosine law handles two sides and their included angle, or three known sides. The sine law handles a known opposite side-angle pair, but two sides and a nonincluded angle can give zero, one, or two triangles: $\sin B$ alone may not distinguish $B$ from $\pi-B$.
 
 :::{admonition} Example — Baseline and range measurement
 :class: example
@@ -98,7 +107,13 @@ If the two paths were perpendicular, the cross term would vanish and the formula
 
 Turn a sheet of graph paper under a stationary pencil. The pencil seems to turn clockwise relative to the grid as the paper turns counterclockwise. This reversal distinguishes a change of coordinates from a rotation of the point.
 
-Suppose a point $(x,y)$ rotates counterclockwise through $\alpha$ about the origin, while the original coordinate axes remain fixed. Writing $x=r\cos\theta$, $y=r\sin\theta$ and applying the angle-addition formulas gives an **active rotation** of a point or directed quantity. A **passive rotation** of axes through $\alpha$ leaves the point fixed and changes its coordinates. Compare the active coordinates $(X,Y)$ on the left with the passive coordinates $(x',y')$ on the right:
+Suppose a point $(x,y)$ rotates counterclockwise through $\alpha$ about the origin, while the original coordinate axes remain fixed. Express its original coordinates as
+
+$$
+x=r\cos\theta,\qquad y=r\sin\theta.
+$$
+
+Applying the angle-addition formulas gives an **active rotation** of a point or directed quantity. A **passive rotation** of axes through $\alpha$ leaves the point fixed and changes its coordinates. Compare the active coordinates $(X,Y)$ on the left with the passive coordinates $(x',y')$ on the right:
 
 $$
 \begin{aligned}

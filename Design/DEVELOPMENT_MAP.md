@@ -1,8 +1,8 @@
 # Development roadmap
 
-## Current development: 0.1.06 — Continuity
+## Current development: 0.1.07 — Formal Definition of a Limit
 
-v0.1.06 packaged at source level. Sections 1.1–1.5 are complete in source; Section 1.6 is next. Strict rendered verification remains pending.
+v0.1.07 packaged at source level. Sections 1.1–1.6 are complete in source; Section 1.7 is next. Strict rendered verification remains pending.
 
 ## Foundations minor releases
 

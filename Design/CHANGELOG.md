@@ -2,6 +2,13 @@
 
 Newest release first. Every minor and milestone version receives a concise titled entry; chapter-transition milestones also receive a development narrative entry. Version format: X.Y.ZZ (two-digit minor).
 
+## 0.1.07 — Formal Definition of a Limit (2026-12-20)
+
+- Added Section 1.6 with five examples, four worked problems and ten independent exercises.
+- Added two reproducible figures and an original epsilon-delta interactive.
+- Improved mathematical readability in Sections 1.1–1.5 and six Foundations topics; corrected nine display delimiters during final audit.
+- Source verification and clean-baseline packaging completed; strict rendered build and browser verification pending.
+
 ## 0.1.06 — Continuity (2026-12-20)
 
 - Added Section 1.5 with five examples, four worked problems and ten independent exercises.

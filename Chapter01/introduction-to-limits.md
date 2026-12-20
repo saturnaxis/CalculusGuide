@@ -249,7 +249,23 @@ Show that $1/x^2$ grows without bound as $x$ approaches zero from either side.
 ```{dropdown} Solution 1
 :class-container: etamu-dropdown
 
-For $f(x)=1/x^2$, inputs $x=\pm0.1$, $\pm0.01$, and $\pm0.001$ give outputs $100$, $10^4$, and $10^6$, respectively. More generally, for any positive threshold $M$, choosing $0<|x|<1/\sqrt M$ gives $f(x)>M$. The function grows without bound on both sides of zero; no finite limit exists. Infinite-limit notation will be developed in Section 1.4.
+For $f(x)=1/x^2$, the following input-output pairs illustrate the growth:
+
+$$
+\begin{array}{c|ccc}
+x&\pm0.1&\pm0.01&\pm0.001\\
+\hline
+f(x)&100&10^4&10^6
+\end{array}
+$$
+
+More generally, for any positive threshold $M$,
+
+$$
+0<|x|<\frac1{\sqrt M}\implies f(x)>M.
+$$
+
+The function grows without bound on both sides of zero; no finite limit exists. Infinite-limit notation will be developed in Section 1.4.
 ```
 
 **2. Persistent oscillation**

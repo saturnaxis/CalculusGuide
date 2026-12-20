@@ -27,7 +27,13 @@ $$
 \end{aligned}
 $$
 
-For any prescribed positive tolerance $\epsilon$, choosing $|h|<\min(\epsilon,\pi)$ makes both coordinate differences smaller than $\epsilon$. Thus both functions approach their values at $a$. This argument uses only the geometric fact that a straight segment is no longer than the connecting arc; it does not assume any trigonometric quotient limit or derivative.
+For any prescribed positive tolerance $\epsilon$, choose the input difference to satisfy
+
+$$
+|h|<\min(\epsilon,\pi).
+$$
+
+Both coordinate differences are then smaller than $\epsilon$. Thus both functions approach their values at $a$. This argument uses only the geometric fact that a straight segment is no longer than the connecting arc; it does not assume any trigonometric quotient limit or derivative.
 
 #### Direct substitution
 
@@ -79,7 +85,13 @@ $$
 \lim_{x\to a}f(x)=L.
 $$
 
-The inequalities need only hold sufficiently close to $a$, excluding $a$ itself. For any tolerance $\epsilon>0$, both bounds eventually lie between $L-\epsilon$ and $L+\epsilon$. The middle function must then lie in that same interval. This reasoning also applies to one-sided limits when the inequalities and both bounding limits use the same side. If the outer limits differ, the theorem does not determine the middle limit.
+The inequalities need only hold sufficiently close to $a$, excluding $a$ itself. For any tolerance $\epsilon>0$, both bounds eventually lie within the same interval, giving
+
+$$
+L-\epsilon<g(x)\le f(x)\le k(x)<L+\epsilon.
+$$
+
+The middle function must then lie in that interval. This reasoning also applies to one-sided limits when the inequalities and both bounding limits use the same side. If the outer limits differ, the theorem does not determine the middle limit.
 
 #### Oscillations with shrinking amplitude
 
@@ -329,7 +341,25 @@ $$
 \end{aligned}
 $$
 
-The first two inequalities follow from $\cos\theta\le\sin\theta/\theta\le1$ and $\cos\theta\le\theta/\tan\theta\le1$. The last uses $|\sin u|\le|u|$. Thus the relative error of the tangent approximation is at most $1-\cos\theta\le\theta^2/2$. The relative error of the sine approximation is at most $(1-\cos\theta)/\cos\theta$. These are conservative bounds, not exact errors. For the quadratic cosine model, the absolute error is exactly $\theta^2/2-(1-\cos\theta)$ in this interval, and its ratio to $\theta^2$ tends to zero.
+The first two inequalities follow from the bounds
+
+$$
+\begin{aligned}
+\cos\theta&\le\frac{\sin\theta}{\theta}\le1,\\
+\cos\theta&\le\frac{\theta}{\tan\theta}\le1.
+\end{aligned}
+$$
+
+The last uses $|\sin u|\le|u|$. The relative errors of the tangent and sine approximations therefore satisfy, respectively,
+
+$$
+\begin{aligned}
+E_{\mathrm{rel,tan}}&\le1-\cos\theta\le\theta^2/2,\\
+E_{\mathrm{rel,sin}}&\le\frac{1-\cos\theta}{\cos\theta}.
+\end{aligned}
+$$
+
+These are conservative bounds, not exact errors. For the quadratic cosine model, the absolute error is exactly $\theta^2/2-(1-\cos\theta)$ in this interval, and its ratio to $\theta^2$ tends to zero.
 
 For comparison, the following values are relative errors in percent, computed from the exact trigonometric functions (rounded):
 

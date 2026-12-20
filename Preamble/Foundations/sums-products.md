@@ -89,7 +89,16 @@ S_n=na+\frac{dn(n-1)}2
 $$
 :::
 
-Pairing the order $1+2+\cdots+n$ with its reverse gives $2S=n(n+1)$. To obtain the square sum, telescope $(k+1)^3-k^3=3k^2+3k+1$ for $k=0,\ldots,n$: the left side equals $(n+1)^3$. Insert the linear sum and solve for $\sum k^2$. Similarly, telescoping $(k+1)^4-k^4$ yields the cube sum after substituting the preceding formulas.
+Pairing the order $1+2+\cdots+n$ with its reverse gives $2S=n(n+1)$. To obtain the square sum, telescope the cubic differences:
+
+$$
+\begin{aligned}
+(k+1)^3-k^3&=3k^2+3k+1,\\
+(n+1)^3&=3\sum_{k=0}^n k^2+3\sum_{k=0}^n k+(n+1).
+\end{aligned}
+$$
+
+Insert the linear sum and solve for $\sum k^2$. Similarly, telescoping $(k+1)^4-k^4$ yields the cube sum after substituting the preceding formulas.
 
 (finite-geometric)=
 ### Geometric sums

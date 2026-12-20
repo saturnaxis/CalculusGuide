@@ -64,3 +64,9 @@ When adopting a new design or pedagogical standard, audit previously completed m
 ## Sidebar organization correction
 
 Publish one document per numbered chapter. Keep section source files beside the chapter index and assemble them with MyST include directives. Use H1 for the chapter, H2 for sections and H3 for subsections; the native right Contents sidebar provides local navigation. Keep Foundations topics nested under the unnumbered Foundations index using native TOC sections; other Preamble entries remain standalone. Do not register included section fragments as separate TOC pages.
+
+Group collections of mathematical laws and identities by operation or mathematical family, following the Foundations trigonometric identities pattern: descriptive headings, brief interpretive prose, compact aligned equations, and adjacent applicability conditions. Use native heading hierarchy.
+
+### Mathematical readability and equation organization
+
+Use inline mathematics for short expressions supporting prose. Display definitions, chained inequalities, implications, comparisons and substantive derivation steps in compact unnumbered blocks; group related expressions with aligned environments. Explain the reasoning in surrounding prose and group numerical parameters before substitution. Number equations only when a reference requires it. Apply the same standard to worked solutions, retaining concise independent answer keys. Avoid excessive displays for simple variables and values. Apply retroactively in section and milestone audits.

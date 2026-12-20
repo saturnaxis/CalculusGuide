@@ -88,7 +88,14 @@ The reverse triangle inequality measures how much a magnitude can change when it
 :::{admonition} Example — Measurement interval
 :class: example
 
-A length $\ell$ lies within $0.03\,\mathrm{m}$ of $1.20\,\mathrm{m}$, including the endpoints. Express it as $|\ell-1.20\,\mathrm{m}|\le0.03\,\mathrm{m}$, or equivalently $1.17\,\mathrm{m}\le\ell\le1.23\,\mathrm{m}$.
+A length $\ell$ lies within $0.03\,\mathrm{m}$ of $1.20\,\mathrm{m}$, including the endpoints. The equivalent descriptions are
+
+$$
+\begin{gathered}
+|\ell-1.20\,\mathrm{m}|\le0.03\,\mathrm{m},\\
+1.17\,\mathrm{m}\le\ell\le1.23\,\mathrm{m}.
+\end{gathered}
+$$
 :::
 
 ### Scientific notation and units
@@ -122,7 +129,19 @@ Solve $|x-4|\le3$ and $|x+2|>5$.
 ```{dropdown} Solution 1
 :class-container: etamu-dropdown
 
-The first inequality selects points at most 3 units from 4, so $4-3\le x\le4+3$, or $[1,7]$. The second selects points more than 5 units from $-2$, so $x<-7$ or $x>3$. Its solution is $(-\infty,-7)\cup(3,\infty)$. If both inequalities must hold simultaneously, their intersection is $(3,7]$.
+The first inequality selects points at most 3 units from 4:
+
+$$
+|x-4|\le3\implies 1\le x\le7.
+$$
+
+Its solution is $[1,7]$. The second selects points more than 5 units from $-2$:
+
+$$
+|x+2|>5\implies x<-7\quad\text{or}\quad x>3.
+$$
+
+Its solution is $(-\infty,-7)\cup(3,\infty)$. If both inequalities must hold simultaneously, their intersection is $(3,7]$.
 ```
 
 **2. Scientific notation**

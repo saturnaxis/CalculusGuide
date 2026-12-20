@@ -17,7 +17,16 @@ $$
 \end{aligned}
 $$
 
-means, respectively, that for every $M>0$ there is a $\delta>0$ such that $f(x)>M$ or $f(x)<-M$ whenever $0<|x-a|<\delta$ in the domain. Assume that the domain contains points arbitrarily close to $a$ on both sides when discussing a two-sided limit. For one-sided limits, restrict the input to $a<x<a+\delta$ or $a-\delta<x<a$.
+means, respectively, that for every $M>0$ there is a $\delta>0$ such that the corresponding implication holds for all domain inputs:
+
+$$
+\begin{aligned}
+0<|x-a|<\delta&\implies f(x)>M,\\
+0<|x-a|<\delta&\implies f(x)<-M.
+\end{aligned}
+$$
+
+Assume that the domain contains points arbitrarily close to $a$ on both sides when discussing a two-sided limit. For one-sided limits, restrict the input to $a<x<a+\delta$ or $a-\delta<x<a$.
 
 Infinity is not a real number to substitute into a function or manipulate as an ordinary arithmetic operand. An infinite limit does not exist as a finite real limit. Merely being unbounded near a point is not sufficient: the function must eventually stay beyond every threshold in the specified direction.
 
@@ -93,7 +102,19 @@ $$
 f(x)=\frac{h(x)}{(x-a)^n},\qquad n\ge1,
 $$
 
-where $h$ is continuous at $a$ and $h(a)\ne0$. Near $a$, $h$ retains the sign of $h(a)$ and its magnitude exceeds $|h(a)|/2$. Consequently, $|f(x)|$ exceeds $|h(a)|/(2|x-a|^n)$, which grows without bound. The parity of $n$ and the sign of $h(a)$ determine the direction of divergence.
+where $h$ is continuous at $a$ and $h(a)\ne0$. Near $a$, $h$ retains the sign of $h(a)$ and satisfies
+
+$$
+|h(x)|>\frac{|h(a)|}{2}.
+$$
+
+Consequently, for nearby domain inputs other than $a$,
+
+$$
+|f(x)|>\frac{|h(a)|}{2|x-a|^n}.
+$$
+
+The lower bound grows without limit. The parity of $n$ and the sign of $h(a)$ determine the direction of divergence.
 
 | Remaining power | Sign of $h(a)$ | Left limit | Right limit |
 |---|---|---|---|
@@ -149,7 +170,16 @@ $$
 \end{aligned}
 $$
 
-For the positive direction, every tolerance $\epsilon>0$ must admit a threshold $R>0$ beyond which $|f(x)-L_+|<\epsilon$ for all domain inputs $x>R$. For the negative direction, require $|f(x)-L_-|<\epsilon$ for $x<-R$. The two limiting values need not agree. Assume the domain extends arbitrarily far in the direction under consideration.
+For every tolerance $\epsilon>0$, a threshold $R>0$ must exist such that all domain inputs in the relevant direction satisfy
+
+$$
+\begin{aligned}
+x>R&\implies |f(x)-L_+|<\epsilon,\\
+x<-R&\implies |f(x)-L_-|<\epsilon.
+\end{aligned}
+$$
+
+The two limiting values need not agree, and the threshold may differ between directions. Assume the domain extends arbitrarily far in the direction under consideration.
 
 The output can instead diverge: for example, $\displaystyle\lim_{x\to-\infty}x^3=-\infty$. Here the first infinity specifies the input direction, and the second describes the output. For positive output divergence, require $f(x)>M$ eventually for every $M>0$; for negative divergence require $f(x)<-M$. Neither input nor output infinity is a number to substitute into a formula.
 
@@ -181,7 +211,16 @@ $$
 \end{aligned}
 $$
 
-For example, $e^{-kx}<\epsilon$ whenever $x>\ln(1/\epsilon)/k$, by monotonicity of the logarithm. Likewise $e^{kx}>M$ whenever $x>\ln M/k$. Replacing $x$ by $-x$ proves the other two statements. No differentiation is required. In a decay model with time $t\ge0$, only the positive-time direction is physically relevant, and $kt$ must be dimensionless.
+For example, monotonicity of the logarithm gives the following sufficient input thresholds (for $k>0$, $\epsilon>0$ and $M>0$):
+
+$$
+\begin{aligned}
+x>\frac{\ln(1/\epsilon)}{k}&\implies e^{-kx}<\epsilon,\\
+x>\frac{\ln M}{k}&\implies e^{kx}>M.
+\end{aligned}
+$$
+
+Replacing $x$ by $-x$ proves the other two statements. No differentiation is required. In a decay model with time $t\ge0$, only the positive-time direction is physically relevant, and $kt$ must be dimensionless.
 
 #### Contrasting end behavior
 

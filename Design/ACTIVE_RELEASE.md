@@ -1,50 +1,37 @@
-# Active release — 0.1.06
+# Active release — 0.1.07
 
-Baseline: v0.1.05. Keep VERSION unchanged until final packaging. Instant only; obtain explicit author permission before any agentic handoff.
+Baseline v0.1.06; retain VERSION until final packaging. Instant only; explicit permission before agentic handoff.
 
 | Pass | Scope | Status |
 |---|---|---|
-| 0.1.06.01 | Baseline verification and section organization | Complete (source) |
-| 0.1.06.02 | Continuity at points and intervals; discontinuity classification | Complete (source) |
-| 0.1.06.03 | Continuity laws and elementary functions | Complete (source) |
-| 0.1.06.04 | Intermediate and Extreme Value Theorems | Complete (source) |
-| 0.1.06.05 | Physical applications and model transitions | Complete (source) |
-| 0.1.06.06 | Figures, interactive demonstrations and practice | Complete (source) |
-| 0.1.06.07 | Integrated audit, tests and packaging | Complete (source) |
+| 0.1.07.01 | Continuity readability and permanent principle; earlier content read-only audit | Complete (source) |
+| 0.1.07.02 | Formal limit section planning | Complete (plan) |
+| 0.1.07.03 | Finite limit definition and graphical interpretation; approved earlier readability pass | Complete (source) |
+| 0.1.07.04 | Selecting delta and formal proofs | Complete (source) |
+| 0.1.07.05 | One-sided and infinite variants | Complete (source) |
+| 0.1.07.06 | Physical tolerances | Complete (source) |
+| 0.1.07.07 | Figures, interactive and practice | Complete (source) |
+| 0.1.07.08 | Integrated audit and clean-baseline packaging | Complete (source) |
 
-## Section 1.5 organization
+## Section 1.6 plan
 
-Author `Chapter01/continuity.md` with H2 title Continuity and canonical label `limits-continuity`. Include in `Chapter01/index.md` once instructional content is ready. No new TOC entry; use native H3/H4 hierarchy and preserve consolidated Foundations.
+Use a single included fragment Chapter01/formal-definition.md, H2 Formal Definition of a Limit, label limits-formal-definition. No separate TOC page. Native H3/H4 headings and canonical labels. Include only when instructional content is ready.
 
-1. Continuity at a Point and on Intervals (`limits-continuity-point`): three conditions (defined value, existing finite limit, equality); relative-domain and one-sided endpoint continuity, interior versus endpoint tests. Distinguish continuity from differentiability. Embedded example 1: choose a parameter for a continuous piecewise function.
-2. Classification of Discontinuities (`limits-discontinuities`): removable, jump, infinite and oscillatory behavior, using one-sided limits and domain qualifications. Distinguish excluded points from discontinuities at points in the domain; classify singularities at excluded points via limiting behavior. Embedded example 2: classify piecewise and rational behavior without conflating holes and poles.
-3. Continuity Laws (`limits-continuity-laws`): sums, differences, products, quotients with nonzero denominator, composition with appropriate domains, powers, radicals, trig, exponential and logarithmic functions on their natural domains. Group by family and use previously established limit laws. Embedded example 3: determine intervals of continuity of a composite function.
-4. Intermediate Value Theorem and Extreme Value Theorem (`limits-continuity-theorems`): continuity on a closed interval; IVT guarantees attainment of intermediate values, not uniqueness; sign-changing root brackets, bisection concept and counterexamples when hypotheses fail. EVT guarantees attainment of maximum and minimum, not their locations or uniqueness. Retain EVT as specified in TABLE_OF_CONTENTS.md and DEVELOPMENT_MAP.md. State the theorems with intuitive explanations; do not pretend graphical evidence proves them. Embedded example 4: bracket a root and explain what is guaranteed.
-5. Physical Applications (`limits-continuity-physics`): piecewise position models, matching conditions, idealized abrupt velocity changes (supplied velocities or prior limit definition, no derivative rules), continuous quantities versus model-dependent jumps, physical domains and units. Embedded example 5: match a piecewise trajectory at a transition, symbolic first and numeric last. Distinguish continuity from smoothness and avoid claiming every physical quantity is continuous.
-6. Practice Problems (`limits-continuity-practice`): retain five embedded examples, four grouped worked problems with individual solution dropdowns and ten independent problems with concise shared answer key. Cover endpoint tests, discontinuity types, laws, theorem hypotheses, physical units and model interpretation.
+1. Finite limits and quantifiers (limits-formal-finite): epsilon output tolerance, delta input neighborhood, punctured condition, quantifier order and independence from x; graph with bands. Example 1 linear function.
+2. Selecting delta (limits-formal-delta): work backward then prove forward; linear and quadratic examples, local bounds, min choices. Example 2 quadratic.
+3. Formal proofs and failure of limits (limits-formal-proofs): constant, rational example with denominator bounded away from zero; negation of definition and jump counterexample. Example 3 rational.
+4. One-sided and infinite variants (limits-formal-variants): one-sided finite, signed infinite at finite point, finite and infinite limits at infinity; distinguish thresholds from tolerances. Example 4 inverse square divergence.
+5. Physical measurement tolerances (limits-formal-physics): units of epsilon and delta, model versus measurement uncertainty; symbolic first. Example 5 position tolerance for constant velocity.
+6. Practice (limits-formal-practice): four worked dropdowns, ten independent with shared concise key.
 
-## Multimedia and acceptance
+Reproducible Matplotlib epsilon/delta band figure and responsive original JS with adjustable epsilon and delta, static-first tab-set. Numerical samples illustrate but cannot certify universal quantifiers. No derivative rules. Verify proofs and counterexamples, dimensions, responsive controls, source and rendered checks where available. Preserve table and CSS corrections, consolidated navigation. Final cumulative changed-files archive tested on clean v0.1.06; no deployment without authorization.
 
-Plan reproducible Matplotlib figures for discontinuity classification and theorem hypotheses. Consider one responsive original JS demonstration of adjustable piecewise matching and one root-bracketing exploration, with explicit distinction between numerical evidence and theorem guarantees. Use static-first tabs only for equivalent representations. Reuse existing responsive iframe and theme conventions; no PhET. Add numerical model tests and source/rendered heading checks. Preserve canonical labels and previous content. Inspect static figures and, when available, browser keyboard access, mobile and light/dark layouts. Run strict build and post-build checker when available; report blockers explicitly. Avoid derivative rules, L'Hôpital and Taylor series. Final minor release: cumulative changed-files ZIP, update VERSION, reader-facing README and development metadata only after audit. Verify final archive on a clean preceding final release without intermediate patches, include any outstanding corrective files and rerun regression checks after extraction. No deployment without authorization.
+Pass .04: quadratic and reciprocal proofs, local bounds, minimum conditions and quantified jump counterexample. Rendered checks pending.
 
-## Baseline verification — 0.1.06.01
+Pass .05: signed one-sided and infinite definitions, finite limits at infinity, inverse-square divergence example and threshold comparison. Rendered checks pending.
 
-Reopened v0.1.05 working source. All 45 entries in final v0.1.05 patch match working source byte-for-byte; ZIP integrity passed. Repository checker confirms VERSION 0.1.05 and six published TOC pages. 19 Python tests and eight Node suites passed. Jupyter Book executable absent; strict build and browser checks remain pending. Archived prior active release. Planning only: no public content or navigation changed.
+Pass .06: dimensional tolerances, constant-velocity example, inclusive versus strict bounds, multiple input errors, model discrepancy and statistical dispersion. Rendered checks pending.
 
-## 0.1.06.02
-Added continuity and discontinuity sections, two examples, table pipe correction and scoped target-heading CSS safeguard. Added source table-pipe and rendered table/heading structure checks. Computed CSS and strict build still require rendered verification.
+Pass .07: two reproducible figures, linear tolerance interactive with exact integer-tick validity, static-first tabs, four worked and ten independent problems. Rendered checks pending.
 
-## 0.1.06.03
-Added algebraic and composition laws, elementary function domain table, exponential/logarithmic continuity arguments and composite domain example. Updated source and rendered heading checks; preserved prior rendering corrections.
-
-## 0.1.06.04
-Added IVT and EVT statements, exact bisection example, error bound, uniqueness distinction and counterexamples. Updated canonical heading and example-count checks.
-
-## 0.1.06.05
-Added piecewise collision trajectory, exact one-sided displacement ratios, slack spring matching and physical IVT/EVT applications. Fifth embedded example and canonical heading checks added. Prior rendering corrections retained.
-
-## 0.1.06.06
-Added three reproducible figures, two responsive interactive models, four worked and ten independent problems. Retained five examples and previous rendering fixes. Browser and strict build verification pending.
-
-## 0.1.06.07
-Reviewed all 19 examples and exercises, regenerated and visually inspected three figures, clarified the separate piecewise model caption, adjusted cubic plot headroom, and retained table and heading fixes. Updated version and reader-facing README. Strict Jupyter Book build and browser computed-style checks unavailable.
+Pass .08: reviewed all 19 examples and problems, corrected nine display delimiter endings, clarified center marker and error bounds. Source checks and clean-baseline archive verification; rendered checks pending.

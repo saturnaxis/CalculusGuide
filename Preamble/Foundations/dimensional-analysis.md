@@ -24,7 +24,23 @@ Terms that are added or equated must have the same dimensions. Products and quot
 :::{admonition} Example — Checking a proposed equation
 :class: example
 
-The expression $v^2=v_0^2+2at$ is dimensionally inconsistent: the first two terms have dimensions $L^2T^{-2}$ but $at$ has dimensions $LT^{-1}$. Replacing time by displacement gives the dimensionally consistent expression $v^2=v_0^2+2a\Delta x$. Dimensional consistency alone does not prove the equation; this kinematic result requires constant acceleration.
+The expression $v^2=v_0^2+2at$ is dimensionally inconsistent. Compare the dimensions:
+
+$$
+\begin{aligned}
+[v^2]=[v_0^2]&=L^2T^{-2},\\
+[at]&=LT^{-1},\\
+[a\Delta x]&=L^2T^{-2}.
+\end{aligned}
+$$
+
+Replacing time by displacement gives the dimensionally consistent expression
+
+$$
+v^2=v_0^2+2a\Delta x.
+$$
+
+Dimensional consistency alone does not prove the equation; this kinematic result requires constant acceleration.
 :::
 
 ### Dimensionless quantities
@@ -42,7 +58,16 @@ T&=L^{a+b}T^{-2b},\\
 a+b&=0, & -2b&=1.
 \end{align}
 
-Thus $a=1/2$ and $b=-1/2$, so $P=C\sqrt{\ell/g}$. Dimensional analysis cannot determine $C$ or rule out dependence on a dimensionless amplitude. The small-amplitude ideal pendulum has $C=2\pi$; that value requires further physical analysis.
+Solving the exponent equations gives
+
+$$
+\begin{aligned}
+a&=1/2,&b&=-1/2,\\
+P&=C\sqrt{\ell/g}.
+\end{aligned}
+$$
+
+Dimensional analysis cannot determine $C$ or rule out dependence on a dimensionless amplitude. The small-amplitude ideal pendulum has $C=2\pi$; that value requires further physical analysis.
 
 ### Unit conversions
 

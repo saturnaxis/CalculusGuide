@@ -52,7 +52,20 @@ For nonvertical lines, equal slopes mean the lines are parallel or coincident. L
 :::{admonition} Example — Constructing a perpendicular line
 :class: example
 
-The line through $(1,3)$ and $(5,5)$ has slope $m=(5-3)/(5-1)=1/2$. Its equation is $y-3=\tfrac12(x-1)$, or $x-2y+5=0$. A perpendicular line through $(1,3)$ is $y-3=-2(x-1)$, or $2x+y-5=0$.
+The line through $(1,3)$ and $(5,5)$ has slope
+
+$$
+m=\frac{5-3}{5-1}=\frac12.
+$$
+
+The line and its perpendicular through $(1,3)$ have equations
+
+$$
+\begin{aligned}
+y-3&=\tfrac12(x-1)\implies x-2y+5=0,\\
+y-3&=-2(x-1)\implies 2x+y-5=0.
+\end{aligned}
+$$
 :::
 
 The distance from a point $(x_0,y_0)$ to the line $Ax+By+C=0$, assuming equal-scale Cartesian coordinates, is
