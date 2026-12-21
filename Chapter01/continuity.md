@@ -277,7 +277,7 @@ Although the numerator is defined at $-2$, the quotient is not. The zero denomin
 (limits-continuity-theorems)=
 ### Intermediate Value Theorem and Extreme Value Theorem
 
-Continuity on an entire closed interval provides guarantees that continuity at a single point cannot. The following theorems are existence results: they establish that certain values are attained, without necessarily locating the inputs or establishing uniqueness. We state them here without proof; their general proofs rely on completeness of the real numbers, not on a graph or a finite set of samples.
+Continuity on an entire closed interval provides guarantees that continuity at a single point cannot. The following theorems are existence results: they establish that certain values are attained, without necessarily locating the inputs or establishing uniqueness. We state them here without proof; their general proofs rely on completeness of the real numbers (in particular, every nonempty set of real numbers bounded above has a least upper bound), not on a graph or a finite set of samples.
 
 #### Intermediate Value Theorem
 
@@ -299,7 +299,7 @@ continuity guarantees at least one root in $(a,b)$. An endpoint value of zero al
 
 #### Root bracketing and bisection
 
-Bisection converts the existence guarantee into a systematic numerical method. Begin with a continuous function and a sign-changing bracket $[a,b]$. Compute its midpoint:
+Bisection converts the existence guarantee into a systematic numerical method. Begin with a continuous function and a sign-changing bracket $[a,b]$, an interval whose endpoint function values have opposite signs. Bisection means repeatedly dividing this interval in half. Compute its midpoint:
 
 $$
 m=\frac{a+b}{2}.

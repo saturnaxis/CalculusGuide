@@ -3,7 +3,7 @@
 
 Real numbers describe positions on a number line, magnitudes, and the values of real-valued functions. Physics calculations also attach units to many of these numbers; the numerical value depends on the chosen unit.
 
-The distinction between exact and approximate numbers matters when an algebraic result is used in a physical calculation. An interval describes a set of admissible values, whereas an absolute-value inequality often expresses a tolerance around a reference value.
+The distinction between exact and approximate numbers matters when an algebraic result is used in a physical calculation. An interval describes a set of admissible values (those satisfying a stated restriction), whereas an absolute-value inequality often expresses a tolerance around a reference value.
 
 ### Number systems and intervals
 
@@ -57,7 +57,7 @@ $$
 The absolute value is the distance from zero. The distance between two real numbers $a$ and $b$ is $|b-a|$.
 :::
 
-For $r>0$, an absolute-value inequality compares the distance from $a$ with the radius $r$. The less-than inequalities describe the interior; the greater-than inequalities describe the exterior. Equality determines whether the boundary points are included.
+For $r>0$, an absolute-value inequality compares the distance from $a$ with the radius $r$. The less-than inequalities describe the interior of the interval, between its boundary points; the greater-than inequalities describe the exterior, on either side. Equality determines whether the boundary points are included.
 
 $$
 \begin{aligned}

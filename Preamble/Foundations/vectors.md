@@ -1,7 +1,7 @@
 (foundations-vectors)=
 ## Vector algebra
 
-A scalar is a number with appropriate units. A vector has magnitude and direction. Displacement, velocity, force, electric field and momentum are examples. Here we work in a right-handed orthonormal Cartesian system; vector calculus comes later.
+A scalar is a number with appropriate units. A vector has magnitude and direction. Displacement, velocity, force, electric field and momentum are examples. Here we work in a right-handed orthonormal Cartesian system (the basis vectors are mutually perpendicular and have unit length); vector calculus comes later.
 
 Vector components depend on the chosen axes, but the geometric vector does not. Dot products measure signed alignment, while cross products encode an oriented perpendicular direction. These distinctions determine whether a physical calculation produces a scalar or a vector.
 
@@ -42,7 +42,7 @@ For a nonzero planar vector, apply the [quadrant corrections](trig-quadrants), i
 
 ### Addition and scaling
 
-Once vectors share a basis, addition and scalar multiplication can be performed independently along each axis.
+Once vectors are expressed in the same basis (the set of directions used to resolve their components), addition and scalar multiplication can be performed independently along each axis.
 
 $$
 \begin{aligned}
@@ -52,7 +52,7 @@ c\mathbf A&=(cA_x,cA_y,cA_z).
 \end{aligned}
 $$
 
-Addition is commutative and associative. Geometrically, place the tail of the second vector at the head of the first; the resultant extends from the first tail to the second head. A negative scalar reverses direction as well as scaling the magnitude by its absolute value. Only compatible physical quantities may be added.
+Addition is commutative (the order of the vectors does not matter) and associative (the grouping of successive additions does not matter). Geometrically, place the tail of the second vector at the head of the first; the resultant extends from the first tail to the second head. A negative scalar reverses direction as well as scaling the magnitude by its absolute value. Only compatible physical quantities may be added.
 
 :::{admonition} Example — Forces in a plane
 :class: example

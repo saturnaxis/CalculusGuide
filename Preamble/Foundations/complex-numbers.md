@@ -3,7 +3,7 @@
 
 Complex numbers organize rotations, oscillations, AC circuit quantities and quantum amplitudes. They extend real arithmetic without abandoning its algebraic rules. The imaginary unit satisfies $i^2=-1$; electrical engineering often uses $j$ instead to avoid confusion with electric current.
 
-Cartesian form is convenient for addition, whereas polar form exposes magnitude and rotation. The argument is defined only up to whole revolutions for a nonzero complex number; zero has no defined argument. Choose a principal interval when a unique representative is needed.
+Cartesian form is convenient for addition, whereas polar form exposes magnitude and rotation. The argument, or angle measured from the positive real axis, is defined only up to whole revolutions for a nonzero complex number; zero has no defined argument. Choose a principal interval, a specified range of angles that selects one representative of each direction, when a unique representative is needed.
 
 ### Cartesian form and arithmetic
 
@@ -20,7 +20,7 @@ $$
 
 The last rule follows by distributing terms and using $i^2=-1$. Complex multiplication is not a dot or cross product of the corresponding plane vectors.
 
-Conjugation reflects a complex number across the real axis, while the modulus measures its distance from the origin:
+Conjugation reflects a complex number across the real axis, while the modulus (magnitude) measures its distance from the origin:
 
 $$
 \begin{aligned}

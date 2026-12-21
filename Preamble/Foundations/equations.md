@@ -1,9 +1,7 @@
 (foundations-equations)=
 ## Equations and inequalities
 
-To solve an equation is to find all values for which the two sides agree, within the original domain. Equivalent operations preserve the solution set. Squaring both sides or multiplying by an expression that can vanish may produce extra candidate solutions; division by such an expression may lose solutions.
-
-Solving an equation means finding every admissible input that makes both sides equal. Reversible operations preserve the solution set; squaring or multiplying by a potentially zero expression may not. Substitution into the original equation is therefore an important final check.
+To solve an equation is to find every admissible input for which the two sides agree, within the original domain. Equivalent, reversible operations preserve the solution set. Squaring both sides or multiplying by an expression that can vanish may produce extra candidate solutions; division by such an expression may lose solutions. Substitution into the original equation is therefore an important final check.
 
 ### Linear and quadratic equations
 
@@ -63,7 +61,7 @@ For a rational equation, find the excluded denominator zeros first. Multiply by 
 Solve $2/(x-1)=3/(x+2)$ for $x\ne1,-2$. Multiplication by $(x-1)(x+2)$ gives $2(x+2)=3(x-1)$, so $x=7$. Both denominators are nonzero and both sides equal $1/3$.
 :::
 
-For radical equations, isolate the radical, identify sign restrictions, and square only after noting that potentially extraneous roots must be checked.
+For radical equations, isolate the radical and identify sign restrictions before squaring. An extraneous root is a candidate that satisfies a transformed equation but not the original equation; substitution distinguishes the valid roots from the extraneous ones.
 
 :::{admonition} Example — Extraneous roots
 :class: example
@@ -75,7 +73,7 @@ Solve $\sqrt{x+6}=x$. The right-hand side must satisfy $x\ge0$. Squaring gives $
 
 Adding the same real number to both sides of an inequality preserves its direction. Multiplication or division by a positive number preserves direction; by a negative number it reverses direction. With an unknown sign, distinguish cases instead of multiplying blindly.
 
-For polynomial or rational inequalities, factor and mark zeros of the numerator and denominator on a number line. Between consecutive such points a nonzero continuous polynomial or rational expression has constant sign. Determine the sign using a representative value on each interval; include numerator zeros only for non-strict inequalities, and never include denominator zeros.
+For polynomial or rational inequalities, factor and mark zeros of the numerator and denominator on a number line. Between consecutive such points a nonzero continuous polynomial or rational expression has constant sign. Determine the sign using a representative value on each interval; include numerator zeros only for non-strict inequalities (those allowing equality), and never include denominator zeros.
 
 :::{admonition} Example — Rational inequality
 :class: example

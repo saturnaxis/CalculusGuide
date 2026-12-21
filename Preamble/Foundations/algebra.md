@@ -19,7 +19,7 @@ $$
 
 The quotient, negative-exponent, and zero-exponent rules require $a\ne0$. The first row combines powers with the same base; the second distributes an outer exponent.
 
-For positive real $a$ and rational $m/n$ with $n>0$, define $a^{m/n}=(\sqrt[n]{a})^m$. The principal square root $\sqrt a$ is nonnegative and exists over the reals when $a\ge0$; odd roots also allow negative arguments. For nonnegative $a,b$, the square-root rules are
+For positive real $a$ and rational $m/n$ with $n>0$, define $a^{m/n}=(\sqrt[n]{a})^m$. The radicand is the expression under a radical sign. The principal square root $\sqrt a$ is nonnegative and exists over the reals when $a\ge0$; odd roots also allow negative arguments. For nonnegative $a,b$, the square-root rules are
 
 $$
 \begin{aligned}
@@ -52,7 +52,7 @@ $$
 
 In the cube identity, choose the upper signs together for a sum and the lower signs together for a difference.
 
-For a monic quadratic $x^2+bx+c$, seek two numbers with sum $b$ and product $c$. For instance, $x^2-5x+6=(x-2)(x-3)$.
+For a monic quadratic (one whose leading coefficient is one) $x^2+bx+c$, seek two numbers with sum $b$ and product $c$. For instance, $x^2-5x+6=(x-2)(x-3)$.
 
 :::{figure} ../../_static/figures/algebra-factoring-area.png
 :alt: A rectangle with sides x plus 2 and x plus 3 is divided into four areas x squared, 2x, 3x and 6.

@@ -18,7 +18,7 @@ Direct proportionality means $y=kx$; inverse proportionality means $y=k/x$ for n
 :::{admonition} Example — Inverse-square illumination
 :class: example
 
-For an isotropic point source of power $P$, the power is spread over a sphere of area $4\pi r^2$. Neglecting absorption, the irradiance is
+For an isotropic point source (one that emits equally in all directions) of power $P$, the power is spread over a sphere of area $4\pi r^2$. Neglecting absorption, the irradiance (power received per unit area on a surface perpendicular to the rays) is
 
 $$
 I(r)=\frac{P}{4\pi r^2},\qquad r>0.

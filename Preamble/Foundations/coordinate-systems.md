@@ -3,11 +3,19 @@
 
 The same point can be described by different numbers depending on the choice of coordinate system. Cartesian coordinates are convenient for rectangular geometry; polar, cylindrical, and spherical coordinates are often simpler when a system has rotational symmetry. A change of coordinates changes the description, not the physical point. The {ref}`analytic geometry <foundations-geometry>` section develops distances and curves in the plane; here we extend these descriptions to space.
 
-Coordinate systems label the same physical point in different ways. Choose a system that matches the symmetry of the problem, and distinguish a coordinate value from a physical distance. Angular coordinates may be nonunique or undefined on an axis.
+Distinguish a coordinate value from a physical distance. Angular coordinates may be nonunique or undefined on an axis.
 
 ### Cartesian coordinates
 
-In a right-handed Cartesian system, a point has coordinates $(x,y,z)$ along three mutually perpendicular axes. The distance from the origin is $r=\sqrt{x^2+y^2+z^2}$. For two points $P_1=(x_1,y_1,z_1)$ and $P_2=(x_2,y_2,z_2)$, the separation is
+In a right-handed Cartesian system, a point has coordinates $(x,y,z)$ along three mutually perpendicular axes.
+
+:::{admonition} Tip — Right-handed coordinates
+:class: tip
+
+Point the fingers of your right hand along the positive x-axis and curl them toward the positive y-axis. Your thumb points along the positive z-axis. This orientation determines the sign of cross products in vector algebra.
+:::
+
+ The distance from the origin is $r=\sqrt{x^2+y^2+z^2}$. For two points $P_1=(x_1,y_1,z_1)$ and $P_2=(x_2,y_2,z_2)$, the separation is
 
 $$
 d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}.

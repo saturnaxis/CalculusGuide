@@ -1,7 +1,7 @@
 (foundations-trig-applications)=
 ## Applications of trigonometry
 
-A large fraction of the trigonometry used in physics can be reduced to geometry, sums of angles, and combinations of sinusoids. This section applies the {ref}`trigonometric functions <foundations-trig>` and {ref}`identity reference <foundations-trig-identities>` to several recurring calculations. These are algebraic and geometric previews; the dynamical models that produce them are developed in physics and the later calculus chapters.
+A large fraction of the trigonometry used in physics can be reduced to geometry, sums of angles, and combinations of sinusoids. This section applies the {ref}`trigonometric functions <foundations-trig>` and {ref}`identity reference <foundations-trig-identities>` to several recurring calculations. These are algebraic and geometric previews; the dynamical models (which describe how physical systems evolve) that produce them are developed in physics and the later calculus chapters.
 
 The same trigonometric relationships describe geometric projections and periodic physical signals. Establish the angle convention first: a bearing, a Cartesian direction and a phase shift need not be measured from the same reference axis.
 
@@ -37,14 +37,14 @@ F_y&=(20\,\mathrm N)\sin120^\circ=10\sqrt3\,\mathrm N.
 \end{aligned}
 $$
 
-The negative horizontal component is consistent with quadrant II. Conversely, a vector with these components has magnitude $\sqrt{100+300}\,\mathrm N=20\,\mathrm N$. Using only $\tan^{-1}(F_y/F_x)$ would give $-60^\circ$, the opposite direction. Quadrant-aware reconstruction gives $120^\circ$.
+The negative horizontal component is consistent with quadrant II. Conversely, a vector with these components has magnitude $\sqrt{100+300}\,\mathrm N=20\,\mathrm N$. Using only $\tan^{-1}(F_y/F_x)$ would give $-60^\circ$, the opposite direction. Reconstructing the direction using the signs of both components gives $120^\circ$.
 :::
 
 Full vector addition and products will be developed in the Foundations section on vectors and later in spatial geometry.
 
 ### Non-right triangles
 
-Drop a perpendicular from a vertex to the line containing the opposite side. This construction recovers right triangles even when the foot of the perpendicular falls outside the original triangle.
+Drop a perpendicular from a vertex to the line containing the opposite side. This construction recovers right triangles even when the foot of the perpendicular (its intersection with the extended side) falls outside the original triangle.
 
 :::{figure} ../../_static/figures/outside-altitude.png
 :alt: Altitude h from the upper vertex lands beyond the right end of base c.

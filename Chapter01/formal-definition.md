@@ -27,7 +27,7 @@ $$
 
 :::
 
-The strict lower bound excludes the input $a$. This punctured neighborhood allows the limit to exist even when $f(a)$ is undefined or differs from $L$. The definition concerns all other domain inputs in the neighborhood, not merely a sequence of sampled values.
+The strict lower bound excludes the input $a$. Excluding the center of the input interval allows the limit to exist even when $f(a)$ is undefined or differs from $L$. The definition concerns all other domain inputs in the neighborhood, not merely a sequence of sampled values.
 
 #### Graphical interpretation
 
@@ -63,11 +63,15 @@ For the linear model, the open input neighborhood fits inside the output band wh
 
 #### Quantifier order
 
+:::{tip} Mathematical quantifiers
+A quantifier specifies how broadly a statement applies. The universal quantifier means "for every"; the existential quantifier means "there exists." In a limit proof, the order matters: one choice of input tolerance must work for all inputs satisfying the stated condition. To negate a quantified statement, interchange universal and existential quantifiers without changing their order, and negate the condition being asserted.
+:::
+
 The order of the choices matters:
 
 1. An arbitrary positive output tolerance $\epsilon$ is specified.
 2. A positive input tolerance $\delta$ is chosen, possibly depending on $\epsilon$ and the fixed function and limit parameters.
-3. Every domain input satisfying the punctured-neighborhood condition must meet the output tolerance.
+3. Every domain input within the chosen input interval, excluding the approach point, must meet the output tolerance.
 
 The choice of $\delta$ cannot depend on the particular input $x$ selected in the third step. Choosing one input that works, or checking a fixed tolerance only, does not establish the limit. The definition requires a suitable neighborhood for every positive output tolerance, however small.
 
@@ -108,11 +112,11 @@ This proves the limit. For example, an output tolerance of $0.03$ permits an inp
 (limits-formal-delta)=
 ### Selecting delta
 
-#### Working backward and proving forward
+#### Finding and verifying delta
 
 The desired output inequality provides a starting point for discovering a suitable input tolerance. For a linear function, the output error is a constant multiple of the input error. For nonlinear functions, the multiplier may itself depend on the input. Restricting the input to a fixed neighborhood first allows us to replace that multiplier with a constant bound.
 
-Working backward is a discovery procedure, not the proof itself. Once a candidate tolerance has been selected, begin again with an arbitrary positive $\epsilon$ and prove the required implication forward. A sufficient tolerance need not be the largest possible tolerance.
+Finding a candidate tolerance is not the proof itself. To verify the choice, begin with an arbitrary positive $\epsilon$, select the corresponding input tolerance, and show that every input satisfying the input condition also satisfies the output condition. A sufficient tolerance need not be the largest possible tolerance.
 
 #### Local bounds and minimum conditions
 
@@ -150,7 +154,7 @@ $$
 \lim_{x\to3}x^2=9.
 $$
 
-**Discover the tolerance.** Factor the output error and restrict the input to a neighborhood of radius one:
+**Determine a suitable input tolerance.** Factor the output error and restrict the input to a neighborhood of radius one:
 
 $$
 \begin{aligned}
@@ -161,7 +165,7 @@ $$
 
 It is sufficient to require both $|x-3|<1$ and $|x-3|<\epsilon/7$.
 
-**Prove forward.** Given any $\epsilon>0$, choose
+**Verify the chosen tolerance.** Given any $\epsilon>0$, choose
 
 $$
 \delta=\min\left\{1,\frac{\epsilon}{7}\right\}>0.
@@ -199,7 +203,7 @@ $$
 \lim_{x\to2}\frac{1}{x}=\frac12.
 $$
 
-**Discover the tolerance.** Combining fractions gives
+**Determine a suitable input tolerance.** Combining fractions gives
 
 $$
 \left|\frac1x-\frac12\right|=\frac{|x-2|}{2|x|}.
@@ -213,7 +217,7 @@ $$
 
 Consequently, the denominator cannot vanish and the output error is less than $|x-2|/2$. An input tolerance no larger than $2\epsilon$ is sufficient within this neighborhood.
 
-**Prove forward.** Given any $\epsilon>0$, choose
+**Verify the chosen tolerance.** Given any $\epsilon>0$, choose
 
 $$
 \delta=\min\{1,2\epsilon\}>0.
@@ -230,7 +234,7 @@ $$
 \end{aligned}
 $$
 
-This proves the limit. The preliminary restriction is essential to this particular estimate: it supplies a uniform lower bound on the denominator.
+This proves the limit. The preliminary restriction is essential to this particular estimate: it supplies a uniform lower bound on the denominator (one positive bound valid for every input in the chosen interval).
 
 :::
 
@@ -275,7 +279,7 @@ x=\begin{cases}
 \end{cases}
 $$
 
-In either case, the chosen input lies in the punctured neighborhood and its output error satisfies
+In either case, the chosen input lies within the chosen interval, excluding the approach point, and its output error satisfies
 
 $$
 0<|x|=\frac{\delta}{2}<\delta,
@@ -317,7 +321,7 @@ $$
 \end{aligned}
 $$
 
-The domain must accumulate at $a$ on both sides for these two-sided definitions. For a one-sided infinite limit, replace the punctured neighborhood by the corresponding one-sided input condition above. For instance, $1/x$ approaches positive infinity from the right of zero and negative infinity from the left: choosing $\delta=1/M$ gives the required strict inequalities on each side. Neither signed two-sided infinite limit exists for this function.
+The domain must contain points arbitrarily close to $a$ on both sides for these two-sided definitions. For a one-sided infinite limit, replace the two-sided input condition by the corresponding one-sided input condition above. For instance, $1/x$ approaches positive infinity from the right of zero and negative infinity from the left: choosing $\delta=1/M$ gives the required strict inequalities on each side. Neither signed two-sided infinite limit exists for this function.
 
 :::{admonition} Example 4 — Inverse-square divergence
 :class: example
@@ -336,7 +340,7 @@ $$
 0<|x-a|<\frac{1}{\sqrt M}.
 $$
 
-**Prove forward.** Choose $\delta=1/\sqrt M>0$. For every input satisfying $0<|x-a|<\delta$,
+**Verify the chosen tolerance.** Choose $\delta=1/\sqrt M>0$. For every input satisfying $0<|x-a|<\delta$,
 
 $$
 \begin{aligned}
@@ -351,7 +355,7 @@ This proves positive divergence on both sides. For example, a threshold of $M=10
 
 #### Finite limits at infinity
 
-At infinity, there is no finite approach point and no punctured neighborhood. Instead, assume the domain is unbounded in the indicated direction. For every $\epsilon>0$, there must exist $R>0$ such that every domain input obeys the corresponding implication:
+At infinity, there is no finite approach point and no interval centered on an approach point. Instead, assume the domain is unbounded in the indicated direction. For every $\epsilon>0$, there must exist $R>0$ such that every domain input obeys the corresponding implication:
 
 $$
 \begin{aligned}
@@ -405,7 +409,7 @@ For $f(x)=x^2$, choose $R=\sqrt M$. Either tail then satisfies $x^2>M$, establis
 In each case the output requirement is prescribed first, the input restriction is chosen second, and the implication must hold for every domain input satisfying that restriction. Smaller input neighborhoods and more distant tails are allowed; a finite set of numerical samples cannot establish these universal conditions.
 
 :::{figure} ../_static/figures/limits-divergence-threshold.png
-:alt: Inverse-square function exceeding four within a punctured radius of one half.
+:alt: Inverse-square function exceeding four at nonzero distances less than one half from the singularity.
 :width: 560px
 
 For $M=4$, every nonzero distance smaller than $0.5$ gives an output greater than four.
@@ -445,7 +449,7 @@ x(t_*)&=x_0+vt_*.
 \end{aligned}
 $$
 
-**Work backward.** Subtract the two positions and take the magnitude:
+**Determine a suitable timing tolerance.** Subtract the two positions and take the magnitude:
 
 $$
 \begin{aligned}
@@ -468,7 +472,7 @@ $$
 [\delta_t]=\frac{L}{LT^{-1}}=T.
 $$
 
-**Prove forward.** For any admissible measured time with $|t-t_*|<\delta_t$,
+**Verify the chosen tolerance.** For any admissible measured time with $|t-t_*|<\delta_t$,
 
 $$
 \begin{aligned}
@@ -517,7 +521,7 @@ Even this bound concerns only the predictions of the model. Acceleration, calibr
 
 #### Deterministic bounds and statistical uncertainty
 
-A deterministic error bound states that every admissible input error satisfies a specified inequality. Statistical uncertainty instead describes a distribution or a measure of dispersion, such as a standard deviation. A standard deviation is not generally a maximum possible error.
+A deterministic error bound states that every admissible input error satisfies a specified inequality. Such a guarantee is conditional on the stated error bounds and model assumptions; it is not a probability statement. Statistical uncertainty instead describes a distribution or a measure of dispersion (the spread of values), such as a standard deviation. A standard deviation is not generally a maximum possible error.
 
 For example, if the timing error is a random variable with standard deviation $\sigma_t$, and the constant velocity and initial position are exact, the linear model gives
 
@@ -540,7 +544,7 @@ Formal limit reasoning therefore provides a way to translate prescribed determin
 ```{dropdown} Solution 1
 :class-container: etamu-dropdown
 
-For arbitrary $\epsilon>0$, choose $\delta=\epsilon/2$. For every input in the punctured neighborhood,
+For arbitrary $\epsilon>0$, choose $\delta=\epsilon/2$. For every input within the chosen interval, excluding the approach point,
 
 $$
 \begin{aligned}

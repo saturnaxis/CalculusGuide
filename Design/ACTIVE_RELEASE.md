@@ -1,37 +1,52 @@
-# Active release — 0.1.07
+# Active release — 0.1.08
 
-Baseline v0.1.06; retain VERSION until final packaging. Instant only; explicit permission before agentic handoff.
+Baseline v0.1.07; retain VERSION until final packaging. Instant only; explicit permission before any agentic handoff. No deployment.
 
 | Pass | Scope | Status |
 |---|---|---|
-| 0.1.07.01 | Continuity readability and permanent principle; earlier content read-only audit | Complete (source) |
-| 0.1.07.02 | Formal limit section planning | Complete (plan) |
-| 0.1.07.03 | Finite limit definition and graphical interpretation; approved earlier readability pass | Complete (source) |
-| 0.1.07.04 | Selecting delta and formal proofs | Complete (source) |
-| 0.1.07.05 | One-sided and infinite variants | Complete (source) |
-| 0.1.07.06 | Physical tolerances | Complete (source) |
-| 0.1.07.07 | Figures, interactive and practice | Complete (source) |
-| 0.1.07.08 | Integrated audit and clean-baseline packaging | Complete (source) |
+| 0.1.08.01 | Mathematical Language and Context principle, terminology guide, homepage and Preamble review, revised plan | Complete (source) |
+| 0.1.08.02 | Foundations: numbers, algebra, equations, functions, polynomials/rational functions, exponentials/logarithms and trigonometry | Complete (source) |
+| 0.1.08.03 | Foundations: geometry, coordinates, vectors, complex numbers, sums/products, modeling, dimensional analysis, approximations and cumulative practice | Complete (source) |
+| 0.1.08.04 | Sections 1.1–1.4: contextual explanations and designated phrase replacements | Complete (source) |
+| 0.1.08.05 | Sections 1.5–1.6: contextual explanations, proof language, quantifiers and tolerances; designated phrase replacements | Complete (source) |
+| 0.1.08.06 | Integrated terminology and readability audit: embedded examples, worked solutions, independent practice, captions, interactive instructions and admonition density | Complete (source screening; rendered review pending) |
+| 0.1.08.07 | Section 1.7 detailed plan and coverage review | Complete (planning) |
+| 0.1.08.08 | Instantaneous rates and local approximations | Complete (source) |
+| 0.1.08.09 | Limiting regimes and relativistic media | Complete (source) |
+| 0.1.08.10 | Discrete sums and mass-distribution media | Complete (source) |
+| 0.1.08.11 | Model validation and worked problems | Complete (source) |
+| 0.1.08.12 | Independent practice and mathematical audit | Complete (source) |
+| 0.1.08.13 | Integrated acceptance and cumulative packaging | Source checks resumed; rendered acceptance deferred |
+| 0.1.08.14 | Final source packaging for author deployment | Complete (rendered acceptance deferred) |
 
-## Section 1.6 plan
+## Acceptance and scope
 
-Use a single included fragment Chapter01/formal-definition.md, H2 Formal Definition of a Limit, label limits-formal-definition. No separate TOC page. Native H3/H4 headings and canonical labels. Include only when instructional content is ready.
+The author's post-audit decision supersedes the earlier recommendation to simplify most vocabulary. Keep undergraduate terminology and add concise context where needed; replace only the three designated ambiguous expressions as specified in LANGUAGE_CONTEXT_GUIDE.md. Use inline explanations for short definitions, selective tip admonitions for substantive context. Do not create a public glossary or extra sidebar entry. Preserve current chapter and Foundations assembly, native numbering, exercises, answers, labels, equation grouping, media and rendering fixes.
 
-1. Finite limits and quantifiers (limits-formal-finite): epsilon output tolerance, delta input neighborhood, punctured condition, quantifier order and independence from x; graph with bands. Example 1 linear function.
-2. Selecting delta (limits-formal-delta): work backward then prove forward; linear and quadratic examples, local bounds, min choices. Example 2 quadratic.
-3. Formal proofs and failure of limits (limits-formal-proofs): constant, rational example with denominator bounded away from zero; negation of definition and jump counterexample. Example 3 rational.
-4. One-sided and infinite variants (limits-formal-variants): one-sided finite, signed infinite at finite point, finite and infinite limits at infinity; distinguish thresholds from tolerances. Example 4 inverse square divergence.
-5. Physical measurement tolerances (limits-formal-physics): units of epsilon and delta, model versus measurement uncertainty; symbolic first. Example 5 position tolerance for constant velocity.
-6. Practice (limits-formal-practice): four worked dropdowns, ten independent with shared concise key.
+Pass .01 covers home.md, Preamble/reference.md and Preamble/notation.md, plus development documentation. Instructional Foundations and Chapter 1 fragments are intentionally unchanged; the replacements are queued for .04–.05 and checked in .06. No change to VERSION, published release changelog header, README coverage or milestone narrative until warranted by the completed public release.
 
-Reproducible Matplotlib epsilon/delta band figure and responsive original JS with adjustable epsilon and delta, static-first tab-set. Numerical samples illustrate but cannot certify universal quantifiers. No derivative rules. Verify proofs and counterexamples, dimensions, responsive controls, source and rendered checks where available. Preserve table and CSS corrections, consolidated navigation. Final cumulative changed-files archive tested on clean v0.1.06; no deployment without authorization.
+Section 1.7 will cover physical models, instantaneous rates and limiting approximations, with the exact subsection and example plan established in .07. Retain the existing symbolic-first conventions, practice structure and static-first alternative media. Chapter review and Chapter 1 acceptance remain in the subsequent planned releases.
 
-Pass .04: quadratic and reciprocal proofs, local bounds, minimum conditions and quantified jump counterexample. Rendered checks pending.
+Pass .02 reviewed the first nine Foundations topics. Retained standard terminology; added local glosses and two selective tips (codomain/range and monotonicity), consolidated repetitive introductory prose, and preserved all exercises, formula blocks, anchors and media. See VERIFICATION.md.
 
-Pass .05: signed one-sided and infinite definitions, finite limits at infinity, inverse-square divergence example and threshold comparison. Rendered checks pending.
+Pass .03 reviewed the remaining nine Foundations topics; added contextual glosses and one right-handed-coordinate tip, retaining equations, practice, headings and media. See VERIFICATION.md.
 
-Pass .06: dimensional tolerances, constant-velocity example, inclusive versus strict bounds, multiple input errors, model discrepancy and statistical dispersion. Rendered checks pending.
+Pass .04 reviewed Sections 1.1–1.4; replaced five neighborhood phrases and one related domain phrase, added local context and one hypotheses tip. All mathematical expressions retained. See VERIFICATION.md.
 
-Pass .07: two reproducible figures, linear tolerance interactive with exact integer-tick validity, static-first tabs, four worked and ten independent problems. Rendered checks pending.
+Pass .05 reviewed Sections 1.5–1.6, replaced designated proof and neighborhood language, added one quantifier tip and contextual explanations of bisection, completeness and measurement bounds. Equations and independent answer keys preserved.
 
-Pass .08: reviewed all 19 examples and problems, corrected nine display delimiter endings, clarified center marker and error bounds. Source checks and clean-baseline archive verification; rendered checks pending.
+Pass .06: integrated source screening, terminology refinements and regression checks complete. Section 1.7 planning follows in .07. Rendered verification and exhaustive qualitative reread remain pending.
+
+Pass .07: detailed coverage, examples, practice, media and implementation plan in SECTION-1.7-PLAN.md. No public content changes.
+
+Pass .08: added native Section 1.7 include, first two subsections, two examples and reproducible energy-rate figure; extended source and rendered checks.
+
+Pass .09: added limiting regimes, example 3, static-first relativistic figure and interactive; 96 slider states verified.
+
+Pass .10: added discrete sums, example 4, mass bounds figure and responsive endpoint interactive; 100 integer states verified.
+
+Pass .11: added model validation, parallel resistance example and four worked problems; independent practice remains scheduled for .12.
+
+Pass .12: ten independent problems and shared answer key added; all 19 items reviewed in SECTION-1.7-AUDIT.md. Rendered acceptance remains pending.
+
+Pass .14: author authorized deployment verification in lieu of local rendered acceptance. Public VERSION advanced to 0.1.08 for deployment. Exhaustive qualitative reread not independently repeated; prior staged audits retained. See VERIFICATION.md.

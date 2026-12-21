@@ -139,3 +139,59 @@ Verification: repository checker (25 TOC pages), 19 Python tests, six Node suite
 # Verification — 0.1.02.07 (candidate)
 
 19 Python tests, six Node suites, repository metadata and 25 TOC pages passed. All 23 prior patch entries matched. Source counts: 202 Foundations exercises (167 worked, 35 independent). No strict build or integrated visual acceptance; qualitative review and balance remain open. No public version increment.
+
+# Verification — 0.1.03
+
+Layered archive reconciliation passed; 49 symbolic assertions for Section 1.2 passed, including directional limits and physical difference quotients. Inline limit notation audit passed for Preamble and Chapter01. Source navigation and exercise inventory verified. Strict Jupyter Book build and rendered desktop/mobile checks pending because the pinned package is absent. No deployment.
+
+# Verification — 0.1.08.01 (internal language-policy pass)
+
+Reconstructed 0.1.07 from the saved 0.1.00 milestone source and cumulative 0.1.01–0.1.07 archives, including the Foundations consolidation patch. All input ZIPs passed integrity checks; repository VERSION and six public TOC entries verified. Added the Mathematical Language and Context principle, internal terminology guide and authoring-template example; updated the active plan and corrected one stale description of Foundations navigation to match the existing consolidated TOC. Revised only the homepage and two Preamble reference pages; no Chapter 1 or Foundations instructional fragments, CSS, media, answers, TOC, VERSION or public README changed.
+
+Repository metadata check, 19 Python unit tests and ten Node regression suites passed. Strict Jupyter Book 1.0.4.post1 build (warnings as errors) and built-resource validator passed; the rendered tip and its cross-reference to the formal definition were verified in HTML. No fresh browser visual/interaction audit or live deployment performed. The three designated phrase replacements in earlier instructional content remain queued for .04–.05. Package root-relative changed files only; no public release increment.
+
+# Verification — 0.1.08.02 (internal Foundations language review)
+
+Preserved the verified .01 working tree as the comparison baseline. Reviewed numbers, algebra, equations, functions, polynomials/rational functions, exponentials/logarithms and all three trigonometry topics. Added inline context for admissible values, interior/exterior, radicand, monic quadratic, extraneous roots, non-strict inequalities, root multiplicity, singularities, attenuation, multiplicative change, signed projections, principal angles, parity, integrands, sinusoids, dynamical models and quadrant determination. Added two selective native tip admonitions for codomain/range and monotonicity; consolidated redundant introductory prose in equations, exponential/logarithmic functions and identities. Existing proof/limit wording replacements remain queued for .04–.05.
+
+Compared the nine topic sources with .01: existing inline and displayed mathematics identical in order (excluding new tip illustration), all practice sections byte-identical, all headings, canonical labels, figure/iframe directives, reference links and existing admonition directives preserved. All other public content, TOC, VERSION, README, CSS and multimedia byte-identical. Repository check (six public TOC pages), 19 Python tests, ten Node regression suites, strict local Jupyter Book build and built-resource checker passed. Both new tips verified in consolidated HTML. No fresh visual browser or deployment check performed. Root-relative .02 incremental changed-files patch tested over .01; final release remains 0.1.07 until integrated packaging.
+
+# Verification — 0.1.08.03 (remaining Foundations language review)
+
+Reconstructed 0.1.07 and applied .01 and .02 in order. Reviewed nine remaining topics; added one right-handed-coordinate tip and inline context for locus, implicit/parametric forms, normal direction, orthonormal basis, vector addition laws, argument/modulus, principal interval, reindexing, triangular index ranges, isotropy, irradiance, kinematic results, approximation regimes and axial/transverse directions. Existing residual and telescoping explanations retained. Compared all nine topic files: inline/display mathematics, practice sections, headings, labels and figure/iframe directives unchanged. All other files except the three development records unchanged. Repository check (six TOC pages), 19 Python tests and ten Node suites passed. Jupyter Book unavailable in this runtime; rendered and browser checks not performed. No deployment or handoff.
+
+# Verification — 0.1.08.04
+
+Compared against reconstructed .03 tree. Reviewed Sections 1.1–1.4, replaced five punctured-neighborhood phrases and one related domain phrase, added one hypotheses tip and targeted inline context. Existing math expressions, headings, labels, reference targets, figure and iframe directives preserved. Repository checker (six TOC pages), 19 Python tests and ten Node suites passed. Jupyter Book unavailable; rendered and browser checks outstanding. No handoff or deployment.
+
+# Verification — 0.1.08.05
+
+Reviewed continuity and formal-definition fragments. Replaced designated proof and neighborhood phrases, including worked solution and figure alt text; added one quantifier tip and inline context. Existing math expressions identical in order, canonical labels and independent answer keys unchanged. Repository checker (six TOC pages), 19 Python tests and ten Node suites passed. Jupyter Book executable unavailable; rendered and browser checks outstanding. No handoff or deployment.
+
+# Verification — 0.1.08.06
+
+Integrated source screening of 29 Markdown files (including assembly pages) and 15 interactive HTML files; six terminology tips counted, 35 MyST reference occurrences resolve to source labels. Refined hypotheses explanation, divergence versus monotonicity, quantifier negation and epsilon-delta interactive wording. No new tips or mathematical changes. Repository check, 19 Python tests and ten Node suites passed, including 600 epsilon-delta states. Jupyter Book unavailable; rendered anchors, visual density and exhaustive qualitative reread of every exercise/caption remain pending. No deployment or handoff.
+
+# Verification — 0.1.08.07
+
+Applied .06 patch to recovered .05 tree; reviewed chapter assembly, section headings and existing physical application passages. Added detailed Section 1.7 plan and updated active schedule. Repository check (six TOC pages), 19 Python tests and ten Node suites passed. Planning only; no instructional content or media implemented, no strict build/browser audit, no handoff or deployment.
+
+# Verification — 0.1.08.08
+
+Implemented first two applications subsections per plan. Repository check (six TOC pages), 19 Python tests and ten Node suites passed. Exact rational checks confirmed current, thermal expansion and secant quotient; generated energy-rate figure visually inspected. Added rendered numbering checks, not executed because Jupyter Book is unavailable. Existing content preserved; no handoff or deployment.
+
+## 0.1.08.09
+Repository validation (six TOC pages), 19 Python tests and 11 JS suites passed, including 96 relativistic slider states, signed velocities and singular endpoint rejection. Figure generated and visually inspected. Strict build and browser/mobile verification unavailable; rendered numbering check extended. VERSION unchanged.
+
+## 0.1.08.10
+Repository validation (six TOC pages), 19 Python tests and 12 JS suites passed. Direct endpoint sums checked against closed forms for all 100 integer states; monotonic bounds, gap and invalid inputs tested. Figure generated and visually inspected. Rendered numbering check extended; strict build and browser verification pending. VERSION unchanged.
+
+## 0.1.08.11
+Added parallel resistance model validation and four worked problems with individual dropdowns. Repository validation (six TOC pages), 19 Python tests and 12 JS suites passed. Independently checked resistance, power, cube expansion, relativistic threshold and 100 rod endpoint sums; all passed. Extended rendered numbering checks to 1.7.5–1.7.6; Jupyter Book unavailable, rendered and browser checks pending. VERSION unchanged. No handoff or deployment.
+
+## 0.1.08.12
+Repository validation (six TOC pages), 23 Python tests and 12 JS suites passed. Added four mathematical tests and independent practice count checks. All 19 items reviewed in SECTION-1.7-AUDIT.md. Existing media unchanged; strict build and browser verification pending. VERSION unchanged; no deployment or handoff.
+
+## 0.1.08.14 — Deployment candidate (2026-12-20)
+
+Author will verify on deployment; local rendered acceptance deferred. Repository validation at VERSION 0.1.08 (six TOC pages), 23 Python tests and all 12 JavaScript suites passed. Existing instructional labels retained and designated phrase screening passed. Compared the two outstanding mathematical-expression differences against the reconstructed 0.1.07 baseline: notation additions correctly identify limits and tolerances; functions adds the correct range of x squared on the real domain. Confirmed source presence of the small-angle table delimiter correction and scoped target-heading CSS. Prior staged qualitative and mathematical audits retained; exhaustive integrated reread not independently completed. Jupyter Book executable unavailable; strict build, rendered numbering, responsive layouts and interactive behavior require deployment verification. No deployment or handoff performed.

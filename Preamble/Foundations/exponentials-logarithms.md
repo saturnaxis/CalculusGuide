@@ -1,9 +1,7 @@
 (foundations-exponentials)=
 ## Exponential and logarithmic functions
 
-An exponential function describes change by a constant factor over equal increments of its independent variable. A logarithm answers the inverse question: what exponent produces a specified value? They occur in radioactive decay, electric circuits, attenuation, atmospheric models, sound intensity, and statistical mechanics. This section collects their algebra; their derivatives and integrals are developed in the calculus chapters.
-
-An exponential model changes by a fixed factor over equal input increments, unlike a linear model which changes by a fixed amount. Logarithms undo this multiplicative behavior and allow an unknown exponent to be isolated. In physical models the exponent must be dimensionless.
+An exponential function models multiplicative change: its output is multiplied by a constant factor over equal increments of the independent variable, unlike a linear model which changes by a fixed amount. A logarithm answers the inverse question: what exponent produces a specified value? These functions occur in radioactive decay, electric circuits, attenuation (the weakening of a signal or intensity), atmospheric models, sound intensity, and statistical mechanics. In physical models the exponent must be dimensionless. This section collects their algebra; their derivatives and integrals are developed in the calculus chapters.
 
 ### Exponential functions
 
@@ -131,6 +129,12 @@ x^2+x-12=0.
 $$
 
 Factoring gives $x=3$ or $x=-4$; only $x=3$ is in the original domain.
+:::
+
+:::{admonition} Tip — Monotonicity and inequalities
+:class: tip
+
+A monotonic function is nondecreasing or nonincreasing throughout an interval. Strict monotonicity means that every increase in input produces a strict increase in output, or that every increase in input produces a strict decrease in output. Exponential functions with base greater than one are strictly increasing; those with base between zero and one are strictly decreasing. Strict monotonicity permits comparison of outputs and recovery of the corresponding order of inputs.
 :::
 
 For inequalities, the order is preserved when a function is increasing and reversed when it is decreasing. Thus $e^x>5$ means $x>\ln5$, but $(1/2)^x>1/8=(1/2)^3$ means $x<3$. Multiplying or dividing by a negative logarithm likewise reverses an inequality.

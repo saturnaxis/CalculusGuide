@@ -3,7 +3,7 @@
 
 Calculus often begins with a finite approximation and then considers a limit. Summation notation expresses these approximations compactly, and describes discrete physical systems such as collections of masses, forces or detector samples.
 
-The index of a finite sum is a placeholder, not an additional physical variable. Reindexing preserves the result only if the summand and bounds are changed together. Finite sums of contributions provide the starting point for integral approximations.
+The index of a finite sum is a placeholder, not an additional physical variable. Reindexing, or changing the index used to label the terms, preserves the result only if the summand (the expression being added) and bounds are changed consistently. Finite sums of contributions provide the starting point for integral approximations.
 
 ### Sigma notation
 
@@ -56,7 +56,7 @@ $$
 =\sum_{j=1}^m\sum_{k=1}^n a_jb_k.
 $$
 
-For finite rectangular index ranges the order of summation can be interchanged. A triangular range is different:
+For finite rectangular index ranges the order of summation can be interchanged. In a triangular index range, the allowed values of one index depend on the other:
 
 $$
 \sum_{j=1}^n\sum_{k=1}^{j}a_{jk}

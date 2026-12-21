@@ -140,6 +140,16 @@ def main():
             number = title.select_one(".section-number")
             assert number and number.get_text(strip=True).rstrip(".") == expected, f"Wrong section numbering: {label}"
             assert chapter_page.select_one(f'.toc-entry a[href="#{section["id"]}"]'), f"Missing Contents link: {label}"
+        if (ROOT / "Chapter01/applications-of-limits.md").is_file():
+            assert not (base / "Chapter01/applications-of-limits.html").exists()
+            for label, level, expected in [("limits-applications", "h2", "1.7"), ("limits-applications-rates", "h3", "1.7.1"), ("limits-applications-local", "h3", "1.7.2"), ("limits-applications-regimes", "h3", "1.7.3"), ("limits-applications-sums", "h3", "1.7.4"), ("limits-applications-validation", "h3", "1.7.5"), ("limits-applications-practice", "h3", "1.7.6")]:
+                target = chapter_page.select_one(f"article.bd-article #{label}")
+                assert target, f"Missing section label: {label}"
+                section = target if target.name == "section" else target.find_parent("section")
+                assert section and section.get("id")
+                title = section.find(level, recursive=False)
+                assert title and title.select_one(".section-number").get_text(strip=True).rstrip(".") == expected
+                assert chapter_page.select_one(f'.toc-entry a[href="#{section["id"]}"]')
         tables = chapter_page.select("article.bd-article table")
         matches = [t for t in tables if "0.000419" in t.get_text() and "0.00679" in t.get_text()]
         assert len(matches) == 1, "Small-angle error table missing or not rendered as a table"

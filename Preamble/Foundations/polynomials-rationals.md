@@ -3,7 +3,7 @@
 
 Polynomials are built from additions and integer powers of the independent variable. Rational functions are quotients of polynomials. These families are central to mathematical modeling because they can represent simple relationships directly or approximate more complicated ones.
 
-Roots describe where a polynomial vanishes, while multiplicity describes its local behavior near a root. For rational functions, distinguish excluded inputs from zeros: a canceled factor can produce a missing point rather than a vertical asymptote.
+Roots describe where a polynomial vanishes (equals zero), while multiplicity describes its local behavior near a root. For rational functions, distinguish excluded inputs from zeros: a canceled factor can produce a missing point rather than a vertical asymptote.
 
 ### Polynomials, roots, and multiplicity
 
@@ -21,7 +21,7 @@ $$
 with $n$ a nonnegative integer, real coefficients, and $a_n\ne0$. Its real domain is all of $\mathbb R$. The zero polynomial has no degree under the convention used here.
 :::
 
-Polynomial division by $x-r$ yields $P(x)=(x-r)Q(x)+P(r)$. Consequently $P(r)=0$ if and only if $x-r$ divides $P$. A root has multiplicity $m$ if $(x-r)^m$ divides $P$ but $(x-r)^{m+1}$ does not. The multiplicity determines the local behavior at an isolated real root.
+Polynomial division by $x-r$ yields $P(x)=(x-r)Q(x)+P(r)$. Consequently $P(r)=0$ if and only if $x-r$ divides $P$. A root has multiplicity $m$ if $(x-r)^m$ divides $P$ but $(x-r)^{m+1}$ does not. In a factored polynomial, the multiplicity is the number of occurrences of that linear factor, counted with repetition. It determines the local behavior at an isolated real root.
 
 | Multiplicity | Sign across the root | Graph behavior |
 |---|---|---|
@@ -54,7 +54,7 @@ For large $|x|$, the highest-degree term dominates the lower powers: factor $a_n
 
 ### Rational functions and excluded points
 
-A rational function $R(x)=P(x)/Q(x)$ is defined wherever $Q(x)\ne0$, with $Q$ not identically zero. Roots of the numerator are horizontal intercepts only if the denominator is nonzero there. To understand singularities, first factor numerator and denominator and record excluded values.
+A rational function $R(x)=P(x)/Q(x)$ is defined wherever $Q(x)\ne0$, with $Q$ not identically zero. Roots of the numerator are horizontal intercepts only if the denominator is nonzero there. To understand singularities (here, excluded inputs with a hole or unbounded behavior), first factor numerator and denominator and record excluded values.
 
 A common factor may cancel. If the remaining denominator is nonzero at the excluded point, the graph has a hole; if an uncancelled denominator factor vanishes while the reduced numerator does not, the graph has a vertical asymptote. The signs on either side depend on the factor multiplicities and coefficient signs.
 

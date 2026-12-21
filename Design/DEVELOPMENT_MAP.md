@@ -1,8 +1,8 @@
 # Development roadmap
 
-## Current development: 0.1.07 — Formal Definition of a Limit
+## Current development: 0.1.08 — Applications of Limits
 
-v0.1.07 packaged at source level. Sections 1.1–1.6 are complete in source; Section 1.7 is next. Strict rendered verification remains pending.
+v0.1.08 packaged at source level. Sections 1.1–1.7 are complete in source; chapter review is next. Rendered verification is deferred to author deployment.
 
 ## Foundations minor releases
 
@@ -35,7 +35,7 @@ Minor release scope is flexible; do not skip verification. X.Y.ZZ uses Y = chapt
 | 0.1.05 | 1.4 Infinite Limits and Limits at Infinity: asymptotes and end behavior |
 | 0.1.06 | 1.5 Continuity: one-sided and interval continuity, IVT and EVT |
 | 0.1.07 | 1.6 Formal Definition of a Limit: epsilon-delta, one-sided and infinite variants as appropriate |
-| 0.1.08 | 1.7 Applications of Limits: physical models, instantaneous rates and limiting approximations |
+| 0.1.08 | Mathematical Language and Context consistency passes (Foundations and Sections 1.1–1.6), followed by 1.7 Applications of Limits: physical models, instantaneous rates and limiting approximations; see ACTIVE_RELEASE.md |
 | 0.1.09 | Chapter review and cumulative practice (not an eighth numbered instructional section) |
 | 0.1.10 | Integrated mathematical, visual, accessibility and repository audit |
 | 0.1.11+ | Corrections as needed |

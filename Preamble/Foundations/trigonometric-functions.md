@@ -3,7 +3,7 @@
 
 Trigonometric functions describe directions, projections, rotations, and periodic phenomena. Although their names originate in triangle geometry, their most useful definitions for calculus are based on the unit circle. The companion {ref}`trigonometric identities <foundations-trig-identities>` page collects formulas for direct lookup, and {ref}`applications of trigonometry <foundations-trig-applications>` develops their use in physics.
 
-Trigonometric functions describe signed projections and repeat as the angle advances through complete revolutions. Inverse trigonometric functions return a principal angle rather than every possible angle; solving a trigonometric equation requires considering the full requested interval.
+The horizontal and vertical coordinate projections are signed: they may be positive, negative or zero according to the orientation. Inverse trigonometric functions return a principal angle (the value in a specified range) rather than every possible angle; solving a trigonometric equation requires considering the full requested interval.
 
 ### Angles and radians
 
@@ -143,7 +143,7 @@ The six functions over two revolutions centered at zero. Dashed vertical guides 
 (trig-sinusoids)=
 ### Sinusoidal functions
 
-Think of the shadow of a point moving uniformly around a wheel. Its horizontal position repeats once per revolution. The axle determines the center of the motion, the radius sets the excursion, and the starting direction fixes the phase. This gives a model for many oscillations,
+Think of the shadow of a point moving uniformly around a wheel. Its horizontal position repeats once per revolution. The axle determines the center of the motion, the radius sets the excursion, and the starting direction fixes the phase. A sinusoid is a sine or cosine function with a possible offset, amplitude, frequency and phase shift. This gives a model for many oscillations,
 
 $$
 q(t)=q_c+A\cos(\omega t+\phi).
@@ -206,7 +206,7 @@ $$
 (trig-inverse)=
 ### Inverse trigonometric functions
 
-Periodic functions are not one-to-one on their full domains, so a principal interval must be chosen before defining an inverse. The usual branches are:
+Periodic functions are not one-to-one on their full domains, so a principal interval must be chosen before defining an inverse. This restricts the original function to a one-to-one branch that covers its full range. The usual branches are:
 
 | Inverse | Domain | Principal range |
 |---|---|---|

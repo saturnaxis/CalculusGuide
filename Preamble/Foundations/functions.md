@@ -15,12 +15,18 @@ Imagine reading a velocity graph from left to right. The times along the horizon
 A function $f:D\to C$ assigns exactly one output $f(x)\in C$ to every input $x\in D$. The set $D$ is the domain, $C$ the codomain, and $f(D)$ the range. The graph of a real-valued function of a real variable is the set of points $(x,f(x))$ with $x\in D$.
 :::
 
+:::{admonition} Tip — Codomain and range
+:class: tip
+
+The codomain specifies the set in which outputs are allowed to lie; the range contains only the outputs actually attained. For instance, a function with rule $f(x)=x^2$, real domain and real codomain has range $[0,\infty)$, not the entire codomain. The distinction matters when defining inverse functions.
+:::
+
 If only a formula is given, its natural real domain consists of all inputs for which the formula is real and defined. Physical constraints can restrict this further. A graph represents a single-valued function of $x$ if every vertical line intersects it at most once; this is the vertical-line test.
 
 :::{admonition} Example — Domain and range
 :class: example
 
-For $f(x)=\sqrt{4-x}$, the radicand requires $x\le4$. The domain is $(-\infty,4]$ and the range is $[0,\infty)$. The equation $f(x)=y$ can be inverted algebraically to $x=4-y^2$ for $y\ge0$; every nonnegative $y$ is attained.
+For $f(x)=\sqrt{4-x}$, the radicand requires $x\le4$. The domain is $(-\infty,4]$ and the range is $[0,\infty)$. The equation $f(x)=y$ can be inverted algebraically (solved for the original input) to give $x=4-y^2$ for $y\ge0$; every nonnegative $y$ is attained.
 :::
 
 #### A rule that changes with time

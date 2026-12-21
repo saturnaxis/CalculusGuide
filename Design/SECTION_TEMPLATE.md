@@ -142,4 +142,18 @@ Embed fully explained examples near concepts. Group worked problems in one admon
 
 Keep essential reasoning, restrictions, labels and anchors intact. Place small, purposeful diagrams near their explanation. Check paired grids at desktop, tablet and phone widths in light and dark modes; split wide groups rather than shrinking the math font. Rendered verification belongs in the integrated release check.
 
-Foundations uses native nested TOC sections under its unnumbered index; numbered chapters have no left-sidebar children.
+Foundations and numbered chapters each publish one document, with internal topics in the right Contents sidebar and no left-sidebar children.
+
+### Mathematical language and context
+
+Retain standard undergraduate mathematical terminology and introduce unfamiliar terms at their first meaningful use. A short inline explanation is sufficient for simple vocabulary. When context requires a more substantial explanation or illustration, use a selective native-style tip near the relevant passage:
+
+```md
+:::{admonition} Tip — Hypotheses and conclusion
+:class: tip
+
+The hypotheses are the conditions of a theorem. When those conditions hold, the theorem guarantees its conclusion.
+:::
+```
+
+Avoid redundant tips or repeated definitions. Preserve mathematical rigor, formal notation and conditions; describe proof steps by the actual operation being performed. Follow DESIGN_PRINCIPLES.md and LANGUAGE_CONTEXT_GUIDE.md.

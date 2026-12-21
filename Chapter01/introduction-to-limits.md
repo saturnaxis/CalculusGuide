@@ -14,7 +14,7 @@ $$
 \bar v=\frac{s(t+h)-s(t)}{h},\qquad h\ne0.
 $$
 
-The numerator is a displacement and the denominator is a time interval, so the quotient has dimensions of length divided by time. On a position-versus-time graph, it is the slope of a secant line through the two positions. As the second time approaches the first, the secant slope may approach a definite value. That limiting value describes instantaneous velocity. The quotient itself is undefined when $h=0$; taking a limit is not the same operation as substituting zero.
+The numerator is a displacement and the denominator is a time interval, so the quotient has dimensions of length divided by time. On a position-versus-time graph, it is the slope of a secant line (a straight line through two points on the graph). As the second time approaches the first, the secant slope may approach a definite value. That limiting value describes instantaneous velocity. The quotient itself is undefined when $h=0$; taking a limit is not the same operation as substituting zero.
 
 A finite interval gives an average over part of the motion, not necessarily the velocity at its beginning. Shortening the interval reduces this distinction when the secant slopes converge. Positive and negative intervals sample later and earlier motion, respectively; agreement between these approaches is important for defining a unique instantaneous velocity.
 
@@ -91,7 +91,7 @@ although $f(2)$ is undefined. The simplified expression describes nearby values 
 
 To estimate a limit from a graph, follow the curve toward the specified horizontal coordinate from both sides. Compare the heights approached by the curve rather than reading only the plotted point at that coordinate. An open circle indicates an excluded point of the graph, whereas a filled circle represents an included point. Neither symbol by itself establishes the existence of a limit.
 
-A graph is a useful representation of local behavior, but finite plotting resolution can conceal rapid oscillations, small discontinuities, or unbounded growth. Focus on a progressively narrower horizontal neighborhood of the target and compare the vertical heights on both sides. The behavior far from the target is irrelevant to this local question. A graph suggests a candidate limit; an analytical argument can establish whether that candidate is correct.
+A graph is a useful representation of local behavior, but finite plotting resolution (the limited detail visible in a graph) can conceal rapid oscillations, small discontinuities, or unbounded growth. Focus on a progressively narrower horizontal neighborhood of the target and compare the vertical heights on both sides. The behavior far from the target is irrelevant to this local question. A graph suggests a candidate limit; an analytical argument can establish whether that candidate is correct.
 
 :::{admonition} Example — The plotted point and the limit
 :class: example
@@ -213,7 +213,7 @@ The two sides approach different force values.
 
 A finite two-sided limit fails to exist when the two sides approach different values, when the function grows without bound on at least one side, or when its values fail to settle toward a single number. Oscillation alone does not imply failure: oscillations whose amplitude tends to zero can have a finite limit. Later sections distinguish infinite limits from finite limits and develop methods for evaluating oscillatory expressions.
 
-These failures have different meanings. Unequal finite one-sided limits indicate incompatible nearby heights. Unbounded behavior means the magnitude can grow beyond every fixed bound as the input approaches the target; it does not represent a finite output at that point. Persistent oscillation can prevent convergence even when every output remains bounded. The decisive question is whether all sufficiently nearby outputs settle toward one finite value.
+These failures have different meanings. Unequal finite one-sided limits indicate incompatible nearby heights. Unbounded behavior means the magnitude can grow beyond every fixed bound as the input approaches the target; it does not represent a finite output at that point. Persistent oscillation, in which the variation in output does not shrink toward zero, can prevent convergence even when every output remains bounded. The decisive question is whether all sufficiently nearby outputs settle toward one finite value.
 
 The distinction matters in physical modeling. At an idealized abrupt change in an applied force, the force immediately before the change may differ from the force immediately after it. Assigning a particular value at the switching instant does not remove the mismatch between the one-sided limits.
 

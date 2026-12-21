@@ -3,7 +3,7 @@
 
 Analytic geometry describes geometric figures by equations in a coordinate system. It provides the language for trajectories, fields, optical surfaces, equipotential contours, and orbital paths. Here we consider the plane; the next Foundations topics and later spatial geometry extend these ideas to three dimensions.
 
-A coordinate equation describes a locus: every point satisfying the equation belongs to the curve. Rewriting an equation in standard form exposes geometric parameters without changing that locus. Distances and lengths are nonnegative even when coordinate differences are signed.
+A coordinate equation describes a locus, the set of all points satisfying the equation. Rewriting an equation in standard form exposes geometric parameters without changing that locus. Distances and lengths are nonnegative even when coordinate differences are signed.
 
 ### Points, distances, and midpoints
 
@@ -47,7 +47,7 @@ It is the signed rise per unit run, and equals $\tan\theta$ if the coordinates a
 For $B\ne0$, slope $m=-A/B$ and intercept $b=-C/B$. When $B=0$, the line $x=-C/A$ is vertical and its slope is undefined. When $A=0$, $y=-C/B$ is horizontal.
 :::
 
-For nonvertical lines, equal slopes mean the lines are parallel or coincident. Lines with finite slopes are perpendicular exactly when $m_1m_2=-1$. A vertical line is perpendicular to a horizontal line. The general form also makes the normal direction apparent: $(A,B)$ is perpendicular to the line in orthonormal Cartesian axes because a displacement along the line obeys $A\Delta x+B\Delta y=0$.
+For nonvertical lines, equal slopes mean the lines are parallel or coincident. Lines with finite slopes are perpendicular exactly when $m_1m_2=-1$. A vertical line is perpendicular to a horizontal line. The general form also makes the normal (perpendicular) direction apparent: $(A,B)$ is perpendicular to the line in orthonormal Cartesian axes because a displacement along the line obeys $A\Delta x+B\Delta y=0$.
 
 :::{admonition} Example — Constructing a perpendicular line
 :class: example
@@ -89,7 +89,7 @@ $$
 
 ### Circles
 
-A circle of center $(h,k)$ and radius $r>0$ is the locus of points at distance $r$ from its center. Its implicit equation and parametric representation are
+A circle of center $(h,k)$ and radius $r>0$ is the locus of points at distance $r$ from its center. An implicit equation relates the coordinates without requiring either coordinate to be isolated. A parametric representation expresses both coordinates in terms of a common parameter. For the circle these forms are
 
 $$
 \begin{aligned}

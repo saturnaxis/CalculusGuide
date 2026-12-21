@@ -6,7 +6,7 @@ Graphs and numerical tables help identify a possible limit, but analytical metho
 (limits-law-rules)=
 ### Limit laws
 
-Suppose $\displaystyle\lim_{x\to a}f(x)=L$ and $\displaystyle\lim_{x\to a}g(x)=M$, where both limits are finite and the functions are defined on a common punctured neighborhood of $a$. The laws are grouped below by the type of operation.
+Suppose $\displaystyle\lim_{x\to a}f(x)=L$ and $\displaystyle\lim_{x\to a}g(x)=M$, where both limits are finite and the functions are defined on a common interval surrounding $a$, excluding the center point itself. The laws are grouped below by the type of operation.
 
 #### Constant and identity laws
 
@@ -51,9 +51,13 @@ $$
 \end{aligned}
 $$
 
-For odd roots, negative inputs are permitted. For even roots, the radicand must be nonnegative on the approach domain and $L\ge0$. At a domain endpoint, interpret these laws using the appropriate one-sided approach. The same algebraic laws apply to one-sided limits when both component limits are taken from the same side.
+For odd roots, negative inputs are permitted. For even roots, the radicand (the expression under the radical) must be nonnegative on the approach domain and $L\ge0$. At a domain endpoint, interpret these laws using the appropriate one-sided approach. The same algebraic laws apply to one-sided limits when both component limits are taken from the same side.
 
-These rules express the fact that small deviations from finite limiting values remain small under the indicated operations. Division is different: a denominator approaching zero can amplify small deviations without bound. The nonzero denominator condition ensures that the denominator stays away from zero sufficiently close to the target. The hypotheses are sufficient, not necessary: a sum or product may have a limit even when its individual terms do not. When a hypothesis fails, the corresponding law cannot establish the result; it does not establish nonexistence either.
+These rules express the fact that small deviations from finite limiting values remain small under the indicated operations. Division is different: a denominator approaching zero can amplify small deviations without bound. The nonzero denominator condition ensures that the denominator stays away from zero sufficiently close to the target. A sum or product may have a limit even when its individual terms do not.
+
+:::{tip} Hypotheses and conclusions
+A hypothesis is an assumption under which a theorem guarantees its conclusion. Sufficient conditions guarantee its conclusion; necessary conditions must hold whenever the conclusion holds. The hypotheses of a limit law are sufficient for that law to apply, but they need not be necessary for the resulting limit to exist. When a hypothesis fails, the corresponding law cannot establish the result or its nonexistence.
+:::
 
 :::{admonition} Example — Combining limit laws
 :class: example
@@ -148,7 +152,7 @@ $$
 \frac{x^2-9}{x-3}=\frac{(x-3)(x+3)}{x-3}=x+3,\qquad x\ne3.
 $$
 
-Since the two expressions agree on a punctured neighborhood of 3, direct substitution in the simplified expression gives
+Since the two expressions agree throughout an interval around 3, excluding 3 itself, direct substitution in the simplified expression gives
 
 $$
 \lim_{x\to3}\frac{x^2-9}{x-3}=\lim_{x\to3}(x+3)=6.
@@ -178,7 +182,7 @@ Every term in the simplified expression has dimensions of velocity. The cancella
 (limits-rationalization)=
 ### Rationalization and algebraic simplification
 
-Factoring is not always immediately useful when an expression contains radicals or nested fractions. In these cases, an equivalent expression may reveal a common factor that is hidden in the original form. The goal is to simplify the expression on a punctured neighborhood of the target, not to assign a value at an excluded input.
+Factoring is not always immediately useful when an expression contains radicals or nested fractions. In these cases, an equivalent expression may reveal a common factor that is hidden in the original form. The goal is to simplify the expression throughout an interval around the target, excluding the target itself, not to assign a value at an excluded input.
 
 #### Rationalization using conjugates
 
@@ -215,7 +219,7 @@ $$
 The original expression remains undefined at 4.
 :::
 
-A physical example arises when a point moves transversely by a distance $h$ relative to a fixed baseline $R>0$. Its distance from the origin changes from $R$ to $\sqrt{R^2+h^2}$. The ratio of this distance change to the transverse displacement is
+A physical example arises when a point moves transversely (perpendicular to the baseline) by a distance $h$ relative to a fixed baseline $R>0$. Its distance from the origin changes from $R$ to $\sqrt{R^2+h^2}$. The ratio of this distance change to the transverse displacement is
 
 $$
 \frac{\sqrt{R^2+h^2}-R}{h}

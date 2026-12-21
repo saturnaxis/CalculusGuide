@@ -57,3 +57,5 @@ Use concise connected prose that explains motivation, meaning, interpretation, c
 Use visible embedded examples, one grouped worked-problem admonition with independent solution dropdowns, and one independent-practice admonition with a shared concise answer key. Existing Foundations solutions must be preserved until individually reviewed for migration.
 
 Foundations uses native nested TOC sections under its unnumbered index; numbered chapters have no left-sidebar children.
+
+Group collections of mathematical laws and identities by operation or mathematical family, following the Foundations trigonometric identities pattern: descriptive headings, brief interpretive prose, compact aligned equations, and adjacent applicability conditions. Use native heading hierarchy.

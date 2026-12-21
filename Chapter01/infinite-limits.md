@@ -28,7 +28,7 @@ $$
 
 Assume that the domain contains points arbitrarily close to $a$ on both sides when discussing a two-sided limit. For one-sided limits, restrict the input to $a<x<a+\delta$ or $a-\delta<x<a$.
 
-Infinity is not a real number to substitute into a function or manipulate as an ordinary arithmetic operand. An infinite limit does not exist as a finite real limit. Merely being unbounded near a point is not sufficient: the function must eventually stay beyond every threshold in the specified direction.
+Infinity is not a real number to substitute into a function or manipulate as an ordinary arithmetic operand. An infinite limit does not exist as a finite real limit. Merely being unbounded near a point is not sufficient: the function must eventually stay beyond every threshold in the specified direction. Positive divergence does not require monotonic increase, nor does negative divergence require monotonic decrease.
 
 #### Approach direction and reciprocal powers
 
@@ -92,7 +92,7 @@ Odd and even reciprocal powers have different signed divergence. Finite samples 
 
 The line $x=a$ is a vertical asymptote if at least one of the one-sided limits at $a$ is $+\infty$ or $-\infty$. The other side need not diverge or even belong to the domain. A vertical asymptote describes nearby behavior, not the value assigned to the function at $a$.
 
-A zero denominator identifies a candidate, not a conclusion. For rational functions, factor the numerator and denominator and cancel common factors on the punctured domain. Then inspect the remaining expression. This is the same algebraic principle used in {ref}`limits-indeterminate-factoring`.
+A zero denominator identifies a possible vertical asymptote, but does not establish that one exists. For rational functions, factor the numerator and denominator and cancel common factors for nearby inputs in the original domain, excluding the denominator zero. Then inspect the remaining expression. This is the same algebraic principle used in {ref}`limits-indeterminate-factoring`.
 
 #### Sign analysis after factoring
 
@@ -114,7 +114,7 @@ $$
 |f(x)|>\frac{|h(a)|}{2|x-a|^n}.
 $$
 
-The lower bound grows without limit. The parity of $n$ and the sign of $h(a)$ determine the direction of divergence.
+The lower bound grows without limit. The parity of $n$ (whether it is even or odd) and the sign of $h(a)$ determine the direction of divergence.
 
 | Remaining power | Sign of $h(a)$ | Left limit | Right limit |
 |---|---|---|---|
@@ -274,7 +274,7 @@ Contrasting end behavior. The finite plotting window illustrates the analytical 
 
 #### Rational functions and dominant powers
 
-At large input magnitudes, the highest nonzero power of a polynomial determines its leading behavior. For a nonzero polynomial $P$ of degree $m$ with leading coefficient $a_m$, dividing by $x^m$ gives $P(x)/x^m\to a_m$ at both ends: every remaining term contains a reciprocal positive power. This is a limiting statement, not permission to discard terms at finite inputs.
+At large input magnitudes, the highest nonzero power of a polynomial determines its leading behavior. For a nonzero polynomial $P$ of degree $m$ with leading coefficient $a_m$, dividing by $x^m$ gives $P(x)/x^m\to a_m$ at both ends: every remaining term contains a reciprocal positive power. The highest power is called dominant because the lower powers become negligible relative to it as the input magnitude grows. This is a limiting statement, not permission to discard terms at finite inputs.
 
 Let $P$ and $Q$ be nonzero polynomials of degrees $m$ and $n$, with leading coefficients $a_m$ and $b_n$. For sufficiently large $|x|$, $Q(x)$ is nonzero. Factoring the leading powers gives
 
@@ -303,7 +303,7 @@ $$
 
 The limits are $2$ on the right and $-2$ on the left. Replacing $|x|$ by $x$ without checking the input direction would give an incorrect left limit.
 
-When two growing terms nearly cancel, extracting dominant powers alone may leave an indeterminate difference. Multiplying by the conjugate can expose the smaller residual. Wherever the radicals exist and their sum is nonzero,
+When two growing terms nearly cancel, extracting dominant powers alone may leave an indeterminate difference. Multiplying by the conjugate can expose the smaller residual (the difference remaining after cancellation). Wherever the radicals exist and their sum is nonzero,
 
 $$
 \sqrt{A}-\sqrt{B}=\frac{A-B}{\sqrt{A}+\sqrt{B}}.

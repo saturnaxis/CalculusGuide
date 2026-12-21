@@ -36,3 +36,6 @@ Begin with [Introduction to Limits](#limits-introduction) for graphical and nume
 
 ```{include} formal-definition.md
 ```
+
+```{include} applications-of-limits.md
+```

@@ -2,6 +2,13 @@
 
 Newest release first. Every minor and milestone version receives a concise titled entry; chapter-transition milestones also receive a development narrative entry. Version format: X.Y.ZZ (two-digit minor).
 
+## 0.1.08 — Applications of Limits (2026-12-20)
+
+- Completed Section 1.7 with five embedded examples, four worked problems and ten independent exercises.
+- Added three reproducible figures and two interactive demonstrations.
+- Established Mathematical Language and Context principle and revised Foundations and Sections 1.1–1.6.
+- Source regression checks passed; author will verify rendered acceptance after deployment.
+
 ## 0.1.07 — Formal Definition of a Limit (2026-12-20)
 
 - Added Section 1.6 with five examples, four worked problems and ten independent exercises.

@@ -128,7 +128,29 @@ def main():
             assert (book / "_static/figures" / f"limits-{stem}.png").is_file()
         assert (book / "_extras/_static/interactives/limits-epsilon-delta.html").is_file()
 
-        for source in (fragment, laws, trig, infinite, continuity, formal):
+        applications = book / "Chapter01/applications-of-limits.md"
+        extra_sources = ()
+        if applications.is_file():
+            app = applications.read_text(encoding="utf-8")
+            assert "Chapter01/applications-of-limits" not in seen
+            assert chapter.count("```{include} applications-of-limits.md\n```") == 1
+            for label, heading in [("limits-applications", "## Applications of Limits"), ("limits-applications-rates", "### Instantaneous rates of change"), ("limits-applications-local", "### Local linear approximations"), ("limits-applications-regimes", "### Limiting regimes of physical models"), ("limits-applications-sums", "### Discrete sums and continuous systems")]:
+                assert f"({label})=\n{heading}\n" in app
+            assert app.count(":::{admonition} Example") == 5
+            assert "(limits-applications-validation)=\n### Physical consistency and model validation" in app
+            assert "(limits-applications-practice)=\n### Practice problems" in app
+            assert re.findall(r"^```\{dropdown\} Solution (\d+)$", app, re.M) == ["1", "2", "3", "4"]
+            assert (book / "_static/figures/limits-energy-rate.png").is_file()
+            assert (book / "_static/figures/limits-relativistic-regime.png").is_file()
+            assert (book / "_extras/_static/interactives/limits-relativistic-regime.html").is_file()
+            assert (book / "_static/figures/limits-mass-sums.png").is_file()
+            assert (book / "_extras/_static/interactives/limits-mass-sums.html").is_file()
+            q, a = app.split("::::{admonition} Independent practice problems", 1)[1].split("```{dropdown} Answers", 1)
+            assert re.findall(r"^\*\*(\d+)\.", q, re.M) == [str(i) for i in range(1, 11)]
+            assert re.findall(r"^(\d+)\. ", a, re.M) == [str(i) for i in range(1, 11)]
+            assert app.count("```{dropdown} Answers") == 1
+            extra_sources = (app,)
+        for source in (fragment, laws, trig, infinite, continuity, formal) + extra_sources:
             for inline in re.finditer(r"(?<!\$)\$(?!\$)([^\n$]+)\$(?!\$)", source):
                 for operator in re.finditer(r"\\lim\b", inline[1]):
                     assert re.search(r"\\displaystyle\s*$", inline[1][:operator.start()]), "Inline limit requires displaystyle"

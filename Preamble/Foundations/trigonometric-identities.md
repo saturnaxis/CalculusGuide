@@ -1,7 +1,7 @@
 (foundations-trig-identities)=
 ## Trigonometric identities
 
-These formulas are collected here for quick reference. They are used throughout calculus and physics, especially when rewriting integrands, resolving components, comparing phases, and simplifying products of oscillating quantities. An identity holds for every input in its common domain, unlike an equation whose solutions must be found.
+These formulas are collected here for quick reference. They are used throughout calculus and physics, especially when rewriting integrands (expressions to be integrated), resolving quantities into components, comparing phases, and simplifying products of oscillating quantities.
 
 Use radians unless stated otherwise. Angles $A$, $B$, and $\theta$ denote real numbers; $n$ is an integer. A formula with a denominator requires that denominator to be nonzero, and a simplification does not extend the original domain. The notation $\sin^2\theta$ means $(\sin\theta)^2$.
 
@@ -58,7 +58,7 @@ Taking a square root gives a magnitude: for example, $\sqrt{1-\cos^2\theta}=|\si
 
 #### Negative angles (even/odd)
 
-Reversing the angle reflects the point across the horizontal axis. The horizontal coordinate stays fixed and the vertical coordinate changes sign.
+Parity describes whether a function is even or odd under reversal of its input. Reversing the angle reflects the point across the horizontal axis. The horizontal coordinate stays fixed and the vertical coordinate changes sign.
 
 :::{figure} ../../_static/figures/angle-reflection.png
 :alt: Two points on the same vertical line above and below the horizontal axis.

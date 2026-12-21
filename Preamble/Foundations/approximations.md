@@ -1,9 +1,9 @@
 (foundations-approximations)=
 ## Approximations and limiting behavior
 
-An approximation replaces an expression by a simpler one within a specified regime. The symbol $\approx$ indicates approximate equality rather than an exact identity. A useful approximation states its assumptions and provides a way to assess its error.
+An approximation replaces an expression by a simpler one within a specified regime (a range of conditions under which the approximation is valid). The symbol $\approx$ indicates approximate equality rather than an exact identity. A useful approximation states its assumptions and provides a way to assess its error.
 
-An approximation is useful only relative to a required accuracy and a specified regime. A small absolute error can still be a large relative error near zero. Whenever possible, compare the neglected terms with the retained terms before using an approximation.
+The usefulness of an approximation depends on the required accuracy. A small absolute error can still be a large relative error near zero. Whenever possible, compare the neglected terms with the retained terms before using an approximation.
 
 ### Absolute and relative error
 
@@ -53,7 +53,7 @@ Convert degrees to radians before applying these formulas. There is no universal
 :::{admonition} Example — Transverse displacement
 :class: example
 
-A ray makes an angle of $0.05\,\mathrm{rad}$ with an axis. At an axial distance of $10\,\mathrm m$, its transverse displacement is $10\tan(0.05)\,\mathrm m\approx0.5004\,\mathrm m$. The small-angle model gives $0.5000\,\mathrm m$, with relative error about $0.083\%$.
+A ray makes an angle of $0.05\,\mathrm{rad}$ with an axis. At an axial distance (measured along the axis) of $10\,\mathrm m$, its transverse displacement (perpendicular to the axis) is $10\tan(0.05)\,\mathrm m\approx0.5004\,\mathrm m$. The small-angle model gives $0.5000\,\mathrm m$, with relative error about $0.083\%$.
 :::
 
 :::{figure} ../../_static/figures/small-angle-error.png

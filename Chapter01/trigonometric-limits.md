@@ -71,7 +71,7 @@ $$
 
 #### Bounding a function
 
-Sometimes a function is difficult to evaluate directly, but simpler functions provide upper and lower bounds. Suppose $g(x)\le f(x)\le k(x)$ for all $x$ in a common punctured neighborhood of $a$, and both bounding functions approach the same finite value $L$:
+Sometimes a function is difficult to evaluate directly, but simpler functions provide upper and lower bounds. Suppose $g(x)\le f(x)\le k(x)$ for all $x$ in a common interval around $a$, excluding the center point itself, and both bounding functions approach the same finite value $L$:
 
 $$
 \begin{aligned}
@@ -101,7 +101,7 @@ $$
 -M|u(x)|\le u(x)b(x)\le M|u(x)|.
 $$
 
-Both bounds approach zero, so the product approaches zero. The absolute value avoids reversing inequalities when the amplitude factor changes sign. In physics, a signal with a shrinking envelope can approach zero even if its phase continues to oscillate.
+Both bounds approach zero, so the product approaches zero. The absolute value avoids reversing inequalities when the amplitude factor changes sign. In physics, a signal with a shrinking envelope (the bounds on the oscillation amplitude) can approach zero even if its phase continues to oscillate.
 
 :::{admonition} Example — A bounded oscillation
 :class: example
@@ -232,7 +232,7 @@ $$
 =\frac12\left(\frac{\sin(\theta/2)}{\theta/2}\right)^2.
 $$
 
-Since $\theta/2\to0$ from both sides, the fundamental sine limit and power law give the second-order ratio. Multiplying this ratio by $\theta$ gives the first-order ratio:
+Since $\theta/2\to0$ from both sides, the fundamental sine limit and power law give the second-order ratio, named for the squared angle in its denominator. Multiplying this ratio by $\theta$ gives the first-order ratio, whose denominator contains the first power of the angle:
 
 $$
 \begin{aligned}
@@ -310,7 +310,7 @@ The small-angle models introduced in {ref}`trig-small-angle` now follow from the
 
 #### Linear and quadratic approximations
 
-The sine and tangent ratios approach one, so their linear approximations have vanishing fractional error as the nonzero angle approaches zero. The cosine difference ratio approaches one-half, so the leading change in cosine is quadratic:
+The sine and tangent ratios approach one, so their linear approximations have vanishing fractional error (relative error approaching zero) as the nonzero angle approaches zero. The cosine difference ratio approaches one-half, so the leading change in cosine is quadratic:
 
 $$
 \begin{aligned}
@@ -441,7 +441,7 @@ For $x\ne0$, $-x^2\le x^2\cos(3/x)\le x^2$. Both bounds approach zero, so the Sq
 ```{dropdown} Solution 2
 :class-container: etamu-dropdown
 
-In a sufficiently small punctured neighborhood the tangent is defined and nonzero. Divide numerator and denominator by $x$:
+In a sufficiently small interval around zero, excluding zero itself, the tangent is defined and nonzero. Divide numerator and denominator by $x$:
 
 $$
 \lim_{x\to0}\frac{\sin(5x)/x}{\tan(2x)/x}=\frac52.

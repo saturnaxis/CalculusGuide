@@ -40,7 +40,7 @@ $$
 v^2=v_0^2+2a\Delta x.
 $$
 
-Dimensional consistency alone does not prove the equation; this kinematic result requires constant acceleration.
+Dimensional consistency alone does not prove the equation; this kinematic result, which describes motion without specifying its causes, requires constant acceleration.
 :::
 
 ### Dimensionless quantities

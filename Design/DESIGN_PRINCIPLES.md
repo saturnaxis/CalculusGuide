@@ -63,10 +63,21 @@ When adopting a new design or pedagogical standard, audit previously completed m
 
 ## Sidebar organization correction
 
-Publish one document per numbered chapter. Keep section source files beside the chapter index and assemble them with MyST include directives. Use H1 for the chapter, H2 for sections and H3 for subsections; the native right Contents sidebar provides local navigation. Keep Foundations topics nested under the unnumbered Foundations index using native TOC sections; other Preamble entries remain standalone. Do not register included section fragments as separate TOC pages.
+Publish one document per numbered chapter. Keep section source files beside the chapter index and assemble them with MyST include directives. Use H1 for the chapter, H2 for sections and H3 for subsections; the native right Contents sidebar provides local navigation. Publish Foundations as one unnumbered document assembled from topic fragments, with topics in the right Contents sidebar; other Preamble entries remain standalone. Do not register included section fragments as separate TOC pages.
 
 Group collections of mathematical laws and identities by operation or mathematical family, following the Foundations trigonometric identities pattern: descriptive headings, brief interpretive prose, compact aligned equations, and adjacent applicability conditions. Use native heading hierarchy.
 
 ### Mathematical readability and equation organization
 
 Use inline mathematics for short expressions supporting prose. Display definitions, chained inequalities, implications, comparisons and substantive derivation steps in compact unnumbered blocks; group related expressions with aligned environments. Explain the reasoning in surrounding prose and group numerical parameters before substitution. Number equations only when a reference requires it. Apply the same standard to worked solutions, retaining concise independent answer keys. Avoid excessive displays for simple variables and values. Apply retroactively in section and milestone audits.
+
+## Mathematical Language and Context
+
+Write for students entering undergraduate calculus, including high school seniors with a precalculus background. Maintain the precision, standard vocabulary and academic tone of a traditional undergraduate calculus reference. Do not lower the mathematical level or replace established terminology merely because it may be unfamiliar.
+
+- Introduce technical terms at their first meaningful use with enough context to understand and use them. Retain terms such as *hypothesis*, *radicand*, *monotonicity*, *parity*, *quantifier* and *multiplicity* thereafter.
+- Explain straightforward terms inline; use a selective tip admonition when a definition, distinction, worked illustration or connection to prior mathematics merits separation from the main argument. Reuse existing admonition styling and avoid excessive callouts, repeated definitions or interruptions to derivations.
+- Replace ambiguous instructional phrases with precise descriptions of the mathematical operation. In finite limit proofs, replace “work backward” with “determine a suitable value of delta” and “prove forward” with “verify the chosen value of delta.” For infinite-limit proofs or other tolerances, name the actual threshold or tolerance being determined and verified.
+- Replace “punctured neighborhood” (including hyphenated/plural variants) with context-specific descriptions of an interval around the approach point excluding that point; preserve any one-sided or domain restrictions and the exact strict inequalities.
+- Explain logical quantifiers, conditions and proof strategies as needed without weakening mathematical statements. Preserve formulas, proofs, assumptions, domain restrictions, units, canonical labels, practice answers, and the distinction between graphical/numerical evidence and proof.
+- Review existing material retroactively with this standard. Do not use a global vocabulary replacement or impose an artificial reading-age score. See LANGUAGE_CONTEXT_GUIDE.md for decisions, audit findings and example treatments.
