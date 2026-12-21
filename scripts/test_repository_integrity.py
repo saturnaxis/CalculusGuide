@@ -17,7 +17,7 @@ class LocalResources(HTMLParser):
 
 class RepositoryIntegrity(unittest.TestCase):
     def test_public_references(self):
-        pages = list((ROOT/'Preamble').rglob('*.md')) + list((ROOT/'Chapter01').glob('*.md')) + [ROOT/'home.md', ROOT/'references.md']
+        pages = list((ROOT/'Preamble').rglob('*.md')) + list((ROOT/'Chapter01').glob('*.md')) + [ROOT/'home.md', ROOT/'references.md'] + list((ROOT/'Chapter02').glob('index.md'))
         texts = {p: p.read_text(encoding='utf-8') for p in pages}
         labels = Counter(label for text in texts.values() for label in re.findall(r'^\(([^)]+)\)=$', text, re.M))
         self.assertTrue(all(n == 1 for n in labels.values()))
