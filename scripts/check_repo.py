@@ -4,6 +4,13 @@ import re
 import yaml
 from release_metadata import ROOT, read_version, is_milestone, milestone_notes
 
+def count_include(source, target):
+    """Count complete MyST include directives, independent of fence length."""
+    pattern = (r"(?m)^[ \t]*(?P<fence>`{3,}|:{3,})\{include\}[ \t]+"
+               + re.escape(target) + r"[ \t]*\r?\n[ \t]*(?P=fence)[ \t]*$")
+    return len(re.findall(pattern, source))
+
+
 def main():
     version = read_version()
     changelog = (ROOT / "Design/CHANGELOG.md").read_text(encoding="utf-8")
@@ -41,7 +48,7 @@ def main():
         assert chapter.startswith("(chapter-limits)=\n# Limits and Continuity\n"), "Canonical Chapter 1 label or H1 changed"
         assert not parts[1]["chapters"][0].get("sections"), "Chapter sections belong in the right Contents sidebar"
         assert "Chapter01/introduction-to-limits" not in seen, "Included section must not be a separate page"
-        assert "```{include} introduction-to-limits.md\n```" in chapter
+        assert count_include(chapter, "introduction-to-limits.md") == 1
         fragment = (book / "Chapter01/introduction-to-limits.md").read_text(encoding="utf-8")
         assert fragment.startswith("(limits-introduction)=\n## Introduction to Limits\n")
         assert not re.search(r"^# ", fragment, re.M), "Included section must not contain H1"
@@ -49,7 +56,7 @@ def main():
         assert not foundations.get("sections"), "Foundations must be one published document"
         assert all(not entry.get("sections") for part in parts[1:-1] for entry in part["chapters"]), "Numbered chapters must not have sidebar children"
         assert "Chapter01/limit-laws" not in seen
-        assert "```{include} limit-laws.md\n```" in chapter
+        assert count_include(chapter, "limit-laws.md") == 1
         laws = (book / "Chapter01/limit-laws.md").read_text(encoding="utf-8")
         assert laws.startswith("(limits-laws)=\n## Limit Laws and Analytical Methods\n")
         assert not re.search(r"^# ", laws, re.M)
@@ -60,12 +67,12 @@ def main():
         for label in ("law-rules", "direct-substitution", "indeterminate-factoring", "rationalization", "method-selection", "laws-practice"):
             assert re.search(r"^\(limits-" + label + r"\)=\n### ", laws, re.M), f"Detached limit heading: {label}"
         assert "Chapter01/infinite-limits" not in seen
-        assert "```{include} infinite-limits.md\n```" in chapter
+        assert count_include(chapter, "infinite-limits.md") == 1
         infinite = (book / "Chapter01/infinite-limits.md").read_text(encoding="utf-8")
         for label, heading in [("limits-infinite", "## Infinite Limits and Limits at Infinity"), ("limits-infinite-behavior", "### Infinite limits"), ("limits-vertical-asymptotes", "### Vertical asymptotes"), ("limits-end-behavior", "### Limits at infinity"), ("limits-infinity-methods", "### Analytical methods"), ("limits-infinity-physics", "### Physical applications"), ("limits-infinity-practice", "### Practice problems")]:
             assert f"({label})=\n{heading}\n" in infinite
         assert "Chapter01/trigonometric-limits" not in seen
-        assert "```{include} trigonometric-limits.md\n```" in chapter
+        assert count_include(chapter, "trigonometric-limits.md") == 1
         trig = (book / "Chapter01/trigonometric-limits.md").read_text(encoding="utf-8")
         assert "(limits-trig-derived)=\n### Derived trigonometric limits" in trig
         assert trig.startswith("(limits-trigonometric)=\n## Trigonometric Limits and the Squeeze Theorem\n")
@@ -91,7 +98,7 @@ def main():
             assert (book / "_extras/_static/interactives" / f"limits-{stem}.html").is_file()
         continuity = (book / "Chapter01/continuity.md").read_text(encoding="utf-8")
         assert "Chapter01/continuity" not in seen
-        assert "```{include} continuity.md\n```" in chapter
+        assert count_include(chapter, "continuity.md") == 1
         for label, heading in [("limits-continuity", "## Continuity"), ("limits-continuity-point", "### Continuity at a point and on intervals"), ("limits-discontinuities", "### Classification of discontinuities"), ("limits-continuity-laws", "### Continuity laws"), ("limits-continuity-theorems", "### Intermediate Value Theorem and Extreme Value Theorem"), ("limits-continuity-physics", "### Physical applications"), ("limits-continuity-practice", "### Practice problems")]:
             assert f"({label})=\n{heading}\n" in continuity
         assert continuity.count("```{admonition} Example") == 5
@@ -111,7 +118,7 @@ def main():
                         assert not re.search(r"(?<!\\)\|", math), f"Unescaped math pipe in table: {path.name}: {line}"
         formal = (book / "Chapter01/formal-definition.md").read_text(encoding="utf-8")
         assert "Chapter01/formal-definition" not in seen
-        assert "```{include} formal-definition.md\n```" in chapter
+        assert count_include(chapter, "formal-definition.md") == 1
         assert "(limits-formal-definition)=\n## Formal Definition of a Limit\n" in formal
         assert "(limits-formal-finite)=\n### Finite limits and quantifiers\n" in formal
         assert "(limits-formal-delta)=\n### Selecting delta\n" in formal
@@ -133,7 +140,7 @@ def main():
         if applications.is_file():
             app = applications.read_text(encoding="utf-8")
             assert "Chapter01/applications-of-limits" not in seen
-            assert chapter.count("```{include} applications-of-limits.md\n```") == 1
+            assert count_include(chapter, "applications-of-limits.md") == 1
             for label, heading in [("limits-applications", "## Applications of Limits"), ("limits-applications-rates", "### Instantaneous rates of change"), ("limits-applications-local", "### Local linear approximations"), ("limits-applications-regimes", "### Limiting regimes of physical models"), ("limits-applications-sums", "### Discrete sums and continuous systems")]:
                 assert f"({label})=\n{heading}\n" in app
             assert app.count("```{admonition} Example") == 5
@@ -154,7 +161,7 @@ def main():
         if review_path.is_file():
             review = review_path.read_text(encoding="utf-8")
             assert "Chapter01/review" not in seen
-            assert chapter.count("```{include} review.md\n```") == 1
+            assert count_include(chapter, "review.md") == 1
             assert "(limits-chapter-review)=" in review
             assert not re.search(r"^#{1,6} ", review, re.M), "Review must not add numbered headings"
             questions, answers = review.split("```{dropdown} Answers", 1)
@@ -180,7 +187,7 @@ def main():
         else:
             assert f"Preamble/Foundations/{page}" not in seen
             index = (book / "Preamble/Foundations/index.md").read_text(encoding="utf-8")
-            assert index.count(f"```{{include}} {page}.md\n```") == 1
+            assert count_include(index, f"{page}.md") == 1
             topic = (book / "Preamble/Foundations" / (page + ".md")).read_text(encoding="utf-8")
             assert len(re.findall(r"^## ", topic, re.M)) == 1
             assert not re.search(r"^# ", topic, re.M)
