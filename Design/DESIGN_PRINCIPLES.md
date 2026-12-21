@@ -81,3 +81,7 @@ Write for students entering undergraduate calculus, including high school senior
 - Replace “punctured neighborhood” (including hyphenated/plural variants) with context-specific descriptions of an interval around the approach point excluding that point; preserve any one-sided or domain restrictions and the exact strict inequalities.
 - Explain logical quantifiers, conditions and proof strategies as needed without weakening mathematical statements. Preserve formulas, proofs, assumptions, domain restrictions, units, canonical labels, practice answers, and the distinction between graphical/numerical evidence and proof.
 - Review existing material retroactively with this standard. Do not use a global vocabulary replacement or impose an artificial reading-age score. See LANGUAGE_CONTEXT_GUIDE.md for decisions, audit findings and example treatments.
+
+## Visualization-first interactive layout
+
+Prioritize graph area for related comparisons: use side-by-side plots at sufficient width, stack on narrow frames, and place compact controls and numerical results beneath. Keep comparable axes aligned, label intermediate ticks, place legends adjacent to plots, and preserve keyboard controls and readable light/dark contrast. Audit existing interactives for applicability in the next chapter-wide review.

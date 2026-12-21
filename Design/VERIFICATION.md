@@ -195,3 +195,6 @@ Repository validation (six TOC pages), 23 Python tests and 12 JS suites passed. 
 ## 0.1.08.14 — Deployment candidate (2026-12-20)
 
 Author will verify on deployment; local rendered acceptance deferred. Repository validation at VERSION 0.1.08 (six TOC pages), 23 Python tests and all 12 JavaScript suites passed. Existing instructional labels retained and designated phrase screening passed. Compared the two outstanding mathematical-expression differences against the reconstructed 0.1.07 baseline: notation additions correctly identify limits and tolerances; functions adds the correct range of x squared on the real domain. Confirmed source presence of the small-angle table delimiter correction and scoped target-heading CSS. Prior staged qualitative and mathematical audits retained; exhaustive integrated reread not independently completed. Jupyter Book executable unavailable; strict build, rendered numbering, responsive layouts and interactive behavior require deployment verification. No deployment or handoff performed.
+
+### 0.1.08.15 graph-first refinement
+Repository check passed (6 TOC pages), 23 Python tests and 13 JavaScript suites passed, including simulated DOM updates for all 196 slider states and reset. Actual browser rendering and strict Jupyter Book build remain unverified. Public VERSION unchanged.

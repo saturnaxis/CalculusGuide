@@ -5,22 +5,21 @@ function massBounds(n) {
 }
 if (typeof module !== 'undefined') module.exports={massBounds};
 if (typeof document !== 'undefined') {
-  const slider=document.getElementById('n'), plot=document.getElementById('plot');
-  function draw() {
-    const n=Number(slider.value), m=massBounds(n);
+  const slider=document.getElementById('n');
+  function draw(){
+    const n=Number(slider.value),m=massBounds(n);
     document.getElementById('n-out').textContent=n;
-    document.getElementById('stats').innerHTML=`Segment width: ${m.width.toFixed(3)} m<br>Lower mass: ${m.lower.toFixed(3)} kg<br>Upper mass: ${m.upper.toFixed(3)} kg<br>Limiting mass: ${m.limit.toFixed(3)} kg<br>Bound width: ${m.gap.toFixed(3)} kg`;
-    let svg='';
-    for (const right of [false,true]) {
-      const base=right?260:125, w=275/n, color=right?'#9a5900':'#0033a0';
-      svg+=`<text x="45" y="${base-111}" font-size="11" fill="currentColor">${right?'Right':'Left'} endpoints · density (kg/m)</text>`;
-      for(let j=0;j<n;j++) {
-        const h=18*(2+3*(j+Number(right))/n);
-        svg+=`<rect x="${45+j*w}" y="${base-h}" width="${w}" height="${h}" fill="${color}" fill-opacity=".25" stroke="${color}" stroke-width=".5"/>`;
-      }
-      svg+=`<path d="M45 ${base-36}L320 ${base-90}" stroke="currentColor" stroke-width="2" fill="none"/><path d="M45 ${base-100}V${base}H320" stroke="currentColor" fill="none"/><g font-size="10" fill="currentColor"><text x="38" y="${base-87}" text-anchor="end">5</text><text x="38" y="${base-33}" text-anchor="end">2</text><text x="45" y="${base+12}">0</text><text x="320" y="${base+12}" text-anchor="end">3 m</text></g>`;
+    const values=[['Lower mass',m.lower,'kg'],['Upper mass',m.upper,'kg'],['Limiting mass',m.limit,'kg'],['Bound width',m.gap,'kg'],['Segment width',m.width,'m']];
+    document.getElementById('stats').innerHTML=values.map(([label,value,unit])=>`<span>${label}<strong>${value.toFixed(3)} ${unit}</strong></span>`).join('');
+    for(const right of [0,1]){
+      const x=t=>42+280*t/3,y=v=>180-30*v,w=280/n,color=right?'var(--gold)':'var(--blue)';let svg='';
+      for(let v=0;v<=5;v++)svg+=`<path d="M42 ${y(v)}H322" stroke="var(--grid)"/><text x="36" y="${y(v)+4}" text-anchor="end" font-size="11" fill="currentColor">${v}</text>`;
+      for(let j=0;j<n;j++){const h=30*(2+3*(j+right)/n);svg+=`<rect x="${42+j*w}" y="${180-h}" width="${w}" height="${h}" fill="${color}" fill-opacity=".25" stroke="${color}" stroke-width="${n>40?.35:.8}"/>`;}
+      svg+=`<path d="M42 ${y(2)}L322 ${y(5)}" stroke="currentColor" stroke-width="2" fill="none"/><path d="M42 20V180H322" stroke="currentColor" fill="none"/>`;
+      for(const t of [0,1,2,3])svg+=`<path d="M${x(t)} 180v4" stroke="currentColor"/><text x="${x(t)}" y="196" text-anchor="middle" font-size="11" fill="currentColor">${t}</text>`;
+      svg+='<text x="182" y="214" text-anchor="middle" font-size="12" fill="currentColor">Position (m)</text>';
+      document.getElementById('plot'+right).innerHTML=svg;
     }
-    plot.innerHTML=svg;
   }
-  slider.addEventListener('input',draw); document.getElementById('reset').addEventListener('click',()=>{slider.value=6;draw();}); draw();
+  slider.addEventListener('input',draw);document.getElementById('reset').addEventListener('click',()=>{slider.value=6;draw();});draw();
 }

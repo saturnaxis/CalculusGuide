@@ -50,3 +50,5 @@ Pass .11: added model validation, parallel resistance example and four worked pr
 Pass .12: ten independent problems and shared answer key added; all 19 items reviewed in SECTION-1.7-AUDIT.md. Rendered acceptance remains pending.
 
 Pass .14: author authorized deployment verification in lieu of local rendered acceptance. Public VERSION advanced to 0.1.08 for deployment. Exhaustive qualitative reread not independently repeated; prior staged audits retained. See VERIFICATION.md.
+
+Pass .15: author deployment feedback; graph-first layout for both Section 1.7 interactives. Public VERSION remains 0.1.08.
