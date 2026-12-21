@@ -83,6 +83,20 @@ def verify_practice(content, name, count, figures, path, base, article=None):
         )
 
 
+def verify_derivative_section(soup):
+    target = soup.select_one("article.bd-article #derivative")
+    assert target is not None, "Missing derivative section label"
+    section = target if target.name == "section" else target.find_parent("section")
+    assert section is not None and section.get("id"), "Detached derivative section label"
+    title = section.find("h2", recursive=False)
+    assert title is not None, "Derivative section must have a direct H2 heading"
+    number = title.select_one(".section-number")
+    actual = number.get_text(strip=True).rstrip(".") if number else None
+    assert actual == "2.1", f"Wrong derivative section numbering: {actual!r}; expected 2.1"
+    assert soup.select_one(f'.toc-entry a[href="#{section["id"]}"]'), "Missing derivative Contents link"
+    assert section.select_one('iframe[src="../_static/interactives/secant-tangent.html"]'), "Missing secant-tangent interactive"
+
+
 def main():
     base = Path(sys.argv[1]).resolve() if len(sys.argv)>1 else ROOT / "_build/html"
     for name in ("index.html", "home.html", "Preamble/Foundations/index.html", "_static/custom.css", "_static/calculus.css", "_static/figures.css", "_static/media.css", "_static/frame-size.js", "_static/interactives/interactive.css", "_static/interactives/measure-frame.js", "_static/interactives/secant-tangent.html", "_static/interactives/secant-tangent.js", "_static/interactives/function-transform.html", "_static/interactives/function-transform.css", "_static/interactives/function-transform.js", "_static/figures/polynomial-rational.png", '_static/interactives/unit-circle.html', '_static/interactives/sinusoid.html', '_static/interactives/beats.html', '_static/interactives/trigonometry.js', '_static/interactives/trigonometry.css', '_static/figures/exp-log.png', '_static/figures/trig-six-functions.png', '_static/figures/trig-rotations.png', '_static/figures/conic-sections.png', '_static/interactives/vector-addition.html', '_static/interactives/complex-product.html', '_static/interactives/algebra-planes.js', '_static/interactives/algebra-planes.css'):
@@ -91,11 +105,7 @@ def main():
     if int(read_version().split(".")[1]) >= 2:
         chapter2 = BeautifulSoup((base / "Chapter02/index.html").read_text(encoding="utf-8"), "html.parser")
         assert chapter2.select_one("article.bd-article #chapter-differentiation")
-        section = chapter2.select_one("article.bd-article #derivative")
-        assert section is not None, "Missing derivative section"
-        title = section.find("h2")
-        assert title and title.select_one(".section-number").get_text(strip=True).rstrip(".") == "2.1"
-        assert section.select_one('iframe[src="../_static/interactives/secant-tangent.html"]')
+        verify_derivative_section(chapter2)
         home2 = BeautifulSoup((base / "home.html").read_text(encoding="utf-8"), "html.parser")
         assert home2.select_one('article.bd-article a[href="Chapter02/index.html"]')
     for excluded in ("Design", "scripts", "media", "book", "README.html", "LICENSE.html"):

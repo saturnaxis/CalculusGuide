@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from bs4 import BeautifulSoup
-from check_build import verify_practice, PRACTICE_PAGES, WORKED_COUNTS
+from check_build import verify_derivative_section, verify_practice, PRACTICE_PAGES, WORKED_COUNTS
 from release_metadata import ROOT
 import re
 
@@ -76,6 +76,36 @@ class PracticeChecks(unittest.TestCase):
         self.assertEqual(sum(count for count, _ in PRACTICE_PAGES.values()), 202)
         with self.assertRaisesRegex(AssertionError, 'expected two exercise groups'):
             self.check(box='')
+
+
+class DerivativeHeadingChecks(unittest.TestCase):
+    def check(self, alias=True, number="2.1.", heading="h2", contents=True, frame=True):
+        anchor = '<span id="derivative"></span>' if alias else ''
+        section_id = 'the-derivative' if alias else 'derivative'
+        num = f'<span class="section-number">{number}</span>' if number else ''
+        iframe = '<iframe src="../_static/interactives/secant-tangent.html"></iframe>' if frame else ''
+        toc = f'<li class="toc-entry"><a href="#{section_id}">The Derivative</a></li>' if contents else ''
+        html = f'<article class="bd-article"><section id="{section_id}">{anchor}<{heading}>{num} The Derivative</{heading}>{iframe}</section></article>{toc}'
+        verify_derivative_section(BeautifulSoup(html, 'html.parser'))
+
+    def test_both_anchor_forms(self):
+        self.check()
+        self.check(alias=False)
+
+    def test_wrong_or_missing_number(self):
+        for number in ('2.2.', ''):
+            with self.assertRaisesRegex(AssertionError, 'Wrong derivative section numbering'):
+                self.check(number=number)
+
+    def test_wrong_heading(self):
+        with self.assertRaisesRegex(AssertionError, 'direct H2'):
+            self.check(heading='h3')
+
+    def test_missing_contents_or_frame(self):
+        with self.assertRaisesRegex(AssertionError, 'Contents link'):
+            self.check(contents=False)
+        with self.assertRaisesRegex(AssertionError, 'interactive'):
+            self.check(frame=False)
 
 
 if __name__ == '__main__':
