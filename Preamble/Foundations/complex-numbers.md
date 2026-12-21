@@ -38,7 +38,7 @@ $$
 
 Conjugation also distributes over multiplication: $\overline{zw}=\bar z\bar w$.
 
-:::{admonition} Example — Divide using a conjugate
+```{admonition} Example — Divide using a conjugate
 :class: example
 
 $$
@@ -48,16 +48,16 @@ $$
 $$
 
 Multiplying this result by $1-2i$ recovers $3+4i$.
-:::
+```
 
 ### Polar form and argument
 
-:::{figure} ../../_static/figures/complex-polar.png
+```{figure} ../../_static/figures/complex-polar.png
 :alt: Complex number with real and imaginary projections, modulus and argument.
 :width: 440px
 
 The modulus and argument describe the same complex number as its real and imaginary parts.
-:::
+```
 
 For $z\ne0$ write $z=r(\cos\phi+i\sin\phi)$, where $r=|z|$ and $\phi$ is an argument. The Cartesian and polar conversions are
 
@@ -75,7 +75,7 @@ Apply the {ref}`quadrant corrections <trig-quadrants>` to the inverse tangent, i
 
 Polar form separates magnitude from direction. Euler notation expresses the same two projections using a single complex exponential.
 
-:::{admonition} Reference — Euler form
+```{admonition} Reference — Euler form
 :class: formula
 
 $$
@@ -86,7 +86,7 @@ z=re^{i\phi},\qquad \bar z=re^{-i\phi}.
 $$
 
 For real $\phi$, $|e^{i\phi}|=1$. The angle is dimensionless and in radians.
-:::
+```
 
 Here Euler form is introduced through its trigonometric representation. A later chapter on power series will justify the identity by separating even and odd powers in the exponential series. The {ref}`trigonometric identities <foundations-trig-identities>` already establish why this notation is useful:
 
@@ -119,12 +119,12 @@ The exponential notation is another route to the product-to-sum identities.
 
 ### Products, powers and roots
 
-:::{figure} ../../_static/figures/complex-rotation.png
+```{figure} ../../_static/figures/complex-rotation.png
 :alt: Multiplication by i rotates a complex number counterclockwise by a right angle.
 :width: 440px
 
 Multiplication by $i$ preserves the modulus and adds $\pi/2$ to the argument.
-:::
+```
 
 For $z=re^{i\alpha}$ and $w=se^{i\beta}$ with $r,s>0$,
 
@@ -150,11 +150,11 @@ $$
 
 They lie equally spaced on a circle of radius $r^{1/n}$. The only root of zero is zero. Fractional complex powers require branch choices; this formula lists all roots instead of assuming a unique one.
 
-:::{admonition} Example — Roots of negative one
+```{admonition} Example — Roots of negative one
 :class: example
 
 Write $-1=e^{i\pi}$. Its square roots are $e^{i\pi/2}=i$ and $e^{i3\pi/2}=-i$. For fourth roots, divide $\pi+2\pi k$ by four, giving directions $\pi/4$, $3\pi/4$, $5\pi/4$, $7\pi/4$ on the unit circle.
-:::
+```
 
 (complex-phasors)=
 ### Phasors and harmonic motion
@@ -169,7 +169,7 @@ The constant complex amplitude $C$ is called a phasor. With this positive-expone
 
 At fixed frequency, addition becomes ordinary complex addition. The sum of complex representations is $(C_1+C_2)e^{i\omega t}$. Different frequencies cannot be combined into a single constant phasor; see {ref}`applications of trigonometry <foundations-trig-applications>` for beats.
 
-:::{admonition} Example — Combine oscillations at one frequency
+```{admonition} Example — Combine oscillations at one frequency
 :class: example
 
 For $q(t)=3\cos\omega t+4\sin\omega t$, the complex amplitude is $C=3-4i$ since $\operatorname{Re}\{-ie^{i\omega t}\}=\sin\omega t$. Thus $|C|=5$ and $\operatorname{Arg}C=-\tan^{-1}(4/3)$. Equivalently,
@@ -177,9 +177,9 @@ For $q(t)=3\cos\omega t+4\sin\omega t$, the complex amplitude is $C=3-4i$ since 
 $$
 q(t)=5\cos[\omega t-\tan^{-1}(4/3)].
 $$
-:::
+```
 
-::::{admonition} Interactive — Complex multiplication and phase
+````{admonition} Interactive — Complex multiplication and phase
 :class: interactive
 
 Adjust the magnitude and phase of two complex numbers. The graph displays both factors and their product. The product magnitude is the product of magnitudes and its argument is the sum of arguments, modulo $2\pi$.
@@ -190,13 +190,13 @@ Adjust the magnitude and phase of two complex numbers. The graph displays both f
 ~~~
 
 For unit magnitudes and phases $30^\circ$ and $60^\circ$, the product is $i$. If either magnitude is zero the product is zero and its argument is undefined.
-::::
+````
 
 Complex notation is convenient for sinusoidal circuit and electromagnetic quantities. In quantum mechanics complex amplitudes are not generally replaced by their real parts: for amplitude $\psi$, the probability density is $|\psi|^2=\psi^*\psi$ when the wave function is appropriately normalized. Complex amplitudes and real phasor representations serve different purposes.
 
 ### Practice problems
 
-::::{admonition} Worked problems
+````{admonition} Worked problems
 :class: exercise practice
 
 **1. Division**
@@ -239,9 +239,9 @@ Convert $\cos\omega t-\sqrt3\sin\omega t$ to a single positive-amplitude cosine.
 Expand $A\cos(\omega t+\phi)$ using the cosine addition formula. Matching coefficients gives $A\cos\phi=1$ and $A\sin\phi=\sqrt3$. Thus $A=2$ and $\phi=\pi/3$, giving $2\cos(\omega t+\pi/3)$.
 ```
 
-::::
+````
 
-::::{admonition} Independent practice problems
+````{admonition} Independent practice problems
 :class: exercise practice
 
 **1. Addition**
@@ -307,4 +307,4 @@ If two complex amplitudes are $1$ and $i$, compare $|1+i|^2$ with $|1|^2+|i|^2$;
 
 10. $2=2$; $4>2$.
 ```
-::::
+````

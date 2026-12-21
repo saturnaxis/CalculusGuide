@@ -20,7 +20,7 @@ $$
 
 Its SI unit is the ampere (A), equivalent to a coulomb per second. The sign depends on the chosen positive direction of charge transfer. At an interior time, the limit requires agreement of approaches from both sides.
 
-:::{admonition} Example — Instantaneous electric current
+```{admonition} Example — Instantaneous electric current
 :class: example
 
 Suppose the transferred charge is modeled by $Q(t)=Q_0+At^2$, where $A=0.30\,\mathrm{C/s^2}$. Determine the instantaneous current at $t=2.0\,\mathrm{s}$.
@@ -48,7 +48,7 @@ I(2.0\,\mathrm{s})=2(0.30\,\mathrm{C/s^2})(2.0\,\mathrm{s})=1.2\,\mathrm{A}.
 $$
 
 The positive sign indicates charge transfer in the chosen positive direction. The constant $Q_0$ does not affect the rate.
-:::
+```
 
 #### Energy transfer and power
 
@@ -66,12 +66,12 @@ $$
 
 At $t=1\,\mathrm{s}$ the limiting power is $3\,\mathrm{W}$. The secant slopes for time increments of either sign approach this same value. A finite interval measures an average rate, not necessarily the instantaneous rate at either endpoint.
 
-:::{figure} ../_static/figures/limits-energy-rate.png
+```{figure} ../_static/figures/limits-energy-rate.png
 :alt: Energy versus time with secants through the point at one second and a limiting tangent; average power approaches three watts from both sides as the time increment approaches zero.
 :width: 760px
 
 For $E(t)=Bt^3$, secant slopes approach the tangent slope at $t=1\,\mathrm{s}$. The right panel shows the average power for nonzero increments and its limiting value (open marker at zero).
-:::
+```
 
 (limits-applications-local)=
 ### Local linear approximations
@@ -90,7 +90,7 @@ $$
 
 The residual, or difference between the exact change and the linear approximation, divided by $h$ tends to zero. This follows directly by subtracting $K$ from the difference quotient. A local linear approximation need not describe the response accurately over a large interval; its usefulness depends on the magnitude of the neglected terms.
 
-:::{admonition} Example — Thermal expansion of a square plate
+```{admonition} Example — Thermal expansion of a square plate
 :class: example
 
 A freely expanding square plate has initial side length $L_0=0.50\,\mathrm{m}$. Assume isotropic expansion (the same in every direction) with constant linear expansion coefficient $\alpha=12\times10^{-6}\,\mathrm{K^{-1}}$ in the supplied model
@@ -134,7 +134,7 @@ $$
 $$
 
 The initial area cancels in this comparison. The quadratic contribution is small for the stated temperature change, so the linear approximation is accurate within the supplied model. This comparison does not account for changes in the material's expansion coefficient or other departures from the model.
-:::
+```
 
 (limits-applications-regimes)=
 ### Limiting regimes of physical models
@@ -153,7 +153,7 @@ $$
 
 Both momenta approach zero as the velocity approaches zero. The ratio itself is undefined at rest, but its continuous extension has value one. At positive speeds approaching $c$, the normalized relativistic momentum $p/(mc)$ diverges to positive infinity; the endpoint is excluded from the model.
 
-:::{admonition} Example — Classical limit of relativistic momentum
+```{admonition} Example — Classical limit of relativistic momentum
 :class: example
 
 Compare the two momentum predictions at $v=0.10c$. Define the fractional excess relative to classical momentum and the relative error of the classical approximation against exact relativistic momentum, respectively:
@@ -176,24 +176,24 @@ $$
 $$
 
 The errors are dimensionless, and the mass cancels. The classical approximation is accurate to within one percent at this speed under the supplied model. The two percentages differ because their reference momenta differ; always specify the denominator when reporting a relative error.
-:::
+```
 
-:::::{tab-set}
-::::{tab-item} Figure
-:::{figure} ../_static/figures/limits-relativistic-regime.png
+`````{tab-set}
+````{tab-item} Figure
+```{figure} ../_static/figures/limits-relativistic-regime.png
 :alt: Classical and relativistic normalized momentum and two relative error conventions versus dimensionless speed.
 :width: 720px
 
 Classical and relativistic momentum agree in the low-speed limit. The two error curves use different reference momenta; their values at zero represent continuous extensions.
-:::
-::::
-::::{tab-item} Interactive demonstration
+```
+````
+````{tab-item} Interactive demonstration
 ```{raw} html
 <iframe data-auto-size class="interactive-frame" src="../_static/interactives/limits-relativistic-regime.html" title="Classical and relativistic momentum comparison" loading="lazy"></iframe>
 <p><a href="../_static/interactives/limits-relativistic-regime.html">Open separately: Classical and relativistic momentum comparison</a>.</p>
 ```
-::::
-:::::
+````
+`````
 
 (limits-applications-sums)=
 ### Discrete sums and continuous systems
@@ -212,7 +212,7 @@ $$
 
 These endpoint sums have units of mass: density in kilograms per meter multiplied by length in meters. For a continuous density, the bounds converge together as the segment widths tend to zero. For the linear model below, their width decreases monotonically. If both bounds approach the same value, the Squeeze Theorem identifies the mass without requiring a formula for integration.
 
-:::{admonition} Example — Mass of a nonuniform rod
+```{admonition} Example — Mass of a nonuniform rod
 :class: example
 
 A rod has density $\lambda(x)=\lambda_0+kx$ on $0\le x\le L$, where $\lambda_0=2\,\mathrm{kg/m}$, $k=1\,\mathrm{kg/m^2}$ and $L=3\,\mathrm{m}$. Determine its mass and the endpoint bounds for six equal segments.
@@ -246,31 +246,31 @@ $$
 $$
 
 The width of the bounding interval is $kL^2/n$, and each endpoint estimate differs from the limiting mass by $kL^2/(2n)$. These are exact statements for the supplied linear density model, not general error formulas for arbitrary density profiles.
-:::
+```
 
-:::::{tab-set}
-::::{tab-item} Figure
-:::{figure} ../_static/figures/limits-mass-sums.png
+`````{tab-set}
+````{tab-item} Figure
+```{figure} ../_static/figures/limits-mass-sums.png
 :name: fig-limits-mass-sums
 :alt: Left and right endpoint rectangles for a linearly increasing rod density, with mass bounds converging as subdivision count increases.
 
 Endpoint rectangles bound the mass of the rod. Their summed areas have units of kilograms; the lower and upper estimates approach the same mass.
-:::
-::::
-::::{tab-item} Interactive demonstration
+```
+````
+````{tab-item} Interactive demonstration
 ```{raw} html
 <iframe data-auto-size class="interactive-frame" src="../_static/interactives/limits-mass-sums.html" title="Nonuniform rod mass bounds" loading="lazy"></iframe>
 <p><a href="../_static/interactives/limits-mass-sums.html">Open separately: Nonuniform rod mass bounds</a>.</p>
 ```
-::::
-:::::
+````
+`````
 
 (limits-applications-validation)=
 ### Physical consistency and model validation
 
 A physical model should recover known behavior when its parameters approach a limiting regime. Dimensional consistency and agreement with limiting cases are necessary checks, but neither establishes that a model is correct throughout its domain. Comparison with measurements and the assumptions underlying the model remain essential.
 
-:::{admonition} Example — Parallel resistance
+```{admonition} Example — Parallel resistance
 :class: example
 
 For two ideal ohmic resistors in parallel, the equivalent resistance is modeled by
@@ -303,12 +303,12 @@ R_{\mathrm{eq}}&=\frac{(100\,\Omega)(900\,\Omega)}{1000\,\Omega}=90\,\Omega,\\
 $$
 
 The equivalent resistance is ten percent below the open-branch limiting value. The ideal limiting cases are not assertions that either endpoint is a finite positive resistance in the original model.
-:::
+```
 
 (limits-applications-practice)=
 ### Practice problems
 
-::::{admonition} Worked practice problems
+````{admonition} Worked practice problems
 :class: exercise practice
 
 **1. Instantaneous power:** Energy transfer follows $E(t)=E_0+Bt^3$, with $B=2\,\mathrm{J/s^3}$. Find the instantaneous power at $t=2\,\mathrm{s}$.
@@ -416,9 +416,9 @@ $$
 
 Forty subdivisions suffice, with equality at the specified tolerance.
 ```
-::::
+````
 
-::::{admonition} Independent practice problems
+````{admonition} Independent practice problems
 :class: exercise practice
 
 **1. Electric current:** Let $Q(t)=Q_0+at+bt^2$, where $a=1\,\mathrm{C/s}$ and $b=0.5\,\mathrm{C/s^2}$. Find the instantaneous current at $t=3\,\mathrm{s}$ using a difference quotient.
@@ -455,4 +455,4 @@ Forty subdivisions suffice, with equality at the specified tolerance.
 9. $60\,\Omega$ and $0\,\Omega$, respectively.
 10. $R_1/2$; fails the open-branch test, which requires $R_1$. Correct units are necessary but not sufficient.
 ```
-::::
+````

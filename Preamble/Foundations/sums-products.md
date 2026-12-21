@@ -17,7 +17,7 @@ $$
 
 The index $k$ is a dummy variable: renaming it consistently changes nothing. There are $n-m+1$ terms, not necessarily $n$. An empty sum is zero.
 
-:::{admonition} Example — Expand a sum
+```{admonition} Example — Expand a sum
 :class: example
 
 The index starts at two and the sum has four terms:
@@ -25,7 +25,7 @@ The index starts at two and the sum has four terms:
 $$
 \sum_{k=2}^5 (2k-1)=3+5+7+9=24.
 $$
-:::
+```
 
 ### Linearity, shifting and splitting indices
 
@@ -67,7 +67,7 @@ $$
 
 Choose a closed-form sum when the summand matches a known power or arithmetic progression; this avoids evaluating each term separately.
 
-:::{admonition} Reference — Powers and arithmetic progressions
+```{admonition} Reference — Powers and arithmetic progressions
 :class: formula
 
 For nonnegative integer $n$,
@@ -87,7 +87,7 @@ $$
 S_n=na+\frac{dn(n-1)}2
 =\frac n2[\text{first term}+\text{last term}].
 $$
-:::
+```
 
 Pairing the order $1+2+\cdots+n$ with its reverse gives $2S=n(n+1)$. To obtain the square sum, telescope the cubic differences:
 
@@ -123,7 +123,7 @@ $$
 
 This is a finite identity, so $|r|<1$ is not required. That condition becomes relevant for an infinite geometric series. A ratio $r=0$ gives the first term alone, interpreting the zeroth power as $1$ in the progression.
 
-:::{admonition} Example — Successive reductions
+```{admonition} Example — Successive reductions
 :class: example
 
 A signal contribution is initially $10$ units, and each of the next four contributions is half the previous one. The total is
@@ -134,7 +134,7 @@ $$
 $$
 
 There are five contributions, including the initial one.
-:::
+```
 
 ### Telescoping sums
 
@@ -154,12 +154,12 @@ $$
 
 The two fractions combine to give the original summand. The same cancellation appears in discrete changes and integration.
 
-:::{figure} ../../_static/figures/telescoping-cancellation.png
+```{figure} ../../_static/figures/telescoping-cancellation.png
 :alt: Three expanded reciprocal differences with the two interior pairs marked for cancellation.
 :width: 440px
 
 For three terms, only the first and last reciprocals survive.
-:::
+```
 
 ### Product notation and factorials
 
@@ -196,7 +196,7 @@ $$
 
 In distributing the $n$ factors, a term with $k$ copies of $b$ occurs once for each choice of $k$ positions. There are $\binom{n}{k}$ such choices. This finite expansion is distinct from the infinite binomial series for noninteger exponents.
 
-:::{admonition} Example — Expand a fourth power
+```{admonition} Example — Expand a fourth power
 :class: example
 
 $$
@@ -204,7 +204,7 @@ $$
 $$
 
 For $x=0.01$, the first two terms give $1.04$, while the exact expression is $1.04060401$. Later, series and approximation methods will quantify when dropping higher powers is justified.
-:::
+```
 
 ### Discrete physical models
 
@@ -223,7 +223,7 @@ A sequence is an ordered list of terms $a_1,a_2,\ldots$ indexed by positive inte
 
 ### Practice problems
 
-::::{admonition} Worked problems
+````{admonition} Worked problems
 :class: exercise practice
 
 **1. Finite geometric sum**
@@ -274,9 +274,9 @@ Evaluate $\sum_{j=1}^3\sum_{k=1}^2 jk$ and check by multiplying two sums.
 For each fixed $j$, the inner sum is $j(1+2)=3j$. Summing over $j$ gives $3(1+2+3)=18$. Because the summand separates into a product of independent factors, the check is $(1+2+3)(1+2)=18$.
 ```
 
-::::
+````
 
-::::{admonition} Independent practice problems
+````{admonition} Independent practice problems
 :class: exercise practice
 
 **1. Expanding a finite sum**
@@ -342,4 +342,4 @@ During four successive $0.5\,\mathrm m$ steps the constant forces are $2,4,-1,3\
 
 10. $4\,\mathrm J$.
 ```
-::::
+````

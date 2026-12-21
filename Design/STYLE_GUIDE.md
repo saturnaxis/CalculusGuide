@@ -10,7 +10,7 @@ Put extensions/overrides in `_static/calculus.css`. No institution analytics ID,
 
 - Prefer MyST Markdown with one H1 per published chapter or standalone Preamble page; H2 for chapter sections and H3 for their subsections. Preamble/Foundations and references are unnumbered. Do not put manual chapter or section numbers in H1 headings; main calculus parts use native continuous Jupyter Book numbering.
 - Use inline dollar math and display double-dollar math; align lengthy derivations with aligned environments. Add explicit labels and MyST references for equations repeatedly cited.
-- Definition, theorem, formula, example and exercise boxes use the standard admonition with the respective class (see template). Blue distinguishes definitions/theorems/examples, gold exercises/reference formulas. Reserve highlighting for reference value, not every paragraph.
+- Definition, theorem, formula, example and exercise boxes use the standard admonition with the respective class (see template). Blue distinguishes definitions/theorems/examples, gold exercises/reference formulas. Reserve highlighting for reference value, not every paragraph. For a titled tip use `` ```{admonition} Title ``, followed by `:class: tip` and a blank line before the body. Do not append a title to `{tip}`; that directive treats the title as body content.
 - Use `{dropdown}` with `:class-container: etamu-dropdown` for solutions. Never hide the initial problem or principal mathematical derivation in a required dropdown.
 - Tables fit the page. Use `etamu-table` for numeric lookup tables only. Avoid wide tables of long equations; break them into groups. Use figures with alt text and nearby captions.
 - Use the existing theme's light/dark mode; test both including manual mode switch, and tablet/mobile. Do not use color as the only identifier.
@@ -59,3 +59,5 @@ Use visible embedded examples, one grouped worked-problem admonition with indepe
 Foundations uses native nested TOC sections under its unnumbered index; numbered chapters have no left-sidebar children.
 
 Group collections of mathematical laws and identities by operation or mathematical family, following the Foundations trigonometric identities pattern: descriptive headings, brief interpretive prose, compact aligned equations, and adjacent applicability conditions. Use native heading hierarchy.
+
+Use backtick fences for MyST admonitions and nested directives. Use native directives for default titles, custom admonitions with semantic classes for descriptive titles, and no redundant Tip prefix. Outer fences must be longer than every enclosed backtick fence. Keep the colon_fence extension available for compatibility.

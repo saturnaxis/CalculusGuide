@@ -13,18 +13,18 @@ $$
 \theta=\frac{s}{r},\qquad s=r\theta.
 $$
 
-:::{figure} ../../_static/figures/one-radian.png
+```{figure} ../../_static/figures/one-radian.png
 :alt: A sector with arc length equal to its radius and a dashed straight chord.
 :width: 390px
 
 One radian sweeps out one radius of arc. The chord joins the same endpoints by a shorter path.
-:::
+```
 
 Radians are dimensionless; writing $\mathrm{rad}$ distinguishes an angle from an ordinary ratio. When angular quantities appear in calculus or an exponential, use radians. Convert degrees by multiplying by $\pi/180$, and radians to degrees by multiplying by $180/\pi$.
 
 A sector of radius $r$ and angle $0\le\theta\le2\pi$ has area $\tfrac12r^2\theta$, obtained by taking the fraction $\theta/(2\pi)$ of the disk area. Negative angles describe a signed rotation, not a negative physical area.
 
-:::{admonition} Example — Rotation of a wheel
+```{admonition} Example — Rotation of a wheel
 :class: example
 
 A wheel of radius $0.30\,\mathrm m$ turns counterclockwise through $150^\circ=5\pi/6\,\mathrm{rad}$. A point on its rim travels along an arc of length
@@ -35,7 +35,7 @@ s=r\theta=(0.30\,\mathrm m)\frac{5\pi}{6}
 $$
 
 This is arc length, not the straight-line displacement between the initial and final points.
-:::
+```
 
 (trig-unit-circle)=
 ### Unit circle and the six functions
@@ -51,7 +51,7 @@ For an acute angle in a right triangle, $\sin\theta$ is opposite over hypotenuse
 
 For a circle of any radius, divide each signed coordinate by $r$ to recover the unit circle. The ratio of the two coordinates gives the slope of the ray. Each row below pairs a ratio with its reciprocal.
 
-:::{admonition} Reference — Six trigonometric functions
+```{admonition} Reference — Six trigonometric functions
 :class: formula
 
 \begin{align}
@@ -61,20 +61,20 @@ For a circle of any radius, divide each signed coordinate by $r$ to recover the 
 \end{align}
 
 Here $(x,y)$ lies on a circle of radius $r>0$. The denominators must be nonzero. Also $\sin^2\theta+\cos^2\theta=1$ since $x^2+y^2=r^2$.
-:::
+```
 
 Sine is the vertical projection and cosine the horizontal projection. In the first quadrant both are positive; in the second only sine is positive; in the third both are negative; in the fourth only cosine is positive. The tangent is positive exactly when sine and cosine have the same nonzero sign. The reciprocal functions have the signs of their denominators.
 
-:::::{tab-set}
-::::{tab-item} Figure
-:::{figure} ../../_static/figures/unit-projections.png
+`````{tab-set}
+````{tab-item} Figure
+```{figure} ../../_static/figures/unit-projections.png
 :alt: A unit radius forms a right triangle with horizontal leg cosine and vertical leg sine.
 :width: 390px
 
 The radius has length one. Read the horizontal leg first to locate the point, then the vertical leg to recover its height.
-:::
-::::
-::::{tab-item} Interactive demonstration
+```
+````
+````{tab-item} Interactive demonstration
 Move the angle through positive and negative revolutions. The two coordinate projections and the sine and cosine curves show the same signed values. At $\theta=\pi/2$ the horizontal projection vanishes, the vertical projection is $1$, and the tangent is undefined.
 
 ```{raw} html
@@ -83,8 +83,8 @@ Move the angle through positive and negative revolutions. The two coordinate pro
 ```
 
 For a static reference, see the special-angle table below. The interactive samples angles in degree increments and displays their radian equivalents.
-::::
-:::::
+````
+`````
 
 (trig-special-angles)=
 #### Special angles
@@ -101,7 +101,7 @@ The exact values for $0$, $\pi/6$, $\pi/4$, $\pi/3$, and $\pi/2$ come from right
 
 Use a **reference angle**, the nonnegative angle no greater than $\pi/2$ between the terminal ray and the horizontal axis (including the axis cases $0,\pi/2$), and the appropriate quadrant signs to extend these values. Angles that differ by $2\pi n$ with integer $n$ have the same terminal ray.
 
-:::{admonition} Example — Beyond the first quadrant
+```{admonition} Example — Beyond the first quadrant
 :class: example
 
 For $\theta=5\pi/6$, the reference angle is $\pi-5\pi/6=\pi/6$. The point lies in quadrant II, so
@@ -111,7 +111,7 @@ $$
 \cos\theta=-\frac{\sqrt3}{2},\qquad
 \tan\theta=-\frac1{\sqrt3}.
 $$
-:::
+```
 
 ### Domains, ranges, and periods
 
@@ -132,13 +132,13 @@ For integer $n$, the real domains, ranges and fundamental periods are grouped be
 
 Tangent, cotangent, secant and cosecant have vertical asymptotes at their excluded angles. Never connect their graph across one of these discontinuities.
 
-:::{figure} ../../_static/figures/trig-six-functions.png
+```{figure} ../../_static/figures/trig-six-functions.png
 :alt: Six panels show sine and cosine bounded periodic waves, tangent and cotangent with alternating branches and vertical asymptotes, and secant and cosecant with branches above 1 and below negative 1.
 :class: custom-wide-figure
 :name: six-trig-graphs
 
 The six functions over two revolutions centered at zero. Dashed vertical guides mark excluded angles on the four ratio or reciprocal graphs; the branches do not cross them.
-:::
+```
 
 (trig-sinusoids)=
 ### Sinusoidal functions
@@ -174,7 +174,7 @@ $$
 
 Positive $\phi$ shifts the cosine left for positive $\omega$. Sine and cosine represent the same type of oscillation with a phase difference of $\pi/2$.
 
-::::{admonition} Interactive — Amplitude, frequency, and phase
+````{admonition} Interactive — Amplitude, frequency, and phase
 :class: interactive
 
 Compare a reference cosine with $q(t)=q_c+A\cos(2\pi ft+\phi)$. Change one parameter at a time; the axes remain fixed. The marked value at $t=0$ is $q_c+A\cos\phi$.
@@ -185,9 +185,9 @@ Compare a reference cosine with $q(t)=q_c+A\cos(2\pi ft+\phi)$. Change one param
 ```
 
 For example, $A=2$, $f=0.5\,\mathrm{Hz}$, $\phi=0$, and $q_c=1$ give a maximum of $3$, minimum of $-1$, and period of $2\,\mathrm s$.
-::::
+````
 
-:::{admonition} Example — Oscillation parameters
+```{admonition} Example — Oscillation parameters
 :class: example
 
 For the oscillation
@@ -201,7 +201,7 @@ the amplitude is $0.060\,\mathrm m$, the period is $0.50\,\mathrm s$, and the fr
 $$
 t_0=-(\pi/3)/(4\pi\,\mathrm{s^{-1}})=-1/12\,\mathrm s.
 $$
-:::
+```
 
 (trig-inverse)=
 ### Inverse trigonometric functions
@@ -216,7 +216,7 @@ Periodic functions are not one-to-one on their full domains, so a principal inte
 
 Thus $\sin(\sin^{-1} u)=u$ for $u\in[-1,1]$, but $\sin^{-1}(\sin\theta)=\theta$ only for $\theta$ in the specified principal interval. Other branches of inverse cotangent, secant and cosecant depend on convention; use the branch stipulated by the text or software. The notation $\sin^{-1}u$ means inverse sine when used in this sense, not $1/\sin u=\csc u$.
 
-:::{admonition} Example — Principal values are not every solution
+```{admonition} Example — Principal values are not every solution
 :class: example
 
 The principal-value calculation gives
@@ -226,10 +226,10 @@ $$
 $$
 
 It gives $\pi/6$, not $5\pi/6$. Both angles have sine $1/2$, but only $\pi/6$ belongs to the principal range.
-:::
+```
 
 (trig-quadrants)=
-:::{admonition} Note — Quadrant considerations
+```{admonition} Note — Quadrant considerations
 :class: important
 
 For $x\ne0$, the principal value $\tan^{-1}(y/x)$ lies between $-\pi/2$ and $\pi/2$. Opposite rays have the same slope, so the signs of both components are needed to reconstruct a direction. For an angle measured counterclockwise from positive $x$ in $[0,2\pi)$, use:
@@ -244,14 +244,14 @@ For $x\ne0$, the principal value $\tan^{-1}(y/x)$ lies between $-\pi/2$ and $\pi
 On the positive and negative $x$-axes the directions are $0$ and $\pi$; on the positive and negative $y$-axes they are $\pi/2$ and $3\pi/2$. At the origin the direction is undefined. For the alternative principal range $(-\pi,\pi]$, subtract $2\pi$ from any direction greater than $\pi$.
 
 For example, $(-1,1)$ has slope $-1$. The inverse tangent gives $-\pi/4$, but adding $\pi$ gives the correct quadrant-II direction $3\pi/4$.
-:::
+```
 
-:::{figure} ../../_static/figures/quadrant-directions.png
+```{figure} ../../_static/figures/quadrant-directions.png
 :alt: Four rays in the four quadrants with angles pi/4, 3pi/4, 5pi/4 and 7pi/4.
 :width: 440px
 
 Opposite rays have the same slope but directions differing by $\pi$.
-:::
+```
 
 ### Solving trigonometric equations
 
@@ -269,15 +269,15 @@ The first two rows require $|u|\le1$. For tangent, opposite points have the same
 
 Some families coincide at endpoints. Restrict to the requested interval and remove duplicates. If the equation contains a multiple of $\theta$ or a phase shift, solve for the entire argument first, then undo the transformation.
 
-:::{admonition} Example — Times at equilibrium
+```{admonition} Example — Times at equilibrium
 :class: example
 
 Find the times $0\le t<2\,\mathrm s$ at which $\cos[(2\pi\,\mathrm{s^{-1}})t+\pi/2]=0$. The argument is $\pi/2+n\pi$, hence $(2\pi\,\mathrm{s^{-1}})t=n\pi$ and $t=n(0.50\,\mathrm s)$. The requested times are $0$, $0.50$, $1.00$, and $1.50\,\mathrm s$.
-:::
+```
 
 ### Practice problems
 
-::::{admonition} Worked problems
+````{admonition} Worked problems
 :class: exercise practice
 
 **1. A compressed tangent graph**
@@ -320,9 +320,9 @@ For $y(t)=2\cos(3\pi t-\pi/4)+1$ with time in seconds, give amplitude, equilibri
 Factor the phase as $3\pi(t-1/12)$ with $t$ in seconds. The shift is $1/12\,\mathrm s$ to the right. One cycle takes $T=2\pi/(3\pi)\,\mathrm s=2/3\,\mathrm s$, giving $f=1/T=1.5\,\mathrm{Hz}$. The amplitude $2$ puts the extrema two units on either side of equilibrium $1$, giving range $[-1,3]$.
 ```
 
-::::
+````
 
-::::{admonition} Independent practice problems
+````{admonition} Independent practice problems
 :class: exercise practice
 
 **1. Changing angular units**
@@ -382,4 +382,4 @@ For $x(t)=(0.10\,\mathrm m)\cos[(5\pi\,\mathrm{s^{-1}})t]$, when does it first r
 
 9. $0.10\,\mathrm s$.
 ```
-::::
+````

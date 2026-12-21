@@ -8,5 +8,8 @@ Baseline: packaged public 0.1.09. Instant only; no deployment or handoff without
 | 0.1.10.02 | Navigation, terminology, figures and accessibility | Source pass complete |
 | 0.1.10.03 | Repository cleanup and integrated verification | Source pass complete |
 | 0.1.10.04 | Documentation and cumulative packaging | Source pass complete |
+| 0.1.10.05 | Titled tip rendering correction | Source patch |
 
 See CHAPTER01-ACCEPTANCE-AUDIT.md for scope and outstanding checks. Do not infer rendered acceptance from source tests. Preserve the seven numbered sections and unnumbered review.
+
+- 0.1.10.06: Standardized instructional admonitions and associated nested directives on backtick fences; removed redundant Tip prefixes. Rendered acceptance pending; public VERSION unchanged.

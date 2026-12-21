@@ -9,7 +9,7 @@ Roots describe where a polynomial vanishes (equals zero), while multiplicity des
 
 The powers and coefficients specify the polynomial, while its roots reveal where the graph meets the horizontal axis.
 
-:::{admonition} Definition — Polynomial
+```{admonition} Definition — Polynomial
 :class: definition
 
 A real polynomial of degree $n$ has the form
@@ -19,7 +19,7 @@ P(x)=a_nx^n+a_{n-1}x^{n-1}+\cdots+a_1x+a_0,
 $$
 
 with $n$ a nonnegative integer, real coefficients, and $a_n\ne0$. Its real domain is all of $\mathbb R$. The zero polynomial has no degree under the convention used here.
-:::
+```
 
 Polynomial division by $x-r$ yields $P(x)=(x-r)Q(x)+P(r)$. Consequently $P(r)=0$ if and only if $x-r$ divides $P$. A root has multiplicity $m$ if $(x-r)^m$ divides $P$ but $(x-r)^{m+1}$ does not. In a factored polynomial, the multiplicity is the number of occurrences of that linear factor, counted with repetition. It determines the local behavior at an isolated real root.
 
@@ -28,13 +28,13 @@ Polynomial division by $x-r$ yields $P(x)=(x-r)Q(x)+P(r)$. Consequently $P(r)=0$
 | Odd | Changes | Crosses the horizontal axis |
 | Even | Unchanged | Touches the horizontal axis |
 
-:::{admonition} Example — Factor and interpret roots
+```{admonition} Example — Factor and interpret roots
 :class: example
 
 For $P(x)=(x-1)^2(x+3)$, the roots are $1$ (multiplicity two) and $-3$ (multiplicity one). The graph touches the horizontal axis at $x=1$ without changing sign, and crosses at $x=-3$. The vertical intercept is $P(0)=3$.
 
 Since this is a cubic with positive leading coefficient, the left end falls and the right end rises.
-:::
+```
 
 ```{figure} ../../_static/figures/polynomial-root-multiplicity.png
 :width: 540px
@@ -58,7 +58,7 @@ A rational function $R(x)=P(x)/Q(x)$ is defined wherever $Q(x)\ne0$, with $Q$ no
 
 A common factor may cancel. If the remaining denominator is nonzero at the excluded point, the graph has a hole; if an uncancelled denominator factor vanishes while the reduced numerator does not, the graph has a vertical asymptote. The signs on either side depend on the factor multiplicities and coefficient signs.
 
-:::{admonition} Example — Hole versus vertical asymptote
+```{admonition} Example — Hole versus vertical asymptote
 :class: example
 
 $$
@@ -68,7 +68,7 @@ R(x)=\frac{x^2-4}{(x-2)(x-1)}
 $$
 
 The hole is at $(2,4)$, because the reduced expression equals 4 there but the original function is undefined. Near $x=1$, the term $3/(x-1)$ becomes arbitrarily large in magnitude: negative for $x<1$ and positive for $x>1$. Hence $x=1$ is a vertical asymptote. For very large positive or negative $x$, $3/(x-1)$ is small and the graph approaches the horizontal line $y=1$.
-:::
+```
 
 ```{figure} ../../_static/figures/polynomial-rational.png
 :alt: Polynomial crosses at minus three and touches at one; rational function has a hole at (2,4), vertical asymptote x=1 and horizontal asymptote y=1.
@@ -99,7 +99,7 @@ The precise notion of approaching a value or growing without bound will be devel
 
 A polynomial often models constant-acceleration motion, while rational functions occur in force and optical calculations.
 
-:::{admonition} Example — Inverse-square behavior
+```{admonition} Example — Inverse-square behavior
 :class: example
 
 The gravitational force magnitude between point masses is
@@ -109,9 +109,9 @@ F(r)=\frac{Gm_1m_2}{r^2},\qquad r>0.
 $$
 
 Doubling the separation decreases the force by a factor of four. The mathematical expression diverges as separation approaches zero, but the model describes point masses; it is not a prescription for the force inside overlapping extended bodies. As $r$ increases without bound, the predicted force approaches zero.
-:::
+```
 
-:::{admonition} Example — Thin lens equation
+```{admonition} Example — Thin lens equation
 :class: example
 
 For a converging thin lens with focal length $f>0$, the thin-lens relation $1/f=1/d_o+1/d_i$ gives
@@ -121,11 +121,11 @@ d_i=\frac{fd_o}{d_o-f},\qquad d_o>0,\ d_o\ne f.
 $$
 
 When a real object has $d_o>f$, the computed image distance is positive. For $0<d_o<f$, it is negative (virtual image in the usual sign convention). At $d_o=f$, no finite image distance solves the equation. The algebra predicts the asymptote; the physical interpretation is parallel outgoing rays in the ideal model.
-:::
+```
 
 ### Practice problems
 
-::::{admonition} Worked problems
+````{admonition} Worked problems
 :class: exercise practice
 
 **1. Polynomial division**
@@ -164,9 +164,9 @@ Find the oblique asymptote of $(x^2+1)/(x-1)$ using division.
 Polynomial division gives $x^2+1=(x-1)(x+1)+2$. Thus the quotient function is $x+1+2/(x-1)$ for $x\ne1$. The remainder term tends to zero as $|x|$ increases, so the oblique asymptote is $y=x+1$.
 ```
 
-::::
+````
 
-::::{admonition} Independent practice problems
+````{admonition} Independent practice problems
 :class: exercise practice
 
 **1. Degree and leading coefficient**
@@ -208,5 +208,5 @@ A lens has $f=10\,\mathrm{cm}$. Compute $d_i$ for $d_o=30\,\mathrm{cm}$ and $d_o
 
 6. $15\,\mathrm{cm}$; $-10\,\mathrm{cm}$.
 ```
-::::
+````
 

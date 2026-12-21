@@ -10,7 +10,7 @@ The preceding sections used graphs, numerical tables and analytical laws to desc
 
 Let $f$ be defined on a domain containing points arbitrarily close to $a$ on both sides. The output tolerance $\epsilon$ specifies how close the function must be to a proposed limiting value $L$. The input tolerance $\delta$ specifies how close the input must be to $a$.
 
-:::{admonition} Epsilon-delta definition of a finite limit
+```{admonition} Epsilon-delta definition of a finite limit
 :class: definition
 
 The statement
@@ -25,7 +25,7 @@ $$
 0<|x-a|<\delta\implies |f(x)-L|<\epsilon.
 $$
 
-:::
+```
 
 The strict lower bound excludes the input $a$. Excluding the center of the input interval allows the limit to exist even when $f(a)$ is undefined or differs from $L$. The definition concerns all other domain inputs in the neighborhood, not merely a sequence of sampled values.
 
@@ -44,28 +44,30 @@ $$
 
 The first condition must imply the second. A smaller positive $\delta$ also works whenever a particular $\delta$ works. A graph helps identify a possible neighborhood, but a proof must establish the implication for every relevant input, including inputs not shown in the plot.
 
-:::::{tab-set}
-::::{tab-item} Figure
-:::{figure} ../_static/figures/limits-epsilon-delta.png
+`````{tab-set}
+````{tab-item} Figure
+```{figure} ../_static/figures/limits-epsilon-delta.png
 :alt: Linear function with horizontal output band and vertical input neighborhood.
 :width: 560px
 
 For the linear model, the open input neighborhood fits inside the output band when $3\delta\le\epsilon$. The open marker denotes exclusion from the limit test only; the linear function itself is defined at the center.
-:::
-::::
-::::{tab-item} Interactive demonstration
+```
+````
+````{tab-item} Interactive demonstration
 ```{raw} html
 <iframe data-auto-size class="interactive-frame" src="../_static/interactives/limits-epsilon-delta.html" title="Adjust epsilon and delta for a linear limit" loading="lazy"></iframe>
 <p><a href="../_static/interactives/limits-epsilon-delta.html">Open separately: Adjust epsilon and delta for a linear limit</a>.</p>
 ```
-::::
-:::::
+````
+`````
 
 #### Quantifier order
 
-:::{tip} Mathematical quantifiers
+```{admonition} Mathematical quantifiers
+:class: tip
+
 A quantifier specifies how broadly a statement applies. The universal quantifier means "for every"; the existential quantifier means "there exists." In a limit proof, the order matters: one choice of input tolerance must work for all inputs satisfying the stated condition. To negate a quantified statement, interchange universal and existential quantifiers without changing their order, and negate the condition being asserted.
-:::
+```
 
 The order of the choices matters:
 
@@ -75,7 +77,7 @@ The order of the choices matters:
 
 The choice of $\delta$ cannot depend on the particular input $x$ selected in the third step. Choosing one input that works, or checking a fixed tolerance only, does not establish the limit. The definition requires a suitable neighborhood for every positive output tolerance, however small.
 
-:::{admonition} Example 1 — A linear limit
+```{admonition} Example 1 — A linear limit
 :class: example
 
 Prove that
@@ -107,7 +109,7 @@ $$
 
 This proves the limit. For example, an output tolerance of $0.03$ permits an input tolerance of $0.01$. These numerical values illustrate the general proof; the proof does not depend on that particular tolerance.
 
-:::
+```
 
 (limits-formal-delta)=
 ### Selecting delta
@@ -145,7 +147,7 @@ $$
 
 Both entries are positive, so their minimum is positive. The minimum enforces both restrictions simultaneously; it is not necessary to optimize the preliminary radius.
 
-:::{admonition} Example 2 — A quadratic limit
+```{admonition} Example 2 — A quadratic limit
 :class: example
 
 Prove that
@@ -183,7 +185,7 @@ $$
 
 This proves the limit. For an output tolerance of $0.14$, the choice gives $\delta=0.02$. The proof applies equally to smaller or larger positive tolerances.
 
-:::
+```
 
 (limits-formal-proofs)=
 ### Formal proofs and failure of limits
@@ -194,7 +196,7 @@ For a constant function $f(x)=C$, the output error is identically zero. Any posi
 
 Rational functions require additional care: a denominator that approaches zero can amplify the input error. When the denominator is nonzero at the approach point, a sufficiently small preliminary neighborhood can keep its magnitude bounded away from zero. This permits an upper bound on the reciprocal factor.
 
-:::{admonition} Example 3 — A reciprocal limit
+```{admonition} Example 3 — A reciprocal limit
 :class: example
 
 Prove that
@@ -236,7 +238,7 @@ $$
 
 This proves the limit. The preliminary restriction is essential to this particular estimate: it supplies a uniform lower bound on the denominator (one positive bound valid for every input in the chosen interval).
 
-:::
+```
 
 #### Negating the definition
 
@@ -323,7 +325,7 @@ $$
 
 The domain must contain points arbitrarily close to $a$ on both sides for these two-sided definitions. For a one-sided infinite limit, replace the two-sided input condition by the corresponding one-sided input condition above. For instance, $1/x$ approaches positive infinity from the right of zero and negative infinity from the left: choosing $\delta=1/M$ gives the required strict inequalities on each side. Neither signed two-sided infinite limit exists for this function.
 
-:::{admonition} Example 4 — Inverse-square divergence
+```{admonition} Example 4 — Inverse-square divergence
 :class: example
 
 Prove that
@@ -351,7 +353,7 @@ $$
 
 This proves positive divergence on both sides. For example, a threshold of $M=100$ gives $\delta=0.1$. Every nonzero distance smaller than this radius gives an output greater than 100. The general proof, not this numerical illustration, establishes the limit.
 
-:::
+```
 
 #### Finite limits at infinity
 
@@ -408,12 +410,12 @@ For $f(x)=x^2$, choose $R=\sqrt M$. Either tail then satisfies $x^2>M$, establis
 
 In each case the output requirement is prescribed first, the input restriction is chosen second, and the implication must hold for every domain input satisfying that restriction. Smaller input neighborhoods and more distant tails are allowed; a finite set of numerical samples cannot establish these universal conditions.
 
-:::{figure} ../_static/figures/limits-divergence-threshold.png
+```{figure} ../_static/figures/limits-divergence-threshold.png
 :alt: Inverse-square function exceeding four at nonzero distances less than one half from the singularity.
 :width: 560px
 
 For $M=4$, every nonzero distance smaller than $0.5$ gives an output greater than four.
-:::
+```
 
 (limits-formal-physics)=
 ### Physical measurement tolerances
@@ -435,7 +437,7 @@ A tolerance is a prescribed allowable error, not necessarily the actual error. I
 
 #### Position and timing tolerances
 
-:::{admonition} Example 5 — Position tolerance for constant velocity
+```{admonition} Example 5 — Position tolerance for constant velocity
 :class: example
 
 A cart moves at a constant velocity of $2.50\,\mathrm{m/s}$. Its position is calculated from a measured time. Assuming the initial position and velocity are known exactly, determine a timing tolerance that guarantees a position error strictly smaller than $0.020\,\mathrm{m}$.
@@ -492,7 +494,7 @@ $$
 
 The timing error must be strictly smaller than $8.0\,\mathrm{ms}$. If the instrument specification is an inclusive bound, a smaller bound, such as $7.0\,\mathrm{ms}$, guarantees the strict position requirement. At exactly $8.0\,\mathrm{ms}$ the position error equals the tolerance.
 
-:::
+```
 
 The magnitude of the velocity determines the sensitivity to timing errors, regardless of the direction of motion. If $v=0$, the model position is constant and any positive timing tolerance within the model's domain satisfies the position requirement. The division by velocity is not applicable in that case.
 
@@ -536,7 +538,7 @@ Formal limit reasoning therefore provides a way to translate prescribed determin
 (limits-formal-practice)=
 ### Practice problems
 
-::::{admonition} Worked problems
+````{admonition} Worked problems
 :class: exercise practice
 
 **1. Linear proof:** Prove $\displaystyle\lim_{x\to1}(5-2x)=3$.
@@ -613,9 +615,9 @@ $$
 
 Every timing error strictly smaller than this threshold meets the position requirement. The sign of the velocity does not affect the magnitude bound.
 ```
-::::
+````
 
-::::{admonition} Independent practice problems
+````{admonition} Independent practice problems
 :class: exercise practice
 
 **1. Quantifiers:** Which tolerance is specified first in a finite limit proof?
@@ -652,4 +654,4 @@ Every timing error strictly smaller than this threshold meets the position requi
 9. $R=\sqrt M$.
 10. No; the maximum error equals $0.015\,\mathrm{m}$. The position standard deviation is $0.015\,\mathrm{m}$, not a maximum bound.
 ```
-::::
+````

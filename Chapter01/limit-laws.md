@@ -55,11 +55,13 @@ For odd roots, negative inputs are permitted. For even roots, the radicand (the 
 
 These rules express the fact that small deviations from finite limiting values remain small under the indicated operations. Division is different: a denominator approaching zero can amplify small deviations without bound. The nonzero denominator condition ensures that the denominator stays away from zero sufficiently close to the target. A sum or product may have a limit even when its individual terms do not.
 
-:::{tip} Hypotheses and conclusions
-A hypothesis is an assumption under which a theorem guarantees its conclusion. Sufficient conditions guarantee its conclusion; necessary conditions must hold whenever the conclusion holds. The hypotheses of a limit law are sufficient for that law to apply, but they need not be necessary for the resulting limit to exist. When a hypothesis fails, the corresponding law cannot establish the result or its nonexistence.
-:::
+```{admonition} Hypotheses and conclusions
+:class: tip
 
-:::{admonition} Example — Combining limit laws
+A hypothesis is an assumption under which a theorem guarantees its conclusion. Sufficient conditions guarantee its conclusion; necessary conditions must hold whenever the conclusion holds. The hypotheses of a limit law are sufficient for that law to apply, but they need not be necessary for the resulting limit to exist. When a hypothesis fails, the corresponding law cannot establish the result or its nonexistence.
+```
+
+```{admonition} Example — Combining limit laws
 :class: example
 
 Evaluate $\displaystyle\lim_{x\to2}(3x^2-4x+5)$.
@@ -74,7 +76,7 @@ $$
 $$
 
 Each operation combines finite limits, so no additional restriction is needed.
-:::
+```
 
 (limits-direct-substitution)=
 ### Direct substitution
@@ -88,7 +90,7 @@ $$
 
 This procedure is called **direct substitution**. It is justified by the structure of the expression, not merely by the existence of a function value. For instance, a piecewise function can have an assigned value that differs from its nearby behavior. If substitution produces a zero denominator, the quotient law does not apply and further analysis is needed. The general relationship between substitution and continuity is developed later in this chapter.
 
-:::{admonition} Example — A physical model
+```{admonition} Example — A physical model
 :class: example
 
 A particle has momentum $p(t)=m(v_0+bt)$, with constant mass, initial velocity and constant acceleration given by
@@ -116,7 +118,7 @@ p(T)=(2\,\mathrm{kg})(3\,\mathrm{m/s}+8\,\mathrm{m/s})
 $$
 
 Both terms inside the parentheses have dimensions of velocity. The limiting momentum agrees with the momentum at the specified time because this model has no abrupt change there.
-:::
+```
 
 (limits-indeterminate-factoring)=
 ### Indeterminate forms and factoring
@@ -141,7 +143,7 @@ If two functions agree at every input sufficiently close to $a$, except possibly
 
 For a rational expression whose numerator and denominator both vanish at $a$, the factor theorem guarantees that both polynomials contain the factor $(x-a)$. Cancel common factors only where they are nonzero, and then test the simplified expression again. More than one factor may need to be removed. If a denominator still approaches zero, further analysis is required.
 
-:::{admonition} Example — Removing a common factor
+```{admonition} Example — Removing a common factor
 :class: example
 
 Evaluate $\displaystyle\lim_{x\to3}\frac{x^2-9}{x-3}$.
@@ -159,7 +161,7 @@ $$
 $$
 
 The original function remains undefined at 3. Its graph has a hole at $(3,6)$; assigning the missing value 6 would produce a continuous extension, not change the domain of the original function. Such a hole is called a **removable discontinuity**. Continuity is examined more formally later in this chapter.
-:::
+```
 
 The same reasoning explains why a physical difference quotient can have a finite limit even when the time interval approaches zero. For a position model $s(t)=s_0+ut+\tfrac12 bt^2$, with constant acceleration $b$, the average velocity over a nonzero interval $h$ is
 
@@ -194,7 +196,7 @@ $$
 
 When one term is a square root, this identity can remove the radical from a difference. Multiplying the numerator and denominator by the conjugate preserves the quotient wherever the original expression is defined and the conjugate is nonzero. For real square roots, the radicands must also remain nonnegative.
 
-:::{admonition} Example — Rationalizing a radical difference
+```{admonition} Example — Rationalizing a radical difference
 :class: example
 
 Evaluate $\displaystyle\lim_{x\to4}\frac{\sqrt{x}-2}{x-4}$.
@@ -217,7 +219,7 @@ $$
 $$
 
 The original expression remains undefined at 4.
-:::
+```
 
 A physical example arises when a point moves transversely (perpendicular to the baseline) by a distance $h$ relative to a fixed baseline $R>0$. Its distance from the origin changes from $R$ to $\sqrt{R^2+h^2}$. The ratio of this distance change to the transverse displacement is
 
@@ -277,7 +279,7 @@ $$
 
 At a domain endpoint, evaluate the accessible one-sided limit and identify the missing side explicitly. Do not infer a two-sided limit in the sense used in Section 1.1. The value assigned at the boundary does not enter either one-sided calculation.
 
-:::{admonition} Example — Matching two branches
+```{admonition} Example — Matching two branches
 :class: example
 
 Determine the constant $k$ for which $f$ has a finite two-sided limit at $x=2$, where
@@ -305,7 +307,7 @@ $$
 $$
 
 For this value, the two-sided limit is 5. For any other value of $k$, the one-sided limits disagree. Although $f(2)=5$ for every $k$, this assigned value alone does not establish the limit.
-:::
+```
 
 #### Physical switching models
 
@@ -347,7 +349,7 @@ After rewriting an expression, check the hypotheses of the limit laws again. A s
 (limits-laws-practice)=
 ### Practice problems
 
-::::{admonition} Worked problems
+````{admonition} Worked problems
 :class: exercise practice
 
 **1. Repeated factors**
@@ -417,9 +419,9 @@ $$
 
 On the left, cancellation gives $x+1$ for $x<1$, so the left-hand limit is 2. On the right, direct substitution gives $k+3$. Equality requires $k=-1$, and the common limit is 2.
 ```
-::::
+````
 
-::::{admonition} Independent practice problems
+````{admonition} Independent practice problems
 :class: exercise practice
 
 **1. Polynomial:** Evaluate $\displaystyle\lim_{x\to-2}(2x^3+x^2-1)$.
@@ -456,4 +458,4 @@ On the left, cancellation gives $x+1$ for $x<1$, so the left-hand limit is 2. On
 9. Left 1; right 4; two-sided limit does not exist.
 10. $30\,\mathrm{m/s}$.
 ```
-::::
+````

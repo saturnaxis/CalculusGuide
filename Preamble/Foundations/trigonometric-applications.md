@@ -25,7 +25,7 @@ The inverse direction is defined only for $R>0$. Apply the {ref}`quadrant correc
 
 The signs of the two components determine the quadrant. A compass bearing, measured clockwise from north, is a different angle convention: with $x$ east and $y$ north, a bearing $\beta$ gives $R_x=R\sin\beta$, $R_y=R\cos\beta$. Identify the reference axis before applying a formula.
 
-:::{admonition} Example — Resolving a force
+```{admonition} Example — Resolving a force
 :class: example
 
 A force of magnitude $20\,\mathrm N$ points at $120^\circ$ from positive $x$.
@@ -38,7 +38,7 @@ F_y&=(20\,\mathrm N)\sin120^\circ=10\sqrt3\,\mathrm N.
 $$
 
 The negative horizontal component is consistent with quadrant II. Conversely, a vector with these components has magnitude $\sqrt{100+300}\,\mathrm N=20\,\mathrm N$. Using only $\tan^{-1}(F_y/F_x)$ would give $-60^\circ$, the opposite direction. Reconstructing the direction using the signs of both components gives $120^\circ$.
-:::
+```
 
 Full vector addition and products will be developed in the Foundations section on vectors and later in spatial geometry.
 
@@ -46,16 +46,16 @@ Full vector addition and products will be developed in the Foundations section o
 
 Drop a perpendicular from a vertex to the line containing the opposite side. This construction recovers right triangles even when the foot of the perpendicular (its intersection with the extended side) falls outside the original triangle.
 
-:::{figure} ../../_static/figures/outside-altitude.png
+```{figure} ../../_static/figures/outside-altitude.png
 :alt: Altitude h from the upper vertex lands beyond the right end of base c.
 :width: 450px
 
 The height $h=b\sin A$ gives area $ch/2$. Extending the baseline leaves the length $c$ unchanged.
-:::
+```
 
 For a triangle with sides $a,b,c$ opposite angles $A,B,C$, respectively, $A+B+C=\pi$.
 
-:::{admonition} Reference — Laws of cosines and sines
+```{admonition} Reference — Laws of cosines and sines
 :class: formula
 
 $$
@@ -75,7 +75,7 @@ The triangle area is
 $$
 \tfrac12bc\sin A=\tfrac12ca\sin B=\tfrac12ab\sin C.
 $$
-:::
+```
 
 The cosine law follows by placing adjacent sides along directions separated by $C$. Subtract the endpoints $(a,0)$ and $(b\cos C,b\sin C)$ and compute the squared distance:
 
@@ -88,7 +88,7 @@ $$
 
 The sine law follows by equating the three area formulas and dividing by $abc/2$. The cosine law handles two sides and their included angle, or three known sides. The sine law handles a known opposite side-angle pair, but two sides and a nonincluded angle can give zero, one, or two triangles: $\sin B$ alone may not distinguish $B$ from $\pi-B$.
 
-:::{admonition} Example — Baseline and range measurement
+```{admonition} Example — Baseline and range measurement
 :class: example
 
 Two straight paths from a survey station to two landmarks have lengths $40\,\mathrm m$ and $65\,\mathrm m$, separated by an included angle of $60^\circ$. Their separation is
@@ -100,7 +100,7 @@ c=\sqrt{a^2+b^2-2ab\cos C}
 $$
 
 If the two paths were perpendicular, the cross term would vanish and the formula would reduce to the Pythagorean theorem.
-:::
+```
 
 (trig-rotation)=
 ### Rotating a direction or the coordinate axes
@@ -124,15 +124,15 @@ $$
 
 The second transformation is the first with $\alpha$ replaced by $-\alpha$. The squared length is preserved by either, because the cross terms cancel and $\sin^2\alpha+\cos^2\alpha=1$.
 
-:::{figure} ../../_static/figures/trig-rotations.png
+```{figure} ../../_static/figures/trig-rotations.png
 :alt: Left diagram rotates a vector counterclockwise from a horizontal direction to a tilted one on fixed x y axes. Right diagram leaves the vector fixed while the coordinate axes rotate counterclockwise.
 :class: custom-wide-figure
 :name: active-passive-rotation
 
 An active rotation changes the vector in fixed axes; a passive rotation changes the axes around a fixed vector. The sign of the relative angular change is different.
-:::
+```
 
-:::{admonition} Example — Parallel and perpendicular components on an incline
+```{admonition} Example — Parallel and perpendicular components on an incline
 :class: example
 
 Let positive $x'$ lie uphill along a plane inclined by $\alpha$ above horizontal, and positive $y'$ point normally away from the plane. Gravity has original components $(0,-mg)$. Under the passive rotation above,
@@ -142,7 +142,7 @@ F_{x'}=-mg\sin\alpha,\qquad F_{y'}=-mg\cos\alpha.
 $$
 
 This is the origin of the familiar $mg\sin\alpha$ and $mg\cos\alpha$ magnitudes. The signs describe the chosen coordinate system.
-:::
+```
 
 ### Projectile range and double angles
 
@@ -167,7 +167,7 @@ $$
 
 Since $\sin2\theta\le1$, the maximum range in this ideal model occurs at $\theta=\pi/4$. Supplementary values of $2\theta$ explain why complementary launch angles $\theta$ and $\pi/2-\theta$ give the same range, but generally different flight times and peak heights.
 
-:::{admonition} Example — Equal ranges
+```{admonition} Example — Equal ranges
 :class: example
 
 A projectile is launched at $v_0=18\,\mathrm{m\,s^{-1}}$. The angles $30^\circ$ and $60^\circ$ yield the same value $\sin2\theta=\sqrt3/2$ and hence
@@ -177,19 +177,19 @@ R=\frac{v_0^2\sqrt3}{2g}.
 $$
 
 Using $g=9.81\,\mathrm{m\,s^{-2}}$, the range is about $29\,\mathrm m$. The corresponding flight times are about $1.83\,\mathrm s$ and $3.18\,\mathrm s$. Different launch and landing heights or drag invalidate this simple complementary-angle result.
-:::
+```
 
 (trig-phase)=
 ### Phase and combining sinusoids
 
 Two oscillations at the same frequency keep a fixed phase difference. Represent each by an arrow of length equal to its amplitude. As the arrows turn together, the projection of their sum gives the combined signal.
 
-:::{figure} ../../_static/figures/phase-sum.png
+```{figure} ../../_static/figures/phase-sum.png
 :alt: Two blue arrows separated by 120 degrees and their translated copies form a parallelogram with horizontal diagonal.
 :width: 390px
 
 For a $120^\circ$ separation the vertical parts cancel. The horizontal parts add to $2A\cos60^\circ=A$. The dashed line joins the tips of the original arrows.
-:::
+```
 
 For real constants $C,D$, consider
 
@@ -214,7 +214,7 @@ $$
 
 The two terms combine into a single sinusoid because they have the same frequency. When $C=D=0$, the result is identically zero and phase is arbitrary. If using $R\cos(\theta+\phi)$ instead, the phase is $\phi=-\delta$ modulo $2\pi$.
 
-:::{admonition} Example — Combining same-frequency motions
+```{admonition} Example — Combining same-frequency motions
 :class: example
 
 Let
@@ -231,7 +231,7 @@ q(t)=(5\,\mathrm{cm})\cos(\omega t-\delta),
 $$
 
 The amplitude is not $7\,\mathrm{cm}$, since the original components reach their peaks at different phases. Complex-number representations give another convenient way to perform this calculation later.
-:::
+```
 
 Two equal-amplitude waves at the same angular frequency and different phases give
 
@@ -273,7 +273,7 @@ $$
 
 Successive envelope maxima are separated by $T_{\mathrm{beat}}$, so the beat frequency is $|\Delta f|$, not $|\Delta f|/2$. The signed cosine multiplier repeats only after twice this interval. If the frequencies become equal there is no beat, just a sinusoid of amplitude $2A$. This envelope interpretation is particularly useful when the carrier is much faster than the modulation.
 
-::::{admonition} Interactive — Beat patterns
+````{admonition} Interactive — Beat patterns
 :class: interactive
 
 Adjust the two component frequencies. The resultant remains between the upper and lower magnitude envelopes. When the frequencies coincide, the envelopes are constant and the beating vanishes.
@@ -284,7 +284,7 @@ Adjust the two component frequencies. The resultant remains between the upper an
 ```
 
 For $f_1=4\,\mathrm{Hz}$ and $f_2=5\,\mathrm{Hz}$ the mean carrier frequency is $4.5\,\mathrm{Hz}$ and the envelope peaks repeat each second.
-::::
+````
 
 ### Mean-square sinusoidal quantities
 
@@ -309,7 +309,7 @@ $$
 
 For a sinusoid with constant offset $q_c$, the full-period mean square is $q_c^2+A^2/2$. These results do not necessarily apply to an arbitrary finite time window.
 
-:::{admonition} Example — Average electrical power
+```{admonition} Example — Average electrical power
 :class: example
 
 For a purely resistive load of resistance $R$, instantaneous power is $P(t)=V(t)^2/R$. If $V(t)=V_0\cos\omega t$ has peak voltage $V_0=10\,\mathrm V$ and $R=5\,\Omega$, then the whole-period average is
@@ -320,7 +320,7 @@ $$
 $$
 
 The voltage's signed average is zero, but its RMS value is $10/\sqrt2\,\mathrm V$, and its mean-square value is nonzero.
-:::
+```
 
 (trig-small-angle)=
 ### Small-angle approximations
@@ -350,17 +350,17 @@ These are approximations, not identities. The geometric argument for small posit
 
 Use the precision needed by the physical problem, rather than a universal cutoff angle. Near a zero of a quantity, consider absolute error instead of relative error.
 
-:::{admonition} Example — Small displacement in optics
+```{admonition} Example — Small displacement in optics
 :class: example
 
 A ray tilted through $5^\circ=\pi/36\,\mathrm{rad}$ travels to a screen at horizontal distance $L=2.0\,\mathrm m$. Its vertical displacement is $y=L\tan\theta$. Using the small-angle model, $y\approx L\theta\approx0.1745\,\mathrm m$. The exact formula gives $0.1750\,\mathrm m$, a difference of approximately $0.44\,\mathrm{mm}$ (relative error about $0.25\%$).
 
 Using $5$ instead of $\pi/36$ in $L\theta$ would be a unit-conversion error, not a small-angle approximation.
-:::
+```
 
 ### Practice problems
 
-::::{admonition} Worked problems
+````{admonition} Worked problems
 :class: exercise practice
 
 **1. Recovering a direction**
@@ -423,9 +423,9 @@ Find the whole-period mean square of $q(t)=3+4\cos\omega t$, with nonzero $\omeg
 Expand the square to get $9+24\cos\omega t+16\cos^2\omega t$. Over a period the middle term averages to zero and the last averages to eight. The mean square is $17$ in squared units of $q$.
 ```
 
-::::
+````
 
-::::{admonition} Independent practice problems
+````{admonition} Independent practice problems
 :class: exercise practice
 
 **1. Force components**
@@ -491,4 +491,4 @@ A ray reaching a screen at distance $3\,\mathrm m$ has a small angle of $2^\circ
 
 10. $0.105\,\mathrm m$.
 ```
-::::
+````

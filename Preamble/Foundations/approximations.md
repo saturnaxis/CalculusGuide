@@ -27,11 +27,11 @@ If $|\epsilon|\ll1$, terms proportional to $\epsilon^2$ are much smaller than te
 
 The reciprocal requires $\epsilon\ne-1$, and the real square root requires $\epsilon\ge-1$. These approximations are intended for values near zero, not near the boundaries of those domains.
 
-:::{admonition} Example — Small fractional change
+```{admonition} Example — Small fractional change
 :class: example
 
 A square's side increases by $2\%$. Its area factor is exactly $(1.02)^2=1.0404$. Neglecting the quadratic term gives $1.04$, or an approximate area increase of $4\%$ rather than the exact $4.04\%$.
-:::
+```
 
 ### Small-angle approximations
 
@@ -44,24 +44,24 @@ The half-angle identity gives $1-\cos\theta=2\sin^2(\theta/2)\approx\theta^2/2$.
 \cos\theta&\approx1-\frac{\theta^2}{2}.
 \end{align}
 
-:::{admonition} Note — Radians and accuracy
+```{admonition} Note — Radians and accuracy
 :class: note
 
 Convert degrees to radians before applying these formulas. There is no universal maximum angle for the approximation: the acceptable range depends on the required accuracy and on which function is approximated.
-:::
+```
 
-:::{admonition} Example — Transverse displacement
+```{admonition} Example — Transverse displacement
 :class: example
 
 A ray makes an angle of $0.05\,\mathrm{rad}$ with an axis. At an axial distance (measured along the axis) of $10\,\mathrm m$, its transverse displacement (perpendicular to the axis) is $10\tan(0.05)\,\mathrm m\approx0.5004\,\mathrm m$. The small-angle model gives $0.5000\,\mathrm m$, with relative error about $0.083\%$.
-:::
+```
 
-:::{figure} ../../_static/figures/small-angle-error.png
+```{figure} ../../_static/figures/small-angle-error.png
 :alt: Sine and its linear approximation with shaded difference increasing away from zero.
 :width: 440px
 
 The difference between $\sin\theta$ and $\theta$ grows away from zero.
-:::
+```
 
 ### Dominant terms and limiting regimes
 
@@ -75,7 +75,7 @@ Factoring the dominant scale exposes the small dimensionless parameter. Retain t
 
 ### Practice problems
 
-::::{admonition} Worked problems
+````{admonition} Worked problems
 :class: exercise practice
 
 **1. Reciprocal approximation**
@@ -98,9 +98,9 @@ Approximate $\sin 3^\circ$ using the small-angle formula.
 Convert the angle to radians: $3\pi/180=\pi/60$. Hence $\sin 3^\circ\approx0.05236$.
 ```
 
-::::
+````
 
-::::{admonition} Independent practice problems
+````{admonition} Independent practice problems
 :class: exercise practice
 
 **1. Relative error**
@@ -130,4 +130,4 @@ Approximate $\sqrt{x^2+4\,\mathrm{m^2}}$ at $x=-100\,\mathrm m$ using the domina
 
 4. $100\,\mathrm m$.
 ```
-::::
+````

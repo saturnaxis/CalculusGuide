@@ -4,7 +4,7 @@ Start each work cycle by reading VERSION, Design/CHANGELOG.md, DEVELOPMENT_MAP.m
 
 As of 0.0.05 the repository root is also the Jupyter Book root, containing VERSION, _config.yml, _toc.yml, home.md and public content folders. The old book/ wrapper is retired; see MIGRATION-0.0.05.md. All development documents live in Design/ and must not be in public navigation. Original upstream CSS stays separate. Reuse shared assets rather than copy/existing chapter repetition. Do not package source textbook PDFs.
 
-Current release: 0.1.10 (source packaged). Sections 1.1–1.7 and unnumbered chapter review complete in source. Next: verify hosted build and rendered acceptance against CHAPTER01-ACCEPTANCE-AUDIT.md; correct any findings in a further minor release before author-approved 0.2.00. No deployment performed.
+Current release: 0.1.10 (source packaged), with 0.1.10.05 titled-tip corrective patch. Sections 1.1–1.7 and unnumbered chapter review complete in source. Next: verify hosted build and rendered acceptance against CHAPTER01-ACCEPTANCE-AUDIT.md; correct any findings in a further minor release before author-approved 0.2.00. No deployment performed.
 
 All source ZIPs and changed-files ZIPs extract directly into the repository root (no CalculusGuide/ wrapper); see RELEASE_PROTOCOL.md and scripts/package_source.py. Resolve repository paths relative to the checkout root regardless of its directory name.
 
@@ -13,3 +13,5 @@ The roadmap is advisory; record any author decisions that change it. The user pr
 ## Instant-first subrelease workflow
 
 Default to Instant for this project. Divide each public release into approximately four or more focused internal subreleases, with a final verification and packaging pass. Internal identifiers (for example 0.1.01.01) do not change VERSION. Preserve and verify the working tree between passes. Ask the author for explicit permission before initiating any agentic handoff; describe the blocker and feasible alternatives first.
+
+- 0.1.10.06: Standardized instructional admonitions and associated nested directives on backtick fences; removed redundant Tip prefixes. Rendered acceptance pending; public VERSION unchanged.

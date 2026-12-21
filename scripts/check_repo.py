@@ -53,7 +53,7 @@ def main():
         laws = (book / "Chapter01/limit-laws.md").read_text(encoding="utf-8")
         assert laws.startswith("(limits-laws)=\n## Limit Laws and Analytical Methods\n")
         assert not re.search(r"^# ", laws, re.M)
-        assert laws.count(":::{admonition} Example") == 5
+        assert laws.count("```{admonition} Example") == 5
         assert laws.count("```{dropdown} Solution ") == 4
         assert laws.count("```{dropdown} Answers") == 1
         assert re.search(r"^\(limits-laws-practice\)=\n### ", laws, re.M)
@@ -72,17 +72,17 @@ def main():
         assert not re.search(r"^# ", trig, re.M)
         for label in ("trig-radians", "squeeze", "trig-sine", "trig-physics", "trig-practice"):
             assert re.search(r"^\(limits-" + label + r"\)=\n### ", trig, re.M)
-        assert trig.count(":::{admonition} Example") == 5
+        assert trig.count("```{admonition} Example") == 5
         assert trig.count("```{dropdown} Solution ") == 4
-        q, a = trig.split("::::{admonition} Independent practice problems", 1)[1].split("```{dropdown} Answers", 1)
+        q, a = trig.split("````{admonition} Independent practice problems", 1)[1].split("```{dropdown} Answers", 1)
         assert re.findall(r"^\*\*(\d+)\.", q, re.M) == [str(i) for i in range(1, 11)]
         assert re.findall(r"^(\d+)\. ", a, re.M) == [str(i) for i in range(1, 11)]
         for stem in ("squeeze", "small-angle-error"):
             assert (book / "_static/figures" / f"limits-{stem}.png").is_file()
             assert (book / "_extras/_static/interactives" / f"limits-{stem}.html").is_file()
-        assert infinite.count(":::{admonition} Example") == 5
+        assert infinite.count("```{admonition} Example") == 5
         assert infinite.count("```{dropdown} Solution ") == 4
-        q, a = infinite.split("::::{admonition} Independent practice problems", 1)[1].split("```{dropdown} Answers", 1)
+        q, a = infinite.split("````{admonition} Independent practice problems", 1)[1].split("```{dropdown} Answers", 1)
         assert re.findall(r"^\*\*(\d+)\.", q, re.M) == [str(i) for i in range(1, 11)]
         assert re.findall(r"^(\d+)\. ", a, re.M) == [str(i) for i in range(1, 11)]
         for stem in ("poles", "far-field", "end-behavior"):
@@ -94,9 +94,9 @@ def main():
         assert "```{include} continuity.md\n```" in chapter
         for label, heading in [("limits-continuity", "## Continuity"), ("limits-continuity-point", "### Continuity at a point and on intervals"), ("limits-discontinuities", "### Classification of discontinuities"), ("limits-continuity-laws", "### Continuity laws"), ("limits-continuity-theorems", "### Intermediate Value Theorem and Extreme Value Theorem"), ("limits-continuity-physics", "### Physical applications"), ("limits-continuity-practice", "### Practice problems")]:
             assert f"({label})=\n{heading}\n" in continuity
-        assert continuity.count(":::{admonition} Example") == 5
+        assert continuity.count("```{admonition} Example") == 5
         assert continuity.count("```{dropdown} Solution ") == 4
-        q, a = continuity.split("::::{admonition} Independent practice problems", 1)[1].split("```{dropdown} Answers", 1)
+        q, a = continuity.split("````{admonition} Independent practice problems", 1)[1].split("```{dropdown} Answers", 1)
         assert re.findall(r"^\*\*(\d+)\.", q, re.M) == [str(i) for i in range(1, 11)]
         assert re.findall(r"^(\d+)\. ", a, re.M) == [str(i) for i in range(1, 11)]
         for stem in ("discontinuities", "piecewise-continuity", "bisection"):
@@ -118,10 +118,10 @@ def main():
         assert "(limits-formal-proofs)=\n### Formal proofs and failure of limits\n" in formal
         assert "(limits-formal-variants)=\n### One-sided and infinite variants\n" in formal
         assert "(limits-formal-physics)=\n### Physical measurement tolerances\n" in formal
-        assert formal.count(":::{admonition} Example") == 5
+        assert formal.count("```{admonition} Example") == 5
         assert "(limits-formal-practice)=\n### Practice problems\n" in formal
         assert formal.count("```{dropdown} Solution ") == 4
-        q, a = formal.split("::::{admonition} Independent practice problems", 1)[1].split("```{dropdown} Answers", 1)
+        q, a = formal.split("````{admonition} Independent practice problems", 1)[1].split("```{dropdown} Answers", 1)
         assert re.findall(r"^\*\*(\d+)\.", q, re.M) == [str(i) for i in range(1, 11)]
         assert re.findall(r"^(\d+)\. ", a, re.M) == [str(i) for i in range(1, 11)]
         for stem in ("epsilon-delta", "divergence-threshold"):
@@ -136,7 +136,7 @@ def main():
             assert chapter.count("```{include} applications-of-limits.md\n```") == 1
             for label, heading in [("limits-applications", "## Applications of Limits"), ("limits-applications-rates", "### Instantaneous rates of change"), ("limits-applications-local", "### Local linear approximations"), ("limits-applications-regimes", "### Limiting regimes of physical models"), ("limits-applications-sums", "### Discrete sums and continuous systems")]:
                 assert f"({label})=\n{heading}\n" in app
-            assert app.count(":::{admonition} Example") == 5
+            assert app.count("```{admonition} Example") == 5
             assert "(limits-applications-validation)=\n### Physical consistency and model validation" in app
             assert "(limits-applications-practice)=\n### Practice problems" in app
             assert re.findall(r"^```\{dropdown\} Solution (\d+)$", app, re.M) == ["1", "2", "3", "4"]
@@ -145,16 +145,28 @@ def main():
             assert (book / "_extras/_static/interactives/limits-relativistic-regime.html").is_file()
             assert (book / "_static/figures/limits-mass-sums.png").is_file()
             assert (book / "_extras/_static/interactives/limits-mass-sums.html").is_file()
-            q, a = app.split("::::{admonition} Independent practice problems", 1)[1].split("```{dropdown} Answers", 1)
+            q, a = app.split("````{admonition} Independent practice problems", 1)[1].split("```{dropdown} Answers", 1)
             assert re.findall(r"^\*\*(\d+)\.", q, re.M) == [str(i) for i in range(1, 11)]
             assert re.findall(r"^(\d+)\. ", a, re.M) == [str(i) for i in range(1, 11)]
             assert app.count("```{dropdown} Answers") == 1
             extra_sources = (app,)
+        review_path = book / "Chapter01/review.md"
+        if review_path.is_file():
+            review = review_path.read_text(encoding="utf-8")
+            assert "Chapter01/review" not in seen
+            assert chapter.count("```{include} review.md\n```") == 1
+            assert "(limits-chapter-review)=" in review
+            assert not re.search(r"^#{1,6} ", review, re.M), "Review must not add numbered headings"
+            questions, answers = review.split("```{dropdown} Answers", 1)
+            expected = [str(i) for i in range(1, 15)]
+            assert re.findall(r"^\*\*(\d+)\.\*\*", questions, re.M) == expected
+            assert re.findall(r"^(\d+)\. ", answers, re.M) == expected
+            extra_sources += (review,)
         for source in (fragment, laws, trig, infinite, continuity, formal) + extra_sources:
             for inline in re.finditer(r"(?<!\$)\$(?!\$)([^\n$]+)\$(?!\$)", source):
                 for operator in re.finditer(r"\\lim\b", inline[1]):
                     assert re.search(r"\\displaystyle\s*$", inline[1][:operator.start()]), "Inline limit requires displaystyle"
-        independent = laws.split("::::{admonition} Independent practice problems", 1)[1]
+        independent = laws.split("````{admonition} Independent practice problems", 1)[1]
         questions, answers = independent.split("```{dropdown} Answers", 1)
         assert re.findall(r"^\*\*(\d+)\.", questions, re.M) == [str(i) for i in range(1, 11)]
         assert re.findall(r"^(\d+)\. ", answers, re.M) == [str(i) for i in range(1, 11)]

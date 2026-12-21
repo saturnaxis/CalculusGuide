@@ -54,14 +54,14 @@ In the cube identity, choose the upper signs together for a sum and the lower si
 
 For a monic quadratic (one whose leading coefficient is one) $x^2+bx+c$, seek two numbers with sum $b$ and product $c$. For instance, $x^2-5x+6=(x-2)(x-3)$.
 
-:::{figure} ../../_static/figures/algebra-factoring-area.png
+```{figure} ../../_static/figures/algebra-factoring-area.png
 :alt: A rectangle with sides x plus 2 and x plus 3 is divided into four areas x squared, 2x, 3x and 6.
 :width: 360px
 
 For positive $x$, the area model illustrates how distributing a product creates four terms. Factoring reverses this process; the algebraic identity also holds for other real values of $x$.
-:::
+```
 
-:::{admonition} Example — Cancel a common factor
+```{admonition} Example — Cancel a common factor
 :class: example
 
 Simplify $(x^2-9)/(x^2-x-6)$.
@@ -72,7 +72,7 @@ $$
 $$
 
 The original expression has no value at either excluded point, even though the simplified formula has a value at $x=3$.
-:::
+```
 
 ### Completing the square
 
@@ -86,14 +86,14 @@ ax^2+bx+c
 \end{aligned}
 $$
 
-:::{figure} ../../_static/figures/algebra-completing-square.png
+```{figure} ../../_static/figures/algebra-completing-square.png
 :alt: An x by x square and two strips of width 2 form an L shape; a dashed 2 by 2 corner completes the square.
 :width: 360px
 
 For positive $x$, adding the missing corner of area 4 completes the square in $x^2+4x$. Subtracting that same area preserves the original expression: $x^2+4x=(x+2)^2-4$.
-:::
+```
 
-:::{admonition} Example — A potential energy minimum
+```{admonition} Example — A potential energy minimum
 :class: example
 
 An idealized one-dimensional potential is $U(x)=kx^2/2-Fx+U_0$, with $k>0$ constant and $F$ a constant force parameter. Complete the square:
@@ -103,13 +103,13 @@ U(x)=\frac{k}{2}\left(x-\frac Fk\right)^2+U_0-\frac{F^2}{2k}.
 $$
 
 The squared term is nonnegative, so the minimum occurs at $x=F/k$ and has value $U_0-F^2/(2k)$. For $k=20\,\mathrm{N\,m^{-1}}$ and $F=4\,\mathrm N$, the location is $0.20\,\mathrm m$. This conclusion requires no calculus.
-:::
+```
 
 ### Conjugates and rationalization
 
 Because $(u-v)(u+v)=u^2-v^2$, multiplying by a conjugate can remove a radical from a numerator or denominator. This is particularly useful for expressions involving the difference between nearly equal square roots.
 
-:::{admonition} Example — A finite difference
+```{admonition} Example — A finite difference
 :class: example
 
 For $x\ge0$, $x+h\ge0$, and $h\ne0$,
@@ -123,7 +123,7 @@ $$
 $$
 
 The denominator on the right is positive because both radicals cannot vanish unless $h=0$. The rearrangement is an exact algebraic identity on the stated domain, not yet a calculation of a limit.
-:::
+```
 
 ### Finite binomial expansions
 
@@ -138,7 +138,7 @@ for positive integers $n$, with $0!=1$. Here $n!=1\cdot2\cdots n$ and the end te
 
 ### Practice problems
 
-::::{admonition} Worked problems
+````{admonition} Worked problems
 :class: exercise practice
 
 **1. Factoring**
@@ -180,9 +180,9 @@ Expand $(x+h)^3-x^3$ and divide by $h\ne0$.
 Expand the cube to obtain $x^3+3x^2h+3xh^2+h^3$. Subtract $x^3$, then factor out and cancel $h$ (which is nonzero). The result is $3x^2+3xh+h^2$.
 ```
 
-::::
+````
 
-::::{admonition} Independent practice problems
+````{admonition} Independent practice problems
 :class: exercise practice
 
 **1. Exponent laws**
@@ -230,4 +230,4 @@ Expand $(1+z)^4$.
 
 7. $1+4z+6z^2+4z^3+z^4$.
 ```
-::::
+````

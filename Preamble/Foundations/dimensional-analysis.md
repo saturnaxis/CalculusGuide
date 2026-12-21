@@ -21,7 +21,7 @@ Dimensions describe the type of quantity, whereas units specify a measurement sc
 
 Terms that are added or equated must have the same dimensions. Products and quotients combine dimensions algebraically. For example, in $x=x_0+v_0t+at^2/2$, every term has dimensions of length.
 
-:::{admonition} Example — Checking a proposed equation
+```{admonition} Example — Checking a proposed equation
 :class: example
 
 The expression $v^2=v_0^2+2at$ is dimensionally inconsistent. Compare the dimensions:
@@ -41,7 +41,7 @@ v^2=v_0^2+2a\Delta x.
 $$
 
 Dimensional consistency alone does not prove the equation; this kinematic result, which describes motion without specifying its causes, requires constant acceleration.
-:::
+```
 
 ### Dimensionless quantities
 
@@ -79,7 +79,7 @@ $$
 
 ### Practice problems
 
-::::{admonition} Worked problems
+````{admonition} Worked problems
 :class: exercise practice
 
 **1. Spring constant**
@@ -102,9 +102,9 @@ Find the dimensions of $G$ in $F=Gm_1m_2/r^2$.
 Rearrange to $G=Fr^2/(m_1m_2)$. Combining dimensions gives $M^{-1}L^3T^{-2}$.
 ```
 
-::::
+````
 
-::::{admonition} Independent practice problems
+````{admonition} Independent practice problems
 :class: exercise practice
 
 **1. Momentum**
@@ -134,4 +134,4 @@ Assume kinetic energy scales as $E=Cm^av^b$ with dimensionless $C$. Determine $a
 
 4. $a=1$, $b=2$.
 ```
-::::
+````

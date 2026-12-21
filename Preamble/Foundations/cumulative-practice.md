@@ -7,7 +7,7 @@ Choose the mathematical representation before substituting numbers. For multi-st
 
 ### Practice problems
 
-::::{admonition} Worked problems
+````{admonition} Worked problems
 :class: exercise practice
 
 **1. Projection and work**
@@ -44,9 +44,9 @@ W=0.4\sum_{k=1}^5 k\,\mathrm J=0.4(15)\,\mathrm J=6\,\mathrm J.
 $$
 ```
 
-::::
+````
 
-::::{admonition} Independent practice problems
+````{admonition} Independent practice problems
 :class: exercise practice
 
 **1. Displacement and direction**
@@ -82,5 +82,5 @@ A height model is $h(t)=12\,\mathrm m-(3\,\mathrm{m/s^2})t^2$. Find impact time 
 
 5. $2\,\mathrm s$; $-6\,\mathrm{m/s}$.
 ```
-::::
+````
 

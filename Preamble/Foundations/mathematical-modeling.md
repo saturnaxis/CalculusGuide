@@ -15,7 +15,7 @@ A model's mathematical domain need not coincide with its physical domain. A fall
 
 Direct proportionality means $y=kx$; inverse proportionality means $y=k/x$ for nonzero $x$. More generally, a power law $y=kx^n$ describes scaling: multiplying positive $x$ by a factor $a>0$ multiplies $y$ by $a^n$.
 
-:::{admonition} Example — Inverse-square illumination
+```{admonition} Example — Inverse-square illumination
 :class: example
 
 For an isotropic point source (one that emits equally in all directions) of power $P$, the power is spread over a sphere of area $4\pi r^2$. Neglecting absorption, the irradiance (power received per unit area on a surface perpendicular to the rays) is
@@ -25,7 +25,7 @@ I(r)=\frac{P}{4\pi r^2},\qquad r>0.
 $$
 
 Doubling the distance reduces irradiance by a factor of four. The point-source approximation is not suitable inside an extended source.
-:::
+```
 
 ### Parameters from measurements
 
@@ -37,7 +37,7 @@ $$
 
 This does not establish that the underlying relationship is linear. Additional measurements can test the assumption. A residual is the measured value minus the predicted value at the same input.
 
-:::{admonition} Example — Spring calibration
+```{admonition} Example — Spring calibration
 :class: example
 
 A spring stretches by $0.02\,\mathrm m$ under a force of $4\,\mathrm N$ and by $0.05\,\mathrm m$ under $10\,\mathrm N$. Assuming $F=kx+b$, the slope is
@@ -47,14 +47,14 @@ k=(10-4)/(0.05-0.02)=200\,\mathrm{N/m},
 $$
 
 and the intercept is zero. A measurement at $0.03\,\mathrm m$ can test the predicted force of $6\,\mathrm N$.
-:::
+```
 
-:::{figure} ../../_static/figures/model-residual.png
+```{figure} ../../_static/figures/model-residual.png
 :alt: Linear spring model with two calibration points and an illustrative third point above the line.
 :width: 440px
 
 An illustrative third measurement of $6.5\,\mathrm N$ at $0.03\,\mathrm m$ has residual $+0.5\,\mathrm N$.
-:::
+```
 
 ### Testing a model
 
@@ -62,7 +62,7 @@ Check units, signs, special cases and the range of validity. Interpolation estim
 
 ### Practice problems
 
-::::{admonition} Worked problems
+````{admonition} Worked problems
 :class: exercise practice
 
 **1. Linear calibration**
@@ -85,9 +85,9 @@ A height model is $h(t)=20\,\mathrm m-(5\,\mathrm{m/s^2})t^2$. Determine its phy
 Set the height to zero to find impact: $t^2=4\,\mathrm{s^2}$. The positive root is $2\,\mathrm s$, so the physical interval is $0\le t\le2\,\mathrm s$.
 ```
 
-::::
+````
 
-::::{admonition} Independent practice problems
+````{admonition} Independent practice problems
 :class: exercise practice
 
 **1. Constant velocity**
@@ -117,4 +117,4 @@ For a sphere of fixed density, mass is proportional to radius cubed. How does ma
 
 4. $3.375$ times the original mass.
 ```
-::::
+````

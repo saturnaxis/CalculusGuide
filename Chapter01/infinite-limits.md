@@ -44,7 +44,7 @@ $$
 
 Indeed, choosing $\delta=M^{-1/n}$ ensures $1/|x-a|^n>M$ whenever $0<|x-a|<\delta$. Multiplying by a negative constant reverses the divergence signs. A two-sided signed infinite limit requires both one-sided limits to have the same sign. Opposite signs imply that neither a finite nor a signed infinite two-sided limit exists.
 
-:::{admonition} Example — Comparing approach directions
+```{admonition} Example — Comparing approach directions
 :class: example
 
 Evaluate the one-sided and two-sided limits of $f(x)=-2/(x-3)^2$ and $g(x)=-2/(x-3)$ at $x=3$.
@@ -65,25 +65,25 @@ $$
 
 The two-sided limit of $g$ does not exist, even as a signed infinite limit.
 
-:::
+```
 
 
-:::::{tab-set}
-::::{tab-item} Figure
-:::{figure} ../_static/figures/limits-poles.png
+`````{tab-set}
+````{tab-item} Figure
+```{figure} ../_static/figures/limits-poles.png
 :alt: The reciprocal 1/x diverges with opposite signs on the two sides of zero; 1/x² diverges positively on both sides.
 :width: 560px
 
 Odd and even reciprocal powers have different signed divergence. Finite samples illustrate, but do not prove, the limits.
-:::
-::::
-::::{tab-item} Interactive demonstration
+```
+````
+````{tab-item} Interactive demonstration
 ```{raw} html
 <iframe data-auto-size class="interactive-frame" src="../_static/interactives/limits-poles.html" title="Explore signed reciprocal divergence" loading="lazy"></iframe>
 <p><a href="../_static/interactives/limits-poles.html">Open separately: Explore signed reciprocal divergence</a>.</p>
 ```
-::::
-:::::
+````
+`````
 
 (limits-vertical-asymptotes)=
 ### Vertical asymptotes
@@ -129,7 +129,7 @@ These rules apply locally after cancellation, not to arbitrary expressions with 
 
 If cancellation removes the denominator zero entirely and the reduced expression has a finite limit, the original rational function has a removable discontinuity (a hole). Assigning the limiting value at that input produces a continuous extension. If two finite one-sided limits disagree, the discontinuity is a jump rather than a vertical asymptote. For example, the function $|x|/x$ has left limit $-1$ and right limit $1$ at zero; neither side diverges.
 
-:::{admonition} Example — Distinguishing a hole from a pole
+```{admonition} Example — Distinguishing a hole from a pole
 :class: example
 
 Identify the behavior of
@@ -154,7 +154,7 @@ $$
 
 The line $x=2$ is a vertical asymptote. Cancellation has not changed the original domain.
 
-:::
+```
 
 (limits-end-behavior)=
 ### Limits at infinity
@@ -234,7 +234,7 @@ Replacing $x$ by $-x$ proves the other two statements. No differentiation is req
 
 Boundedness alone does not guarantee convergence. For example, sine takes the values $1$ and $-1$ at arbitrarily large positive and negative inputs, so neither end approaches a single value. A finite plotting window can suggest end behavior but cannot establish it.
 
-:::{admonition} Example — Different horizontal asymptotes
+```{admonition} Example — Different horizontal asymptotes
 :class: example
 
 Determine the end behavior of
@@ -260,14 +260,14 @@ $$
 
 The horizontal asymptotes are $y=1$ on the right and $y=-1$ on the left. This example illustrates why retaining the absolute value is essential when analyzing radicals at negative infinity.
 
-:::
+```
 
-:::{figure} ../_static/figures/limits-end-behavior.png
+```{figure} ../_static/figures/limits-end-behavior.png
 :alt: Four plots of reciprocal decay, cubic divergence, exponential decay and sine oscillation.
 :width: 560px
 
 Contrasting end behavior. The finite plotting window illustrates the analytical results.
-:::
+```
 
 (limits-infinity-methods)=
 ### Analytical methods
@@ -323,7 +323,7 @@ $$
 
 where $R$ is zero or has degree less than that of $Q$. The remainder quotient tends to zero at both ends by the rational degree rule. Thus $S$ describes the asymptotic behavior even if the function itself diverges. For example, $(x^4+1)/(x^2+1)=x^2-1+2/(x^2+1)$ has the quadratic asymptote $y=x^2-1$. If the remainder is zero, the function coincides with the polynomial throughout its original domain; no excluded inputs are restored by division.
 
-:::{admonition} Example — Finding a slant asymptote
+```{admonition} Example — Finding a slant asymptote
 :class: example
 
 Determine the end behavior and asymptote of
@@ -352,7 +352,7 @@ $$
 
 There is no horizontal asymptote. The original exclusion $x=1$ remains in effect.
 
-:::
+```
 
 #### Selecting an analytical method
 
@@ -443,7 +443,7 @@ $$
 
 This criterion uses algebra alone and avoids assuming that a particular distance is universally far enough.
 
-:::{admonition} Example — Testing a far-field approximation
+```{admonition} Example — Testing a far-field approximation
 :class: example
 
 Two point masses are separated by $4.00\,\mathrm{m}$. A test mass lies on their perpendicular bisector, $20.0\,\mathrm{m}$ from the midpoint. Is replacing the pair by a single mass at the midpoint accurate within $1\%$ for the net gravitational force magnitude?
@@ -468,30 +468,30 @@ $$
 
 The masses and gravitational constant cancel from the error ratio; the required distance depends on the geometry and tolerance. This conclusion applies to the specified symmetric configuration, not to every extended mass distribution.
 
-:::
+```
 
-:::::{tab-set}
-::::{tab-item} Figure
-:::{figure} ../_static/figures/limits-far-field.png
+`````{tab-set}
+````{tab-item} Figure
+```{figure} ../_static/figures/limits-far-field.png
 :alt: Relative force error versus normalized distance from a symmetric pair.
 :width: 560px
 
 The exact relative error decreases as the distance increases; the dashed line marks a 1% tolerance.
-:::
-::::
-::::{tab-item} Interactive demonstration
+```
+````
+````{tab-item} Interactive demonstration
 ```{raw} html
 <iframe data-auto-size class="interactive-frame" src="../_static/interactives/limits-far-field.html" title="Relative force error versus normalized distance from a symmetric pair." loading="lazy"></iframe>
 <p><a href="../_static/interactives/limits-far-field.html">Open separately: Relative force error versus normalized distance from a symmetric pair</a>.</p>
 ```
-::::
-:::::
+````
+`````
 
 
 (limits-infinity-practice)=
 ### Practice problems
 
-::::{admonition} Worked problems
+````{admonition} Worked problems
 :class: exercise practice
 
 **1. Signed divergence:** Find both one-sided limits of $-3/(x+2)^3$ at $x=-2$.
@@ -525,9 +525,9 @@ For negative $x$, rationalization gives $4/(\sqrt{x^2+4}-x)$. The denominator is
 
 The fractional shortfall is $e^{-t/\tau}$. Requiring it to be at most $\varepsilon$ gives $t_{\min}=\tau\ln(1/\varepsilon)$. Substitution gives $t_{\min}=2.00\ln(50)\,\mathrm{s}\approx7.82\,\mathrm{s}$. The speed at the threshold is $0.98v_T\approx11.8\,\mathrm{m/s}$.
 ```
-::::
+````
 
-::::{admonition} Independent practice problems
+````{admonition} Independent practice problems
 :class: exercise practice
 
 **1. Even pole:** Find both one-sided limits of $-5/(x-1)^4$ at $x=1$.
@@ -564,4 +564,4 @@ The fractional shortfall is $e^{-t/\tau}$. Requiring it to be at most $\varepsil
 9. $8.99\,\mathrm{s}$.
 10. Approximately $0.667\%$; meets the tolerance.
 ```
-::::
+````

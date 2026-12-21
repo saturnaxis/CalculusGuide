@@ -17,11 +17,11 @@ The following table provides a reference for notation used throughout the guide.
 | $\int_a^b f(x)\,dx$ | Definite integral from $a$ to $b$; signed accumulation of $f$ over the interval |
 | $\nabla f$ | Gradient of scalar function $f$; vector formed from its partial derivatives with respect to the Cartesian coordinates |
 
-:::{admonition} Tip — Delta and epsilon
+```{admonition} Delta and epsilon
 :class: tip
 
 Uppercase $\Delta$ denotes a finite change, such as $\Delta x$. Lowercase $\delta$ and $\epsilon$ have a different role in the {ref}`formal definition of a limit <limits-formal-definition>`: they specify tolerances for the input and output. Their meaning depends on the mathematical context.
-:::
+```
 
 Use radians when differentiating trigonometric functions. In physics examples, variables carry units; dimensionless arguments are required for exponentials, logarithms, and trigonometric functions. A derivative has the units of its dependent variable divided by the units of the independent variable.
 

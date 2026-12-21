@@ -60,12 +60,12 @@ Taking a square root gives a magnitude: for example, $\sqrt{1-\cos^2\theta}=|\si
 
 Parity describes whether a function is even or odd under reversal of its input. Reversing the angle reflects the point across the horizontal axis. The horizontal coordinate stays fixed and the vertical coordinate changes sign.
 
-:::{figure} ../../_static/figures/angle-reflection.png
+```{figure} ../../_static/figures/angle-reflection.png
 :alt: Two points on the same vertical line above and below the horizontal axis.
 :width: 390px
 
 The two radii have equal horizontal projections. Their vertical projections cancel.
-:::
+```
 
 $$
 \begin{aligned}
@@ -115,12 +115,12 @@ For tangent and cotangent, the half-turn is already a period.
 
 In a right triangle the side opposite one acute angle is adjacent to the other. Changing which acute angle you use interchanges the two legs in the ratios.
 
-:::{figure} ../../_static/figures/complements.png
+```{figure} ../../_static/figures/complements.png
 :alt: Triangle with acute angles theta and phi, legs a and b and hypotenuse c.
 :width: 390px
 
 With $\phi=\pi/2-\theta$, the ratio $b/c$ gives both $\sin\theta$ and $\cos\phi$.
-:::
+```
 
 $$
 \begin{aligned}
@@ -162,7 +162,7 @@ Choose the upper signs throughout for addition and the lower signs throughout fo
 
 The sine and cosine identities work for every real $A,B$. In the tangent/cotangent forms all functions used must be defined and the resulting denominator must be nonzero. If a tangent or cotangent on the right is undefined, use the sine and cosine identities first and form their ratio if possible. Reciprocal formulas for secant and cosecant follow by taking the reciprocal of the respective sum/difference cosine or sine where it is nonzero.
 
-:::{admonition} Example — Exact value from a sum
+```{admonition} Example — Exact value from a sum
 :class: example
 
 Since $75^\circ=45^\circ+30^\circ$,
@@ -175,7 +175,7 @@ $$
 $$
 
 Similarly, $\cos75^\circ=(\sqrt6-\sqrt2)/4$. No decimal approximations are required.
-:::
+```
 
 (trig-id-double)=
 ### Double-angle identities
@@ -254,7 +254,7 @@ $$
 
 The first quotient is valid wherever the half-angle tangent is defined; the second excludes some additional angles, such as $\theta=0$. Use each form only on its own domain.
 
-:::{admonition} Example — Selecting the half-angle sign
+```{admonition} Example — Selecting the half-angle sign
 :class: example
 
 Let $\theta=4\pi/3$, so $\theta/2=2\pi/3$ lies in quadrant II. Since $\cos\theta=-1/2$,
@@ -264,7 +264,7 @@ $$
 $$
 
 The positive square root would give the wrong sign.
-:::
+```
 
 (trig-id-products)=
 ### Product-to-sum identities
@@ -411,7 +411,7 @@ $$
 
 In an algebraic problem, the appropriate family depends on the desired form. If the expression contains both $\tan$ and $\sec$, the Pythagorean identity may eliminate one. Even powers often benefit from power reduction. A product of waves of different frequencies generally benefits from product-to-sum, while adding nearby frequencies calls for sum-to-product. Use the angle-addition forms to resolve a shifted angle.
 
-:::{admonition} Example — Simplify without enlarging the domain
+```{admonition} Example — Simplify without enlarging the domain
 :class: example
 
 Simplify $\dfrac{1-\cos^2\theta}{\sin\theta}$. Pythagorean reduction gives
@@ -422,9 +422,9 @@ $$
 $$
 
 Although sine exists at $n\pi$, the original quotient does not.
-:::
+```
 
-:::{admonition} Example — Rearranging an expression for energy
+```{admonition} Example — Rearranging an expression for energy
 :class: example
 
 The expression $E=C\cos^2\theta+D\sin^2\theta$ can be written as
@@ -434,12 +434,12 @@ E=\frac{C+D}{2}+\frac{C-D}{2}\cos2\theta.
 $$
 
 If $C=D$, the oscillating term disappears and $E=C$ for all angles. This reveals the same constant-sum structure as the kinetic and potential energies of an ideal harmonic oscillator.
-:::
+```
 
 (trig-id-practice)=
 ### Practice problems
 
-::::{admonition} Worked problems
+````{admonition} Worked problems
 :class: exercise practice
 
 **1. Simplifying a quotient**
@@ -512,9 +512,9 @@ $$
 proving the result.
 ```
 
-::::
+````
 
-::::{admonition} Independent practice problems
+````{admonition} Independent practice problems
 :class: exercise practice
 
 **1. Keeping the original domain**
@@ -598,4 +598,4 @@ Rewrite $K_0\sin^2\theta+U_0\cos^2\theta$ so its constant and oscillating parts 
 
 13. $(K_0+U_0)/2+[(U_0-K_0)/2]\cos(2\theta)$; $K_0=U_0$.
 ```
-::::
+````

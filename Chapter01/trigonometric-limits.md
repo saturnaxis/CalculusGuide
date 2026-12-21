@@ -49,7 +49,7 @@ $$
 
 The reciprocal functions similarly permit substitution only where their respective denominators are nonzero. A vanishing denominator requires a separate analysis. In particular, substitution alone cannot evaluate $\displaystyle\lim_{\theta\to0}\sin\theta/\theta$, because it produces the indeterminate form $0/0$.
 
-:::{admonition} Example — Combining trigonometric limits
+```{admonition} Example — Combining trigonometric limits
 :class: example
 
 Evaluate $\displaystyle\lim_{\theta\to\pi/6}\frac{2\sin\theta}{1+\cos\theta}$.
@@ -64,7 +64,7 @@ $$
 \end{aligned}
 $$
 
-:::
+```
 
 (limits-squeeze)=
 ### The Squeeze Theorem
@@ -103,7 +103,7 @@ $$
 
 Both bounds approach zero, so the product approaches zero. The absolute value avoids reversing inequalities when the amplitude factor changes sign. In physics, a signal with a shrinking envelope (the bounds on the oscillation amplitude) can approach zero even if its phase continues to oscillate.
 
-:::{admonition} Example — A bounded oscillation
+```{admonition} Example — A bounded oscillation
 :class: example
 
 Evaluate $\displaystyle\lim_{x\to0}x\sin(1/x)$.
@@ -122,24 +122,24 @@ $$
 
 The sine factor itself has no limit at zero, so the product law cannot be used directly. The shrinking bounds, rather than convergence of the oscillatory factor, establish the result.
 
-:::
+```
 
-:::::{tab-set}
-::::{tab-item} Figure
-:::{figure} ../_static/figures/limits-squeeze.png
+`````{tab-set}
+````{tab-item} Figure
+```{figure} ../_static/figures/limits-squeeze.png
 :alt: Oscillating function between positive and negative absolute value bounds.
 :width: 560px
 
 The oscillation remains between shrinking bounds. Sampling illustrates, but does not prove, the limit.
-:::
-::::
-::::{tab-item} Interactive demonstration
+```
+````
+````{tab-item} Interactive demonstration
 ```{raw} html
 <iframe data-auto-size class="interactive-frame" src="../_static/interactives/limits-squeeze.html" title="Oscillating function between positive and negative absolute value bounds." loading="lazy"></iframe>
 <p><a href="../_static/interactives/limits-squeeze.html">Open separately: Oscillating function between positive and negative absolute value bounds</a>.</p>
 ```
-::::
-:::::
+````
+`````
 
 (limits-trig-sine)=
 ### The fundamental sine limit
@@ -148,12 +148,12 @@ The oscillation remains between shrinking bounds. Sampling illustrates, but does
 
 Consider a unit circle centered at $O$, with $A=(1,0)$ and $B=(\cos\theta,\sin\theta)$, where $0<\theta<\pi/2$. Extend the ray $OB$ until it meets the tangent line at $A$ at $C=(1,\tan\theta)$. The triangle $OAB$ lies inside the circular sector $OAB$, which in turn lies inside triangle $OAC$. The containments are strict for the stated range of angles.
 
-:::{figure} ../_static/figures/limits-sine-geometry.png
+```{figure} ../_static/figures/limits-sine-geometry.png
 :alt: Unit circle with inner triangle OAB, circular sector OAB and outer tangent triangle OAC; A is at (1,0), B is on the circle and C is on the tangent at A.
 :width: 560px
 
 The inner triangle, sector and outer triangle have increasing areas. The tangent at $A$ is perpendicular to the radius $OA$.
-:::
+```
 
 Using $OA=1$ as the base of both triangles, their heights are $\sin\theta$ and $\tan\theta$. The sector area is the fraction $\theta/(2\pi)$ of the unit disk area $\pi$. This is precisely where radian measure is required. Comparing the areas gives
 
@@ -199,7 +199,7 @@ $$
 
 The quotient is undefined at zero; the limit describes nearby values, not the value at zero. If $d$ is instead the numerical angle in degrees, its radian value is $\pi d/180$. Consequently $\displaystyle\lim_{d\to0}\sin(\pi d/180)/d=\pi/180$, not 1.
 
-:::{admonition} Example — Scaling the sine argument
+```{admonition} Example — Scaling the sine argument
 :class: example
 
 Evaluate $\displaystyle\lim_{x\to0}\frac{\sin(3x)}{2x}$, with the sine argument in radians.
@@ -216,7 +216,7 @@ $$
 
 The substitution $u=3x$ approaches zero from both sides, so the fundamental sine limit applies. The factor $3/2$ must remain outside the ratio.
 
-:::
+```
 
 (limits-trig-derived)=
 ### Derived trigonometric limits
@@ -268,7 +268,7 @@ $$
 
 These results follow by extracting $a$ or $a^2$ from the corresponding fundamental ratio. When $a=0$, the original numerators are identically zero, so the same results hold directly without dividing by $a$.
 
-:::{admonition} Example — Combining scaled trigonometric ratios
+```{admonition} Example — Combining scaled trigonometric ratios
 :class: example
 
 Evaluate $\displaystyle\lim_{x\to0}\frac{1-\cos(4x)}{x\tan(2x)}$.
@@ -286,7 +286,7 @@ $$
 
 The denominator of the rewritten quotient approaches 2, so the quotient law applies. For $0<|x|<\pi/4$, the original tangent is defined and nonzero. This example combines two different families of limits without assuming that a quotient of two vanishing functions has a particular value.
 
-:::
+```
 
 #### Selecting an analytical method
 
@@ -371,22 +371,22 @@ For comparison, the following values are relative errors in percent, computed fr
 
 A suitable angular range depends on the required accuracy and the quantity being modeled, not on a universal cutoff.
 
-:::::{tab-set}
-::::{tab-item} Figure
-:::{figure} ../_static/figures/limits-small-angle-error.png
+`````{tab-set}
+````{tab-item} Figure
+```{figure} ../_static/figures/limits-small-angle-error.png
 :alt: Logarithmic error plot for sine, tangent and two cosine approximations.
 :width: 560px
 
 Relative errors for four approximations; the horizontal line marks an illustrative 1% tolerance.
-:::
-::::
-::::{tab-item} Interactive demonstration
+```
+````
+````{tab-item} Interactive demonstration
 ```{raw} html
 <iframe data-auto-size class="interactive-frame" src="../_static/interactives/limits-small-angle-error.html" title="Logarithmic error plot for sine, tangent and two cosine approximations." loading="lazy"></iframe>
 <p><a href="../_static/interactives/limits-small-angle-error.html">Open separately: Logarithmic error plot for sine, tangent and two cosine approximations</a>.</p>
 ```
-::::
-:::::
+````
+`````
 
 #### Physical models
 
@@ -394,7 +394,7 @@ For a simple pendulum of length $\ell$, the tangential component of gravitationa
 
 For a ray at angle $\theta$ to the horizontal, the vertical displacement at a screen a horizontal distance $L$ away is $y=L\tan\theta\approx L\theta$. This model is useful in paraxial optics, provided the required accuracy is satisfied.
 
-:::{admonition} Example — Accuracy of a pendulum model
+```{admonition} Example — Accuracy of a pendulum model
 :class: example
 
 A pendulum of length $\ell=1.50\,\mathrm{m}$ is displaced by $\theta=10.0^\circ$. Estimate its vertical rise using the quadratic cosine approximation, and compare with the exact geometric value. Is the relative error below $1\%$?
@@ -420,12 +420,12 @@ $$
 
 The absolute error is approximately $5.79\times10^{-5}\,\mathrm{m}$ and the relative error is $0.254\%$. The approximation overestimates the rise but meets the stated tolerance. The extra digits in the comparison are retained to resolve the approximation error; the estimated physical rise is $2.28\,\mathrm{cm}$ to three significant figures. This comparison measures model error, not measurement uncertainty.
 
-:::
+```
 
 (limits-trig-practice)=
 ### Practice problems
 
-::::{admonition} Worked problems
+````{admonition} Worked problems
 :class: exercise practice
 
 **1. Bounded oscillation:** Evaluate $\displaystyle\lim_{x\to0}x^2\cos(3/x)$.
@@ -467,9 +467,9 @@ $$
 
 The exact displacement is $y=L\tan\theta$ and the approximation is $y_{\mathrm{app}}=L\theta$. The relative error is $|\tan\theta-\theta|/|\tan\theta|$. Substitution gives $y_{\mathrm{app}}=0.200\,\mathrm{m}$, $y\approx0.200669\,\mathrm{m}$ and relative error $0.334\%$. The approximation meets the tolerance.
 ```
-::::
+````
 
-::::{admonition} Independent practice problems
+````{admonition} Independent practice problems
 :class: exercise practice
 
 **1. Direct substitution:** Evaluate $\displaystyle\lim_{x\to\pi/3}\sin x/\cos x$.
@@ -506,4 +506,4 @@ The exact displacement is $y=L\tan\theta$ and the approximation is $y_{\mathrm{a
 9. $\pi/180$.
 10. $0.0100\,\mathrm{m}$; relative error approximately $0.0834\%$.
 ```
-::::
+````

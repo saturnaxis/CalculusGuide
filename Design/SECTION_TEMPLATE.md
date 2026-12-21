@@ -2,7 +2,7 @@
 
 Copy and adjust this MyST template for a numbered chapter section included in its chapter index. For standalone unnumbered Preamble pages, promote headings by one level. Include only elements needed for the material. Use the conventional section title, no learning objectives.
 
-````md
+`````md
 (topic-label)=
 ## Topic title
 
@@ -10,39 +10,39 @@ Opening paragraph: introduce the mathematical question and the notation.
 
 ### Mathematical development
 
-:::{admonition} Definition — Name
+```{admonition} Definition — Name
 :class: definition
 
 State definition and domain, with displayed mathematics when appropriate.
-:::
+```
 
-:::{admonition} Theorem — Name
+```{admonition} Theorem — Name
 :class: theorem
 
 State hypotheses and conclusion.
-:::
+```
 
 Explain or derive result, showing important steps. Give proof when appropriate.
 
 ### Worked examples
 
-:::{admonition} Example — Descriptive title
+```{admonition} Example — Descriptive title
 :class: example
 
 State the problem, show reasoning/calculation, and state result. Use units in physical applications.
-:::
+```
 
 ### Reference formulas
 
-:::{admonition} Reference formulas
+```{admonition} Reference formulas
 :class: formula
 
 Key formulas with conditions and symbol meanings.
-:::
+```
 
 ### Practice problems
 
-::::{admonition} Worked problems
+````{admonition} Worked problems
 :class: exercise practice
 
 **1. Descriptive title**
@@ -54,9 +54,9 @@ State a self-contained problem.
 
 Show the decisive steps and interpret the result.
 ```
-::::
+````
 
-::::{admonition} Independent practice problems
+````{admonition} Independent practice problems
 :class: exercise practice
 
 **1. Descriptive title**
@@ -68,8 +68,8 @@ State a self-contained problem.
 
 1. Final result with units or domain as needed.
 ```
-::::
 ````
+`````
 
 For optional media insert near the mathematical passage it illustrates, following MULTIMEDIA_GUIDE.md. Use link targets and explanatory text. Before release check the crosswalk, mathematics, example solutions, relevant course timing and dependency coverage, source attribution, and rendered page.
 
@@ -148,12 +148,12 @@ Foundations and numbered chapters each publish one document, with internal topic
 
 Retain standard undergraduate mathematical terminology and introduce unfamiliar terms at their first meaningful use. A short inline explanation is sufficient for simple vocabulary. When context requires a more substantial explanation or illustration, use a selective native-style tip near the relevant passage:
 
-```md
-:::{admonition} Tip — Hypotheses and conclusion
+````md
+```{admonition} Hypotheses and conclusion
 :class: tip
 
 The hypotheses are the conditions of a theorem. When those conditions hold, the theorem guarantees its conclusion.
-:::
 ```
+````
 
 Avoid redundant tips or repeated definitions. Preserve mathematical rigor, formal notation and conditions; describe proof steps by the actual operation being performed. Follow DESIGN_PRINCIPLES.md and LANGUAGE_CONTEXT_GUIDE.md.

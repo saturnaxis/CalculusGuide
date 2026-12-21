@@ -67,7 +67,7 @@ class PracticeChecks(unittest.TestCase):
                 independent = count - WORKED_COUNTS[name]
                 self.assertEqual(source.count("```{dropdown} Solution"), count-independent)
                 self.assertEqual(source.count("```{dropdown} Answers"), 1)
-                self.assertEqual(len(re.findall(r"^\*\*\d+\. ", source.split("::::{admonition} Worked problems",1)[1], re.M)), count)
+                self.assertEqual(len(re.findall(r"^\*\*\d+\. ", source.split("````{admonition} Worked problems",1)[1], re.M)), count)
                 self.assertEqual(tuple(re.findall(r"\{figure\} .*?/([^/\n]+\.png)", source)), figures)
                 for filename in figures:
                     self.assertTrue((ROOT / "_static/figures" / filename).is_file())

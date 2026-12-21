@@ -29,6 +29,27 @@ class RepositoryIntegrity(unittest.TestCase):
                 self.assertNotIn(target, labels, (path, target, 'Use an explicit ref role'))
             for target in re.findall(r'^```\{include\}\s+([^\n]+)', text, re.M):
                 self.assertTrue((path.parent/target.strip()).is_file(), (path, target))
+    def test_admonition_fences(self):
+        pages = [p for folder in ('Preamble', 'Chapter01', 'Chapter02') for p in (ROOT/folder).rglob('*.md')]
+        pages += [ROOT/'home.md', ROOT/'references.md', ROOT/'Design/STYLE_DEMO.md']
+        for path in pages:
+            stack = []
+            for number, line in enumerate(path.read_text(encoding='utf-8').splitlines(), 1):
+                self.assertIsNone(re.match(r'^:{3,}\{(?:admonition|tip|note|warning|important|caution|attention|hint|seealso|danger|error)\}', line), (path, number))
+                match = re.fullmatch(r'(`{3,})(.*)', line)
+                if not match:
+                    continue
+                fence, tail = match.groups()
+                if not tail.strip():
+                    self.assertTrue(stack, (path, number, 'unmatched closing fence'))
+                    self.assertEqual(len(fence), stack.pop(), (path, number))
+                else:
+                    self.assertTrue(not stack or len(fence) < stack[-1], (path, number, 'outer fence must be longer'))
+                    stack.append(len(fence))
+                    self.assertIsNone(re.match(r'\{(?:tip|note|warning|important|caution|attention|hint|seealso|danger|error)\}\s+\S', tail), (path, number))
+                    self.assertFalse(tail.startswith('{admonition} Tip —'), (path, number))
+            self.assertFalse(stack, path)
+
     def test_standalone_resources(self):
         for page in (ROOT/'_extras').rglob('*.html'):
             parser = LocalResources()

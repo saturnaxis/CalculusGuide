@@ -18,7 +18,7 @@ The numerator is a displacement and the denominator is a time interval, so the q
 
 A finite interval gives an average over part of the motion, not necessarily the velocity at its beginning. Shortening the interval reduces this distinction when the secant slopes converge. Positive and negative intervals sample later and earlier motion, respectively; agreement between these approaches is important for defining a unique instantaneous velocity.
 
-:::{admonition} Example — Instantaneous velocity
+```{admonition} Example — Instantaneous velocity
 :class: example
 
 A particle has position $s(t)=At^2$, where $A=2\,\mathrm{m/s^2}$. Find its instantaneous velocity at $t=3\,\mathrm{s}$.
@@ -40,19 +40,19 @@ v(t)=\lim_{h\to0}\bar v=2At.
 $$
 
 At the specified time, $v(3\,\mathrm{s})=12\,\mathrm{m/s}$. Both terms in the simplified quotient have dimensions of velocity. The original quotient remains undefined at $h=0$; cancellation was performed only for nonzero $h$.
-:::
+```
 
-:::{figure} ../_static/figures/limits-secant.png
+```{figure} ../_static/figures/limits-secant.png
 :alt: Position curve with secant and tangent at three seconds.
 :width: 560px
 
 The secant slope approaches the tangent slope as the time interval shrinks.
-:::
+```
 
 (limits-notation)=
 ### Meaning and notation
 
-:::{admonition} Definition — Finite limit (informal)
+```{admonition} Definition — Finite limit (informal)
 :class: definition
 
 Suppose $f$ is defined at inputs arbitrarily close to $a$ on both sides. We write
@@ -62,13 +62,13 @@ $$
 $$
 
 when the values of $f(x)$ approach the finite number $L$ as $x$ approaches $a$ through its domain with $x\ne a$.
-:::
+```
 
 The arrow describes the approach of the independent variable; the number on the right describes the limiting output. The function need not be defined at $a$. Even if $f(a)$ exists, it need not equal $L$. Changing only the value at $a$ cannot change this limit. A precise definition will be developed later in the chapter.
 
 Approaching $a$ does not require a particular sequence of inputs or a constant step size. For a finite limit, the outputs must remain arbitrarily close to $L$ whenever the nonzero distance from $a$ is sufficiently small. A few outputs near $L$ are not enough: all sufficiently nearby domain inputs must satisfy the same requirement.
 
-:::{admonition} Example — A limit at an undefined input
+```{admonition} Example — A limit at an undefined input
 :class: example
 
 Consider $f(x)=(x^2-4)/(x-2)$. Its domain excludes $x=2$. For every other input,
@@ -84,7 +84,7 @@ $$
 $$
 
 although $f(2)$ is undefined. The simplified expression describes nearby values without extending the original domain. Section 1.2 will develop this algebraic technique systematically.
-:::
+```
 
 (limits-graphical)=
 ### Graphical interpretation
@@ -93,7 +93,7 @@ To estimate a limit from a graph, follow the curve toward the specified horizont
 
 A graph is a useful representation of local behavior, but finite plotting resolution (the limited detail visible in a graph) can conceal rapid oscillations, small discontinuities, or unbounded growth. Focus on a progressively narrower horizontal neighborhood of the target and compare the vertical heights on both sides. The behavior far from the target is irrelevant to this local question. A graph suggests a candidate limit; an analytical argument can establish whether that candidate is correct.
 
-:::{admonition} Example — The plotted point and the limit
+```{admonition} Example — The plotted point and the limit
 :class: example
 
 Let
@@ -109,26 +109,26 @@ $$
 $$
 
 The limit and the function value answer different questions. Assigning a different value at the target does not alter nearby outputs.
-:::
+```
 
-:::::{tab-set}
-::::{tab-item} Figure
-:::{figure} ../_static/figures/limits-hole.png
+`````{tab-set}
+````{tab-item} Figure
+```{figure} ../_static/figures/limits-hole.png
 :alt: Line with an open point at (2,4) and a filled point at (2,1).
 :width: 560px
 
 The nearby heights approach 4 regardless of the assigned value.
-:::
-::::
-::::{tab-item} Interactive demonstration
+```
+````
+````{tab-item} Interactive demonstration
 Change the side, distance and assigned value. The sample approaches 4 from either side even when the assigned value is 1 or undefined.
 
 ```{raw} html
 <iframe data-auto-size class="interactive-frame" src="../_static/interactives/limit-approach.html" title="Approaching a limit from either side" loading="lazy"></iframe>
 <p><a href="../_static/interactives/limit-approach.html">Open separately: Approaching a limit from either side</a>.</p>
 ```
-::::
-:::::
+````
+`````
 
 (limits-numerical)=
 ### Numerical interpretation
@@ -137,7 +137,7 @@ A table can reveal a pattern by sampling inputs on both sides of the target. Cho
 
 A useful sampling pattern is $a-h$ and $a+h$ with $h=0.1,0.01,0.001$ for a dimensionless input, or suitably scaled intervals for a physical quantity. Keep enough digits to distinguish the outputs from the proposed limit. If rounding makes several outputs identical, that does not mean the function has actually reached its limiting value.
 
-:::{admonition} Example — Approaching a target numerically
+```{admonition} Example — Approaching a target numerically
 :class: example
 
 Estimate the limit of $q(x)=\sqrt{x+3}$ as $x\to1$. The following values are rounded to six decimal places.
@@ -155,7 +155,7 @@ $$
 $$
 
 The bound approaches zero as $x\to1$, so the output approaches 2. This illustrates why a numerical pattern can be supported by an analytical argument rather than by rounding alone.
-:::
+```
 
 (limits-one-sided)=
 ### One-sided limits
@@ -171,13 +171,13 @@ The superscripts refer to the side of approach, not to the sign of the function 
 
 One-sided limits are especially useful for piecewise functions: use the rule valid on the corresponding side, regardless of which rule defines the value exactly at the boundary. If both approaches converge to the same number, their agreement establishes the two-sided limit. If only one approach is available, report that one-sided result rather than inventing values outside the domain.
 
-:::{admonition} Theorem — Two-sided limit criterion
+```{admonition} Theorem — Two-sided limit criterion
 :class: theorem
 
 At a point approachable from both sides, a finite two-sided limit exists if and only if both one-sided limits exist as finite numbers and are equal. Their common value is the two-sided limit.
-:::
+```
 
-:::{admonition} Example — An idealized switching force
+```{admonition} Example — An idealized switching force
 :class: example
 
 A force along a fixed axis changes at $t=2\,\mathrm{s}$ according to
@@ -199,14 +199,14 @@ $$
 $$
 
 The one-sided limits are unequal, so no two-sided limit exists, even though $F(2\,\mathrm{s})=-1\,\mathrm{N}$. The negative force denotes the opposite direction, not the side of approach.
-:::
+```
 
-:::{figure} ../_static/figures/limits-jump.png
+```{figure} ../_static/figures/limits-jump.png
 :alt: Force jumps from 3 N to negative 1 N at two seconds.
 :width: 560px
 
 The two sides approach different force values.
-:::
+```
 
 (limits-nonexistence)=
 ### When a finite limit does not exist
@@ -220,26 +220,26 @@ The distinction matters in physical modeling. At an idealized abrupt change in a
 
 
 
-:::{figure} ../_static/figures/limits-unbounded.png
+```{figure} ../_static/figures/limits-unbounded.png
 :alt: Both branches of 1/x² rise without bound as x approaches zero from either side.
 :width: 560px
 
 The outputs grow without bound as the input approaches zero.
-:::
+```
 
-:::{figure} ../_static/figures/limits-oscillation.png
+```{figure} ../_static/figures/limits-oscillation.png
 :alt: Upper graph: persistent oscillations between −1 and 1. Lower graph: oscillations with amplitude tending to zero.
 :width: 560px
 
 Only the lower curve has amplitude tending to zero.
-:::
+```
 
 (limits-practice)=
 ### Practice problems
 
 Work from interpretation to analytical reasoning and physical applications.
 
-::::{admonition} Worked problems
+````{admonition} Worked problems
 :class: exercise practice
 
 **1. Unbounded behavior**
@@ -312,9 +312,9 @@ A particle has position $s(t)=Bt^2+Ct$, with $B=3\,\mathrm{m/s^2}$ and $C=-2\,\m
 For $h\ne0$, the quotient is $[B(2th+h^2)+Ch]/h=2Bt+Bh+C$. As $h\to0$, it approaches $2Bt+C$. Substituting the given values yields $10\,\mathrm{m/s}$ in the positive direction.
 ```
 
-::::
+````
 
-::::{admonition} Independent practice problems
+````{admonition} Independent practice problems
 :class: exercise practice
 
 **1. Reading notation**
@@ -371,4 +371,4 @@ An acceleration is $a(t)=4\,\mathrm{m/s^2}$ before $t=5\,\mathrm{s}$ and zero af
 9. 0, since $|x^2\cos(1/x)|\le x^2$.
 10. No; left $4\,\mathrm{m/s^2}$, right zero.
 ```
-::::
+````

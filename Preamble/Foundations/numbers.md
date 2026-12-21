@@ -22,16 +22,16 @@ For real $a<b$, parentheses exclude finite endpoints and brackets include them. 
 | $(a,\infty)$ | $x>a$ |
 | $[a,\infty)$ | $x\geq a$ |
 
-:::{figure} ../../_static/figures/number-line-intervals.png
+```{figure} ../../_static/figures/number-line-intervals.png
 :alt: Two number lines show an open left and closed right endpoint, and the reverse.
 :width: 520px
 
 An open circle excludes an endpoint; a filled circle includes it. The highlighted segment represents every number between the endpoints.
-:::
+```
 
 Infinity is not a real endpoint; it always takes a parenthesis. A union $A\cup B$ includes elements in either set, while the intersection $A\cap B$ includes those in both. Set-builder notation, for example $\{x\in\mathbb R:x\ne2\}$, describes a set through a condition.
 
-:::{admonition} Example — Combining intervals
+```{admonition} Example — Combining intervals
 :class: example
 
 Let $A=[-2,3)$ and $B=(1,5]$. Then
@@ -41,13 +41,13 @@ A\cap B=(1,3),\qquad A\cup B=[-2,5].
 $$
 
 The overlap excludes 1 (not in $B$) and 3 (not in $A$); the union has both outer endpoints.
-:::
+```
 
 ### Absolute value and distance
 
 Intervals describe sets of allowed values; absolute value instead measures how far a value lies from a reference point.
 
-:::{admonition} Definition — Absolute value
+```{admonition} Definition — Absolute value
 :class: definition
 
 $$
@@ -55,7 +55,7 @@ $$
 $$
 
 The absolute value is the distance from zero. The distance between two real numbers $a$ and $b$ is $|b-a|$.
-:::
+```
 
 For $r>0$, an absolute-value inequality compares the distance from $a$ with the radius $r$. The less-than inequalities describe the interior of the interval, between its boundary points; the greater-than inequalities describe the exterior, on either side. Equality determines whether the boundary points are included.
 
@@ -68,12 +68,12 @@ $$
 \end{aligned}
 $$
 
-:::{figure} ../../_static/figures/absolute-value-distance.png
+```{figure} ../../_static/figures/absolute-value-distance.png
 :alt: A number line highlights the closed interval from a minus r to a plus r, centered at a, with equal distances r on both sides.
 :width: 520px
 
 The distance condition $|x-a|\le r$ selects the closed interval centered at $a$. Reversing the inequality selects the exterior, including or excluding the endpoints according to the equality sign.
-:::
+```
 
 The triangle inequality follows because $-|x|-|y|\le x+y\le |x|+|y|$. It and the reverse triangle inequality are useful together:
 
@@ -85,7 +85,7 @@ $$
 
 The reverse triangle inequality measures how much a magnitude can change when its input changes. These inequalities will be important when describing limits.
 
-:::{admonition} Example — Measurement interval
+```{admonition} Example — Measurement interval
 :class: example
 
 A length $\ell$ lies within $0.03\,\mathrm{m}$ of $1.20\,\mathrm{m}$, including the endpoints. The equivalent descriptions are
@@ -96,13 +96,13 @@ $$
 1.17\,\mathrm{m}\le\ell\le1.23\,\mathrm{m}.
 \end{gathered}
 $$
-:::
+```
 
 ### Scientific notation and units
 
 A nonzero real number can be expressed as $s\times10^n$ with integer $n$ and $1\le|s|<10$. The sign belongs to $s$. Operations follow exponent laws: multiply coefficients and add exponents, or divide coefficients and subtract exponents. To add quantities, first use a common power of ten.
 
-:::{admonition} Example — Light travel time
+```{admonition} Example — Light travel time
 :class: example
 
 The time to travel a distance $d$ at constant speed $c$ is $t=d/c$. Taking $d=4.50\times10^{11}\,\mathrm{m}$ and $c=3.00\times10^8\,\mathrm{m\,s^{-1}}$ gives
@@ -113,13 +113,13 @@ t=\frac{4.50}{3.00}\times10^{11-8}\,\mathrm{s}
 $$
 
 The common length units cancel. The result is expressed with three significant figures, consistent with the supplied values.
-:::
+```
 
 Keep exact fractions, radicals, and constants during symbolic calculations. Carry sufficient digits in intermediate numerical work; round at the end. A defined conversion such as $1\,\mathrm{km}=1000\,\mathrm{m}$ is exact, not a measurement with one significant figure. Never add quantities with incompatible dimensions.
 
 ### Practice problems
 
-::::{admonition} Worked problems
+````{admonition} Worked problems
 :class: exercise practice
 
 **1. Distance inequalities**
@@ -154,9 +154,9 @@ Express $(3.2\times10^{-4})(6.0\times10^7)$ in scientific notation.
 Multiply the coefficients and add the exponents: $3.2(6.0)\times10^{-4+7}=19.2\times10^3$. Normalize the coefficient and round to two significant figures, giving $1.9\times10^4$.
 ```
 
-::::
+````
 
-::::{admonition} Independent practice problems
+````{admonition} Independent practice problems
 :class: exercise practice
 
 **1. Number systems**
@@ -198,4 +198,4 @@ Write a frequency interval centered on $440\,\mathrm{Hz}$ with a maximum deviati
 
 6. $|f-440\,\mathrm{Hz}|\le2\,\mathrm{Hz}$.
 ```
-::::
+````

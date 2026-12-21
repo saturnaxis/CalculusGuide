@@ -24,3 +24,9 @@ Verification: repository check, 32 Python tests and 13 JavaScript suites passed.
 ## 0.1.10.04 — Remaining acceptance gate
 
 Before 0.2.00, verify the deployed VERSION and canonical main, successful hosted CI (all Python and JS suites), strict Jupyter Book build and post-build link/asset checks. Inspect Foundations and Chapter 1 navigation, native section numbering, quadrant references, figure captions and cross-references, the unnumbered review and its 14 answers. Inspect all published interactives at desktop, tablet and phone widths in both themes, including iframe resizing, keyboard controls, focus, scaled slider announcements with assistive technology, contrast, graph readability and reset behavior. Verify external media and provenance. Record evidence and resolve blocking findings before author acceptance. Source tests do not establish rendered acceptance. No milestone tag, deployment or Chapter 2 publication authorized.
+
+## 0.1.10.05 — Titled tip correction
+
+Author screenshot shows the quantifier tip title merged into its body. Both titled native tip directives in Chapter 1 were replaced by the established custom admonition with tip class. The four existing Preamble tips already use this syntax. Added a source regression check; rendered acceptance remains pending.
+
+- 0.1.10.06: Standardized instructional admonitions and associated nested directives on backtick fences; removed redundant Tip prefixes. Rendered acceptance pending; public VERSION unchanged.

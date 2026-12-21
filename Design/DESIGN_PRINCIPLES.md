@@ -85,3 +85,7 @@ Write for students entering undergraduate calculus, including high school senior
 ## Visualization-first interactive layout
 
 Prioritize graph area for related comparisons: use side-by-side plots at sufficient width, stack on narrow frames, and place compact controls and numerical results beneath. Keep comparable axes aligned, label intermediate ticks, place legends adjacent to plots, and preserve keyboard controls and readable light/dark contrast. Audit existing interactives for applicability in the next chapter-wide review.
+
+### MyST admonition syntax
+
+Use backtick-fenced directives consistently with the companion JupyterBooks. Use native admonitions for default titles and custom admonitions with semantic classes for descriptive titles. Do not repeat the admonition type in the title. Use longer outer fences for nested directives.

@@ -10,14 +10,14 @@ Limits describe nearby behavior; continuity connects that behavior to the value 
 
 For a function defined on an interval around $a$, continuity at $a$ requires all three conditions:
 
-:::{admonition} Continuity at a point
+```{admonition} Continuity at a point
 :class: definition
 
 1. $f(a)$ is defined.
 2. $\displaystyle\lim_{x\to a}f(x)$ exists as a finite real number.
 3. $\displaystyle\lim_{x\to a}f(x)=f(a)$.
 
-:::
+```
 
 The second condition requires agreement of the two one-sided limits. The third compares that common value with the actual function value. A graph with a hole can satisfy the second condition even when the function value is missing or differs from the limit. The value at a single point does not determine the limit there.
 
@@ -43,7 +43,7 @@ $$
 
 Thus the derivative at zero does not exist. Differentiability requires more than continuity; derivative rules will be developed in the next chapter.
 
-:::{admonition} Example — Matching a piecewise function
+```{admonition} Example — Matching a piecewise function
 :class: example
 
 Find the constant $c$ for which
@@ -67,25 +67,25 @@ $$
 $$
 
 With this choice the three continuity conditions hold at the joining point. Each polynomial branch is continuous in its interior, so the function is continuous on the entire real line.
-:::
+```
 
 
-:::::{tab-set}
-::::{tab-item} Figure
-:::{figure} ../_static/figures/limits-piecewise-continuity.png
+`````{tab-set}
+````{tab-item} Figure
+```{figure} ../_static/figures/limits-piecewise-continuity.png
 :alt: Two piecewise linear graphs compare equal and unequal one-sided limits at zero.
 :width: 560px
 
 For the separate model $f(x)=x+2$ for $x<0$ and $f(x)=x+2+c$ for $x\ge0$, compare matching and mismatched one-sided values at zero.
-:::
-::::
-::::{tab-item} Interactive demonstration
+```
+````
+````{tab-item} Interactive demonstration
 ```{raw} html
 <iframe data-auto-size class="interactive-frame" src="../_static/interactives/limits-piecewise-continuity.html" title="Adjust the right branch offset to test continuity" loading="lazy"></iframe>
 <p><a href="../_static/interactives/limits-piecewise-continuity.html">Open separately: Adjust the right branch offset to test continuity</a>.</p>
 ```
-::::
-:::::
+````
+`````
 
 (limits-discontinuities)=
 ### Classification of discontinuities
@@ -119,7 +119,7 @@ Hence even the right limit of $\sin(1/x)$ fails to exist. Oscillation alone is n
 
 These categories describe common behaviors, not an exhaustive mutually exclusive classification of all possible functions. At excluded points, the terminology describes the singularity or failure of continuous extension; strictly, continuity of a function is tested at points in its domain. At a domain endpoint use the available one-sided limit.
 
-:::{admonition} Example — Classifying holes, poles and jumps
+```{admonition} Example — Classifying holes, poles and jumps
 :class: example
 
 Consider
@@ -144,15 +144,15 @@ $$
 $$
 
 The unequal finite limits establish a jump. No reassignment of $J(0)$ can make the function continuous there.
-:::
+```
 
 
-:::{figure} ../_static/figures/limits-discontinuities.png
+```{figure} ../_static/figures/limits-discontinuities.png
 :alt: Four types of discontinuity: removable, jump, infinite and oscillatory.
 :width: 560px
 
 Four types of discontinuity: removable, jump, infinite and oscillatory.
-:::
+```
 
 (limits-continuity-laws)=
 ### Continuity laws
@@ -254,7 +254,7 @@ Inverse sine and inverse cosine are continuous on $[-1,1]$, and inverse tangent 
 
 For composite expressions, intersect all domain restrictions before applying the continuity laws. A missing input is not restored by algebraic simplification, and a piecewise definition still requires a separate matching test at its joins.
 
-:::{admonition} Example — Domain and continuity of a composite function
+```{admonition} Example — Domain and continuity of a composite function
 :class: example
 
 Determine the intervals of continuity of
@@ -272,7 +272,7 @@ $$
 Their intersection is $x>-2$. Both components are continuous there by composition, and the denominator is nonzero. The quotient law therefore establishes continuity on $(-2,\infty)$.
 
 Although the numerator is defined at $-2$, the quotient is not. The zero denominator prevents applying the quotient law there; no endpoint continuity claim follows from that law. The domain must be determined from the entire expression, not just its numerator.
-:::
+```
 
 (limits-continuity-theorems)=
 ### Intermediate Value Theorem and Extreme Value Theorem
@@ -321,7 +321,7 @@ $$
 
 This bounds input error, not the residual $\lvert f(m_n)\rvert$. A small residual alone need not imply a small input error. The guarantee assumes exact signs and continuity; in floating-point computation, rounding can make a sign uncertain or a midpoint indistinguishable from an endpoint. Numerical samples alone cannot certify continuity or uniqueness.
 
-:::{admonition} Example — Bracketing a root by bisection
+```{admonition} Example — Bracketing a root by bisection
 :class: example
 
 Locate a positive solution of $x^3=2$ to within $0.125$ using bisection. Define $f(x)=x^3-2$. This polynomial is continuous on $[1,2]$, and $f(1)=-1$, $f(2)=6$. The IVT guarantees a root in $(1,2)$.
@@ -342,25 +342,25 @@ Thus this midpoint satisfies the requested tolerance. The IVT guarantees existen
 $$
 \begin{aligned}v^3-u^3&=(v-u)(v^2+uv+u^2)\\&>0.\end{aligned}
 $$
-:::
+```
 
 
-:::::{tab-set}
-::::{tab-item} Figure
-:::{figure} ../_static/figures/limits-bisection.png
+`````{tab-set}
+````{tab-item} Figure
+```{figure} ../_static/figures/limits-bisection.png
 :alt: A sign-changing bracket for the cubic after two halvings.
 :width: 560px
 
 A sign-changing bracket for the cubic after two halvings.
-:::
-::::
-::::{tab-item} Interactive demonstration
+```
+````
+````{tab-item} Interactive demonstration
 ```{raw} html
 <iframe data-auto-size class="interactive-frame" src="../_static/interactives/limits-bisection.html" title="Explore root bracketing by bisection" loading="lazy"></iframe>
 <p><a href="../_static/interactives/limits-bisection.html">Open separately: Explore root bracketing by bisection</a>.</p>
 ```
-::::
-:::::
+````
+`````
 
 #### Extreme Value Theorem
 
@@ -396,7 +396,7 @@ $$
 
 This matching condition prevents an instantaneous change of position. It does not require the slopes of the two trajectory segments to agree. For constant-velocity segments, the slope is the supplied velocity, as follows directly from the displacement divided by elapsed time. An idealized collision can therefore have continuous position and unequal one-sided velocities. A real collision takes a finite time; the abrupt velocity change approximates that short interval. At the idealized corner there is no single instantaneous velocity obtained from a two-sided displacement-to-time limit.
 
-:::{admonition} Example — Matching a trajectory at a collision
+```{admonition} Example — Matching a trajectory at a collision
 :class: example
 
 A cart moves along a straight track with constant velocity $u$ until it strikes a bumper at time $t_c$. After the collision its constant velocity is $w$. Model its position by
@@ -443,7 +443,7 @@ x(T)&=5.00\,\mathrm{m}.
 $$
 
 The cart reverses direction at the bumper without a jump in position. Its velocity changes from $+2.00\,\mathrm{m/s}$ to $-1.00\,\mathrm{m/s}$ in the idealized model. The position is continuous but has a corner at the collision.
-:::
+```
 
 #### Physical model transitions
 
@@ -472,7 +472,7 @@ Neither theorem certifies that a model accurately describes an experiment. Their
 (limits-continuity-practice)=
 ### Practice problems
 
-::::{admonition} Worked problems
+````{admonition} Worked problems
 :class: exercise practice
 
 **1. Matching a value:** Let $f(x)=(x^2-4)/(x-2)$ for $x\ne2$ and $f(2)=k$. Find $k$ for continuity.
@@ -530,9 +530,9 @@ $$
 
 Each term has units of length. Substitution gives $A=10.0\,\mathrm{m}$ and the join position is $14.0\,\mathrm{m}$. The slopes differ, so the position is continuous but not smooth at the join.
 ```
-::::
+````
 
-::::{admonition} Independent practice problems
+````{admonition} Independent practice problems
 :class: exercise practice
 
 **1. Endpoint:** Is $\sqrt{x}$ continuous on $[0,4]$? Explain the test at zero.
@@ -569,4 +569,4 @@ Each term has units of length. Substitution gives $A=10.0\,\mathrm{m}$ and the j
 9. Minimum 0 at zero; maximum 4 at $-2$. The polynomial is continuous on a closed bounded interval.
 10. $0\,\mathrm{N}$ and $12\,\mathrm{N}$; yes, both one-sided limits equal zero.
 ```
-::::
+````

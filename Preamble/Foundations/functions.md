@@ -9,25 +9,25 @@ A function is a rule together with its domain, not merely a formula. Two identic
 
 Imagine reading a velocity graph from left to right. The times along the horizontal axis tell you when the model applies. The heights the curve actually reaches tell you which velocities occur. A horizontal stretch of the graph is perfectly acceptable because several times can have the same velocity.
 
-:::{admonition} Definition — Function
+```{admonition} Definition — Function
 :class: definition
 
 A function $f:D\to C$ assigns exactly one output $f(x)\in C$ to every input $x\in D$. The set $D$ is the domain, $C$ the codomain, and $f(D)$ the range. The graph of a real-valued function of a real variable is the set of points $(x,f(x))$ with $x\in D$.
-:::
+```
 
-:::{admonition} Tip — Codomain and range
+```{admonition} Codomain and range
 :class: tip
 
 The codomain specifies the set in which outputs are allowed to lie; the range contains only the outputs actually attained. For instance, a function with rule $f(x)=x^2$, real domain and real codomain has range $[0,\infty)$, not the entire codomain. The distinction matters when defining inverse functions.
-:::
+```
 
 If only a formula is given, its natural real domain consists of all inputs for which the formula is real and defined. Physical constraints can restrict this further. A graph represents a single-valued function of $x$ if every vertical line intersects it at most once; this is the vertical-line test.
 
-:::{admonition} Example — Domain and range
+```{admonition} Example — Domain and range
 :class: example
 
 For $f(x)=\sqrt{4-x}$, the radicand requires $x\le4$. The domain is $(-\infty,4]$ and the range is $[0,\infty)$. The equation $f(x)=y$ can be inverted algebraically (solved for the original input) to give $x=4-y^2$ for $y\ge0$; every nonnegative $y$ is attained.
-:::
+```
 
 #### A rule that changes with time
 
@@ -54,7 +54,7 @@ $$
 
 For $f\circ g$, the input must belong to the domain of $g$ and its output must belong to the domain of $f$. The reverse order has the corresponding reversed restrictions.
 
-:::{admonition} Example — Composition
+```{admonition} Example — Composition
 :class: example
 
 Let $f(u)=\sqrt u$ and $g(x)=x^2-9$. Read $f\circ g$ from right to left. Apply $g$ first, then take the square root of its output.
@@ -71,14 +71,14 @@ $$
 The respective domains are $(-\infty,-3]\cup[3,\infty)$ and $[0,\infty)$.
 
 Composition generally does not commute. Domain restrictions from the original inner function remain after simplifying.
-:::
+```
 
-:::{figure} ../../_static/figures/composition-paths.png
+```{figure} ../../_static/figures/composition-paths.png
 :alt: Starting at five, g then f gives four, while f then g gives negative four.
 :width: 530px
 
 Follow each row from left to right. At $x=5$ both orders are allowed, but they give different outputs.
-:::
+```
 
 ### Inverse functions
 
@@ -93,14 +93,14 @@ $$
 
 The graph of the inverse reflects the graph of $f$ across $y=x$. The notation $f^{-1}$ does not denote $1/f$. A non-injective function can sometimes be made invertible by restricting its domain: $x^2$ on $[0,\infty)$ has inverse $\sqrt{x}$; on $(-\infty,0]$ its inverse is $-\sqrt{x}$.
 
-:::{figure} ../../_static/figures/inverse-reflection.png
+```{figure} ../../_static/figures/inverse-reflection.png
 :alt: The points (2,4) and (4,2) are reflections across the diagonal.
 :width: 390px
 
 Interchanging input and output swaps the coordinates. Restricting the parabola to $x\ge0$ gives a unique reflected height at each input.
-:::
+```
 
-:::{admonition} Example — Inverting a calibration
+```{admonition} Example — Inverting a calibration
 :class: example
 
 A sensor calibrated by $V=V_0+ST$, with nonzero sensitivity $S$, relates voltage to temperature. The calibration and its inverse are
@@ -112,7 +112,7 @@ V(T)&=V_0+ST, & T(V)&=\frac{V-V_0}{S}.
 $$
 
 For $V_0=0.50\,\mathrm V$, $S=0.020\,\mathrm{V\,K^{-1}}$ and $V=1.10\,\mathrm V$, $T=30\,\mathrm K$. The inverse is used only within the physical calibration range.
-:::
+```
 
 ### Graph transformations and symmetry
 
@@ -134,7 +134,7 @@ $$
 | $A$ | Vertical scale $\lvert A\rvert$; reflection about the horizontal axis before translation if $A<0$. |
 | $k$ | Vertical translation by $k$. |
 
-::::{admonition} Interactive — Transforming graphs
+````{admonition} Interactive — Transforming graphs
 :class: interactive
 
 Compare the reference curve $f(u)$ with its transformed version. Adjust $A,B,h,k$ independently. Both curves use the same fixed axes so a translation or scale change remains visible.
@@ -145,7 +145,7 @@ Compare the reference curve $f(u)$ with its transformed version. Adjust $A,B,h,k
 ```
 
 For example, with $f(u)=u^2$, $A=-1$, $B=2$, $h=1$, and $k=3$, the transformed curve $y=-4(x-1)^2+3$ has vertex $(1,3)$ and opens downward.
-::::
+````
 
 A function on a domain symmetric about zero is **even** if $f(-x)=f(x)$ (reflection about the vertical axis), and **odd** if $f(-x)=-f(x)$ (half-turn about the origin). For instance, $x^2$ is even and $x^3$ is odd. Neither condition holds for $x+1$.
 
@@ -165,7 +165,7 @@ For a nonzero increment $h$, the average rate between $x$ and $x+h$ is the diffe
 
 ### Practice problems
 
-::::{admonition} Worked problems
+````{admonition} Worked problems
 :class: exercise practice
 
 **1. A shifted square root**
@@ -198,9 +198,9 @@ Explain why $f(x)=|x|$ has no inverse over the entire real line. Give one restri
 Both $1$ and $-1$ produce the output $1$, so that output cannot identify a unique input. Restricting the domain to $[0,\infty)$ gives $f(x)=x$ there, with inverse $f^{-1}(x)=x$ for $x\ge0$.
 ```
 
-::::
+````
 
-::::{admonition} Independent practice problems
+````{admonition} Independent practice problems
 :class: exercise practice
 
 **1. Zeros of a denominator**
@@ -248,4 +248,4 @@ For the cart's piecewise velocity above, express the average rate of change of $
 
 7. $a/2$.
 ```
-::::
+````

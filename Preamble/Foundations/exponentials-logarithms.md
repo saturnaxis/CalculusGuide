@@ -7,11 +7,11 @@ An exponential function models multiplicative change: its output is multiplied b
 
 Unlike a polynomial, an exponential places the variable in the exponent. Equal increments of the input therefore produce equal multiplicative changes in the output.
 
-:::{admonition} Definition — Exponential function
+```{admonition} Definition — Exponential function
 :class: definition
 
 For a real base $b>0$, $b\ne1$, the function $f(x)=b^x$ has domain $\mathbb R$ and range $(0,\infty)$. All such functions pass through $(0,1)$. They increase when $b>1$ and decrease when $0<b<1$. Their horizontal asymptote is $y=0$.
-:::
+```
 
 Real powers of positive bases extend the rational powers discussed in {ref}`algebraic methods <foundations-algebra>`. In particular,
 
@@ -26,20 +26,20 @@ For positive $a,b$, $(ab)^x=a^xb^x$. Positive bases are important: a negative ba
 
 The number $e\approx2.718281828$ is the base of the **natural exponential** $e^x=\exp(x)$. Its special role in rates of change is developed later; for now it obeys the same laws as other positive bases. An example of its origin is repeated compounding: as $n$ increases, $(1+1/n)^n$ approaches $e$. Formal treatment of such limiting processes belongs to calculus.
 
-:::{figure} ../../_static/figures/exp-log.png
+```{figure} ../../_static/figures/exp-log.png
 :alt: Left plot compares increasing e to x and decreasing e to negative x through (0,1); right plot compares e to x with natural logarithm reflected across y equals x and shows the asymptotes.
 :class: custom-wide-figure
 :name: exp-log-graphs
 
 Growth and decay (left); the natural exponential and its inverse (right). The exponential has horizontal asymptote $y=0$, and the logarithm has vertical asymptote $x=0$.
-:::
+```
 
 (exponential-log-rules)=
 ### Logarithms and their laws
 
 To recover the exponent from a known exponential value, use the inverse operation: the logarithm.
 
-:::{admonition} Definition — Logarithm
+```{admonition} Definition — Logarithm
 :class: definition
 
 For $b>0$, $b\ne1$, and $x>0$,
@@ -49,11 +49,11 @@ y=\log_b x\quad\Longleftrightarrow\quad b^y=x.
 $$
 
 The domain is $(0,\infty)$, the range is $\mathbb R$, and $\log_b1=0$. The logarithm is the inverse of $b^x$.
-:::
+```
 
 The natural logarithm is $\ln x=\log_e x$. The common logarithm is $\log_{10}x$. In physics and applied mathematics $\log x$ can have either convention, so an explicit base or $\ln$ removes ambiguity.
 
-:::{admonition} Reference — Logarithm laws
+```{admonition} Reference — Logarithm laws
 :class: formula
 
 For $u,v>0$, $b>0$, $b\ne1$, and real $r$,
@@ -74,7 +74,7 @@ $$
 \ln(e^x)&=x, & e^{\ln u}&=u.
 \end{aligned}
 $$
-:::
+```
 
 The product law follows by writing $u=b^p$ and $v=b^q$ for positive $u,v$ and a valid logarithmic base. Then
 
@@ -89,7 +89,7 @@ The quotient and power laws follow in the same way. Changing base follows from t
 
 There is no general rule that splits a logarithm of a sum: $\ln(u+v)\ne\ln u+\ln v$ in general. Likewise, $\ln(x^2)=2\ln |x|$ for nonzero real $x$, not necessarily $2\ln x$.
 
-:::{admonition} Example — Simplification and the original domain
+```{admonition} Example — Simplification and the original domain
 :class: example
 
 Expand $\ln\left[\dfrac{(x-1)^2}{x+3}\right]$. The numerator is positive except at $x=1$, and the denominator must be positive for the quotient to be positive. Hence
@@ -100,13 +100,13 @@ $$
 $$
 
 on $x>-3$, $x\ne1$. The absolute value retains valid inputs below $1$.
-:::
+```
 
 ### Solving equations and inequalities
 
 An exponential equation with the same base on both sides can be solved by equating exponents, since $b^x$ is one-to-one. Otherwise, isolate the positive exponential and take logarithms. For a logarithmic equation, check the domain before and after solving.
 
-:::{admonition} Example — Solving for an exponent
+```{admonition} Example — Solving for an exponent
 :class: example
 
 Solve $3^{2x-1}=7$. Taking $\ln$ gives $(2x-1)\ln3=\ln7$, so
@@ -115,9 +115,9 @@ $$
 x=\frac12\left(1+\frac{\ln7}{\ln3}\right)
 \approx1.386.
 $$
-:::
+```
 
-:::{admonition} Example — A logarithmic equation
+```{admonition} Example — A logarithmic equation
 :class: example
 
 Solve $\ln(x-1)+\ln(x+2)=\ln10$. The original domain is $x>1$. Combining logs and equating arguments gives
@@ -129,13 +129,13 @@ x^2+x-12=0.
 $$
 
 Factoring gives $x=3$ or $x=-4$; only $x=3$ is in the original domain.
-:::
+```
 
-:::{admonition} Tip — Monotonicity and inequalities
+```{admonition} Monotonicity and inequalities
 :class: tip
 
 A monotonic function is nondecreasing or nonincreasing throughout an interval. Strict monotonicity means that every increase in input produces a strict increase in output, or that every increase in input produces a strict decrease in output. Exponential functions with base greater than one are strictly increasing; those with base between zero and one are strictly decreasing. Strict monotonicity permits comparison of outputs and recovery of the corresponding order of inputs.
-:::
+```
 
 For inequalities, the order is preserved when a function is increasing and reversed when it is decreasing. Thus $e^x>5$ means $x>\ln5$, but $(1/2)^x>1/8=(1/2)^3$ means $x<3$. Multiplying or dividing by a negative logarithm likewise reverses an inequality.
 
@@ -158,7 +158,7 @@ For decay, define $\lambda=-k>0$ and the time constant $\tau=1/\lambda$. For gro
 
 At $t=\tau$, the decaying quantity has fallen to $Q_0/e$. The half-life follows by setting $e^{-t_{1/2}/\tau}=1/2$ and taking natural logarithms. Similarly, setting $e^{kt_d}=2$ gives the doubling time. Neither a doubling time nor a half-life is in general the same as a time constant.
 
-:::{admonition} Example — Discharging capacitor
+```{admonition} Example — Discharging capacitor
 :class: example
 
 An ideal resistor-capacitor circuit discharges according to $V(t)=V_0e^{-t/(RC)}$, where $RC$ has units of time. If $V_0=12\,\mathrm V$ and $RC=0.80\,\mathrm s$, when does the voltage reach $3\,\mathrm V$?
@@ -170,7 +170,7 @@ t=RC\ln\left(\frac{V_0}{V}\right).
 $$
 
 Substitution gives $t=(0.80\,\mathrm s)\ln4\approx1.1\,\mathrm s$. The voltage fell to one quarter in two half-lives. The circuit model itself follows from a differential equation studied later.
-:::
+```
 
 A logarithm can convert an exponential relationship into a linear one. For $Q(t)>0$,
 
@@ -180,7 +180,7 @@ $$
 
 A graph of the logarithm of the ratio against $t$ is a line with slope $k$. If $Q_0$ is unknown, use any fixed positive reference $Q_{\rm ref}$ with the same units: the intercept becomes $\ln(Q_0/Q_{\rm ref})$. For decay, a negative semilog slope estimates $-\lambda$.
 
-:::{admonition} Example — Decibel differences
+```{admonition} Example — Decibel differences
 :class: example
 
 The difference in sound intensity levels associated with two positive intensities $I_1$ and $I_2$ is
@@ -190,11 +190,11 @@ $$
 $$
 
 An increase in intensity by a factor of $100$ is $20\,\mathrm{dB}$. Doubling intensity gives approximately $3.01\,\mathrm{dB}$. An amplitude ratio enters with a factor of $20$ rather than $10$ only when the relevant intensity is proportional to the square of that amplitude with the same proportionality constant.
-:::
+```
 
 ### Practice problems
 
-::::{admonition} Worked problems
+````{admonition} Worked problems
 :class: exercise practice
 
 **1. Logarithmic expansion**
@@ -244,9 +244,9 @@ A detector signal decreases as $S(t)=S_0e^{-t/\tau}$. It reaches $S_0/5$ after $
 Divide by $S_0$ and take natural logarithms: $-(8\,\mathrm s)/\tau=-\ln5$. Solving gives $\tau=(8\,\mathrm s)/\ln5\approx4.97\,\mathrm s$.
 ```
 
-::::
+````
 
-::::{admonition} Independent practice problems
+````{admonition} Independent practice problems
 :class: exercise practice
 
 **1. Negative fractional exponents**
@@ -306,4 +306,4 @@ Two positive activity measurements at $t=0$ and $t=4\,\mathrm s$ are $A_0$ and $
 
 9. $\lambda=0.50\,\mathrm{s^{-1}}$; $t_{1/2}\approx1.39\,\mathrm s$.
 ```
-::::
+````
