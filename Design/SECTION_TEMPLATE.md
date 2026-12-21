@@ -157,3 +157,7 @@ The hypotheses are the conditions of a theorem. When those conditions hold, the 
 ````
 
 Avoid redundant tips or repeated definitions. Preserve mathematical rigor, formal notation and conditions; describe proof steps by the actual operation being performed. Follow DESIGN_PRINCIPLES.md and LANGUAGE_CONTEXT_GUIDE.md.
+
+### Digital-first reference organization
+
+CalculusGuide is a digital reference companion, not a conventional textbook. Organize material for direct consultation using searchable headings, navigation, contextual explanations and cross-references. Do not add end-of-chapter reviews, summaries, glossaries or cumulative chapter exercise sets. Place worked examples and practice alongside the relevant instructional sections. Preserve the existing unnumbered Foundations reference and its practice material.

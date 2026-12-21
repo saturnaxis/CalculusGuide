@@ -219,3 +219,7 @@ Repository validation at VERSION 0.1.09 (six TOC pages), 30 Python tests and 13 
 ## 0.1.10.04 — Final source packaging (2026-12-21)
 
 Reconstructed local baseline from prior passes; latest entries from all three 0.1.10 patches and untouched entries from the packaged 0.1.09 archive checked byte-for-byte. Repository validation, 35 Python tests and 13 JavaScript suites passed before and after final documentation updates. No new instructional or interactive changes in this pass. Jupyter Book executable unavailable; hosted strict build and rendered acceptance deferred. No fresh canonical GitHub checkout, deployment or agentic handoff. Cumulative archive contains the union of prior patch paths and final documentation changes; no deletion manifest needed.
+
+## 0.1.10.08 — Digital-first reference organization
+
+Removed the chapter review and its seven dedicated test methods; added a reference-organization regression test. Repository validation (six TOC pages), 31 Python tests and 13 JavaScript suites passed. All seven section fragments and Foundations files unchanged. Required deletions are listed in DELETE-0.1.10.08.md. Reconstructed baseline from retained archives; Jupyter Book unavailable, rendered acceptance pending. No deployment or handoff.

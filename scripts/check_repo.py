@@ -157,18 +157,9 @@ def main():
             assert re.findall(r"^(\d+)\. ", a, re.M) == [str(i) for i in range(1, 11)]
             assert app.count("```{dropdown} Answers") == 1
             extra_sources = (app,)
-        review_path = book / "Chapter01/review.md"
-        if review_path.is_file():
-            review = review_path.read_text(encoding="utf-8")
-            assert "Chapter01/review" not in seen
-            assert count_include(chapter, "review.md") == 1
-            assert "(limits-chapter-review)=" in review
-            assert not re.search(r"^#{1,6} ", review, re.M), "Review must not add numbered headings"
-            questions, answers = review.split("```{dropdown} Answers", 1)
-            expected = [str(i) for i in range(1, 15)]
-            assert re.findall(r"^\*\*(\d+)\.\*\*", questions, re.M) == expected
-            assert re.findall(r"^(\d+)\. ", answers, re.M) == expected
-            extra_sources += (review,)
+        assert not (book / "Chapter01/review.md").exists(), "Remove obsolete chapter review fragment"
+        assert "limits-chapter-review" not in chapter
+        assert count_include(chapter, "review.md") == 0
         for source in (fragment, laws, trig, infinite, continuity, formal) + extra_sources:
             for inline in re.finditer(r"(?<!\$)\$(?!\$)([^\n$]+)\$(?!\$)", source):
                 for operator in re.finditer(r"\\lim\b", inline[1]):

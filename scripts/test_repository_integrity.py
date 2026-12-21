@@ -61,3 +61,20 @@ class RepositoryIntegrity(unittest.TestCase):
         self.assertIn('for suite in scripts/test_*.js; do', workflow)
         self.assertIn('node "$suite"', workflow)
         self.assertIn('set -euo pipefail', workflow)
+
+    def test_digital_reference_organization(self):
+        chapter = ROOT / 'Chapter01'
+        index = (chapter / 'index.md').read_text(encoding='utf-8')
+        expected = ['introduction-to-limits.md', 'limit-laws.md', 'trigonometric-limits.md', 'infinite-limits.md', 'continuity.md', 'formal-definition.md', 'applications-of-limits.md']
+        self.assertEqual(re.findall(r'^`{3,}\{include\}\s+([^\n]+)', index, re.M), expected)
+        self.assertFalse((chapter / 'review.md').exists())
+        self.assertNotIn('limits-chapter-review', index)
+        for name in expected:
+            text = (chapter / name).read_text(encoding='utf-8')
+            self.assertEqual(text.count('```{dropdown} Answers'), 1, name)
+            self.assertEqual(len(re.findall(r'^```\{dropdown\} Solution \d+', text, re.M)), 4, name)
+        for folder in ROOT.glob('Chapter[0-9][0-9]'):
+            for page in folder.glob('*.md'):
+                text = page.read_text(encoding='utf-8')
+                self.assertIsNone(re.search(r'^(?:#{1,6}\s+|`{3,}\{admonition\}\s+)(?:Chapter (?:review|summary|glossary)|Glossary|Cumulative chapter practice)\b', text, re.M | re.I), page)
+

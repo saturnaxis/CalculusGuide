@@ -89,3 +89,7 @@ Prioritize graph area for related comparisons: use side-by-side plots at suffici
 ### MyST admonition syntax
 
 Use backtick-fenced directives consistently with the companion JupyterBooks. Use native admonitions for default titles and custom admonitions with semantic classes for descriptive titles. Do not repeat the admonition type in the title. Use longer outer fences for nested directives.
+
+### Digital-first reference organization
+
+CalculusGuide is a digital reference companion, not a conventional textbook. Organize material for direct consultation using searchable headings, navigation, contextual explanations and cross-references. Do not add end-of-chapter reviews, summaries, glossaries or cumulative chapter exercise sets. Place worked examples and practice alongside the relevant instructional sections. Preserve the existing unnumbered Foundations reference and its practice material.

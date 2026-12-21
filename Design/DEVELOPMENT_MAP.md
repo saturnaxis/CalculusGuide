@@ -2,7 +2,7 @@
 
 ## Current development: 0.1.10 — Chapter 1 source acceptance
 
-v0.1.10 packaged at source level. Sections 1.1–1.7 and chapter review are complete in source. Hosted strict build and rendered acceptance remain outstanding before the author-approved 0.2.00 transition; issue corrective minor releases if needed.
+v0.1.10 packaged at source level. Sections 1.1–1.7 are complete in source; the chapter review was removed in 0.1.10.08. Hosted strict build and rendered acceptance remain outstanding before the author-approved 0.2.00 transition; issue corrective minor releases if needed.
 
 ## Foundations minor releases
 
@@ -36,12 +36,12 @@ Minor release scope is flexible; do not skip verification. X.Y.ZZ uses Y = chapt
 | 0.1.06 | 1.5 Continuity: one-sided and interval continuity, IVT and EVT |
 | 0.1.07 | 1.6 Formal Definition of a Limit: epsilon-delta, one-sided and infinite variants as appropriate |
 | 0.1.08 | Mathematical Language and Context consistency passes (Foundations and Sections 1.1–1.6), followed by 1.7 Applications of Limits: physical models, instantaneous rates and limiting approximations; see ACTIVE_RELEASE.md |
-| 0.1.09 | Chapter review and cumulative practice (not an eighth numbered instructional section) |
+| 0.1.09 | Historical review and cumulative practice (removed in 0.1.10.08); interactive refinements retained |
 | 0.1.10 | Integrated mathematical, visual, accessibility and repository audit |
 | 0.1.11+ | Corrections as needed |
 | 0.2.00 | Verified Chapter 1 completion and transition to Chapter 2 |
 
-Only authored instructional sections enter the numbered TOC. Keep the review in an unnumbered arrangement that does not alter the seven instructional section numbers; decide the exact placement when it is authored.
+Only authored instructional sections enter the numbered TOC. Do not append chapter reviews, summaries, glossaries or cumulative chapter exercises; use section-level practice and searchable reference navigation.
 
 ## Main chapters, in development/publication order
 

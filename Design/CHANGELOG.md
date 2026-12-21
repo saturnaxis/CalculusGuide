@@ -8,6 +8,7 @@ Newest release first. Every minor and milestone version receives a concise title
 - Standardized Foundations quadrant references and expanded CI to discover all JavaScript regression suites.
 - Completed source repository audit; retained all figures, interactives and intentional prototypes.
 - Cumulative patch against packaged 0.1.09; strict build and rendered acceptance remain prerequisites for 0.2.00.
+- Corrective patch 0.1.10.08 removes the chapter review and its dedicated tests; adopts digital-first reference organization. Backtick admonitions and section practice retained.
 
 ## 0.1.09 — Chapter 1 review (2026-12-20)
 

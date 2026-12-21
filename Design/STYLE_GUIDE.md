@@ -61,3 +61,7 @@ Foundations uses native nested TOC sections under its unnumbered index; numbered
 Group collections of mathematical laws and identities by operation or mathematical family, following the Foundations trigonometric identities pattern: descriptive headings, brief interpretive prose, compact aligned equations, and adjacent applicability conditions. Use native heading hierarchy.
 
 Use backtick fences for MyST admonitions and nested directives. Use native directives for default titles, custom admonitions with semantic classes for descriptive titles, and no redundant Tip prefix. Outer fences must be longer than every enclosed backtick fence. Keep the colon_fence extension available for compatibility.
+
+### Digital-first reference organization
+
+CalculusGuide is a digital reference companion, not a conventional textbook. Organize material for direct consultation using searchable headings, navigation, contextual explanations and cross-references. Do not add end-of-chapter reviews, summaries, glossaries or cumulative chapter exercise sets. Place worked examples and practice alongside the relevant instructional sections. Preserve the existing unnumbered Foundations reference and its practice material.
