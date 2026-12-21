@@ -1,7 +1,7 @@
 (limits-laws)=
 ## Limit Laws and Analytical Methods
 
-Graphs and numerical tables help identify a possible limit, but analytical methods establish its value using known properties of functions. Rather than sample increasingly close inputs, we can combine simpler limits or rewrite an expression into a form whose limiting behavior is known. The algebraic methods reviewed in {ref}`Mathematical Foundations <foundations-algebra>` are especially useful here.
+Graphs and numerical tables help identify a possible limit, but analytical methods establish its value using known properties of functions. Rather than sample increasingly close inputs, we can combine simpler limits or rewrite an expression into a form whose limiting behavior is known. The algebraic methods reviewed in {ref}`algebraic methods <foundations-algebra>` are especially useful here.
 
 (limits-law-rules)=
 ### Limit laws

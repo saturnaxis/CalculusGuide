@@ -68,7 +68,7 @@ b&=r\sin\phi,& \phi_0&=\tan^{-1}\left(b/a\right)\quad\text{(before correction)}.
 \end{aligned}
 $$
 
-Apply the [quadrant corrections](trig-quadrants) to the inverse tangent, including the axis cases. All arguments differ by integer multiples of $2\pi$. For the principal convention $-\pi<\operatorname{Arg}z\le\pi$, subtract $2\pi$ from a corrected direction greater than $\pi$. At $z=0$ the argument is undefined.
+Apply the {ref}`quadrant corrections <trig-quadrants>` to the inverse tangent, including the axis cases. All arguments differ by integer multiples of $2\pi$. For the principal convention $-\pi<\operatorname{Arg}z\le\pi$, subtract $2\pi$ from a corrected direction greater than $\pi$. At $z=0$ the argument is undefined.
 
 (euler-form)=
 ### Euler's formula

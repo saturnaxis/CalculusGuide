@@ -2,6 +2,20 @@
 
 Newest release first. Every minor and milestone version receives a concise titled entry; chapter-transition milestones also receive a development narrative entry. Version format: X.Y.ZZ (two-digit minor).
 
+## 0.1.10 — Chapter 1 source acceptance and polish (2026-12-21)
+
+- Refined velocity terminology and measurement assumptions; improved figure descriptions, links and accessible slider values.
+- Standardized Foundations quadrant references and expanded CI to discover all JavaScript regression suites.
+- Completed source repository audit; retained all figures, interactives and intentional prototypes.
+- Cumulative patch against packaged 0.1.09; strict build and rendered acceptance remain prerequisites for 0.2.00.
+
+## 0.1.09 — Chapter 1 review (2026-12-20)
+
+- Added an unnumbered method-selection review and 14 cumulative exercises with a shared answer dropdown.
+- Independently audited review solutions and added mathematical regression tests.
+- Established visualization-first layout guidance; refined ten interactive layouts across the feedback and review passes.
+- Cumulative source patch includes 0.1.08.15; rendered acceptance deferred to author deployment verification.
+
 ## 0.1.08 — Applications of Limits (2026-12-20)
 
 - Completed Section 1.7 with five embedded examples, four worked problems and ten independent exercises.

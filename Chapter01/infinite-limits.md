@@ -71,7 +71,7 @@ The two-sided limit of $g$ does not exist, even as a signed infinite limit.
 :::::{tab-set}
 ::::{tab-item} Figure
 :::{figure} ../_static/figures/limits-poles.png
-:alt: Reciprocal powers on both sides of zero.
+:alt: The reciprocal 1/x diverges with opposite signs on the two sides of zero; 1/x² diverges positively on both sides.
 :width: 560px
 
 Odd and even reciprocal powers have different signed divergence. Finite samples illustrate, but do not prove, the limits.
@@ -79,8 +79,8 @@ Odd and even reciprocal powers have different signed divergence. Finite samples 
 ::::
 ::::{tab-item} Interactive demonstration
 ```{raw} html
-<iframe data-auto-size class="interactive-frame" src="../_static/interactives/limits-poles.html" title="Reciprocal powers on both sides of zero." loading="lazy"></iframe>
-<p><a href="../_static/interactives/limits-poles.html">Open the interactive separately</a>.</p>
+<iframe data-auto-size class="interactive-frame" src="../_static/interactives/limits-poles.html" title="Explore signed reciprocal divergence" loading="lazy"></iframe>
+<p><a href="../_static/interactives/limits-poles.html">Open separately: Explore signed reciprocal divergence</a>.</p>
 ```
 ::::
 :::::
@@ -482,7 +482,7 @@ The exact relative error decreases as the distance increases; the dashed line ma
 ::::{tab-item} Interactive demonstration
 ```{raw} html
 <iframe data-auto-size class="interactive-frame" src="../_static/interactives/limits-far-field.html" title="Relative force error versus normalized distance from a symmetric pair." loading="lazy"></iframe>
-<p><a href="../_static/interactives/limits-far-field.html">Open the interactive separately</a>.</p>
+<p><a href="../_static/interactives/limits-far-field.html">Open separately: Relative force error versus normalized distance from a symmetric pair</a>.</p>
 ```
 ::::
 :::::

@@ -38,7 +38,7 @@ A&=\sqrt{A_x^2+A_y^2},& \alpha_0&=\tan^{-1}\left(A_y/A_x\right)\quad\text{(befor
 \end{aligned}
 $$
 
-For a nonzero planar vector, apply the [quadrant corrections](trig-quadrants), including the axis cases; see {ref}`coordinate systems <foundations-coordinates>` and {ref}`applications of trigonometry <foundations-trig-applications>`.
+For a nonzero planar vector, apply the {ref}`quadrant corrections <trig-quadrants>`, including the axis cases; see {ref}`coordinate systems <foundations-coordinates>` and {ref}`applications of trigonometry <foundations-trig-applications>`.
 
 ### Addition and scaling
 

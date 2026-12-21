@@ -56,7 +56,7 @@ For the linear model, the open input neighborhood fits inside the output band wh
 ::::{tab-item} Interactive demonstration
 ```{raw} html
 <iframe data-auto-size class="interactive-frame" src="../_static/interactives/limits-epsilon-delta.html" title="Adjust epsilon and delta for a linear limit" loading="lazy"></iframe>
-<p><a href="../_static/interactives/limits-epsilon-delta.html">Open the interactive separately</a>.</p>
+<p><a href="../_static/interactives/limits-epsilon-delta.html">Open separately: Adjust epsilon and delta for a linear limit</a>.</p>
 ```
 ::::
 :::::
@@ -636,7 +636,7 @@ Every timing error strictly smaller than this threshold meets the position requi
 
 **9. Growth:** Find a positive threshold for $\displaystyle\lim_{x\to-\infty}x^2=+\infty$.
 
-**10. Measurement:** A constant speed of $3.0\,\mathrm{m/s}$ is exact. Does an inclusive timing error bound of $5.0\,\mathrm{ms}$ guarantee a position error strictly below $0.015\,\mathrm{m}$? If the timing standard deviation is $5.0\,\mathrm{ms}$, what is the position standard deviation?
+**10. Measurement:** A cart moves along a line with an exact constant velocity of $3.0\,\mathrm{m/s}$. Its initial position is exact. Does an inclusive timing error bound of $5.0\,\mathrm{ms}$ guarantee a position error strictly below $0.015\,\mathrm{m}$? If the timing standard deviation is $5.0\,\mathrm{ms}$, what is the position standard deviation?
 
 ```{dropdown} Answers
 :class-container: etamu-dropdown

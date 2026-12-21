@@ -11,6 +11,7 @@ if (typeof document !== 'undefined') {
   function draw(){
     const b=Number(slider.value)/100,m=momentum(b);
     document.getElementById('beta-out').textContent=b.toFixed(2);
+    slider.setAttribute('aria-valuetext',b.toFixed(2));
     const values=[['Classical p/(mc)',m.classical.toFixed(4)],['Relativistic p/(mc)',m.exact.toFixed(4)],['Momentum ratio',m.gamma.toFixed(4)],['Excess relative to classical',(100*m.classicalExcess).toFixed(3)+'%'],['Error relative to exact',(100*m.exactError).toFixed(3)+'%']];
     document.getElementById('stats').innerHTML=values.map(([label,value])=>`<span>${label}<strong>${value}</strong></span>`).join('')+(m.extended?'<span class="extension">At rest: ratio and errors are continuous extensions.</span>':'');
     for(const panel of [0,1]){

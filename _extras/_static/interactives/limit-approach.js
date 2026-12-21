@@ -10,6 +10,7 @@ if (typeof document !== 'undefined') {
   function render() {
     const s = limitSample(Number($('side').value), Number($('distance').value), $('assigned').value);
     $('distance-out').textContent = String(s.distance);
+    $('distance').setAttribute('aria-valuetext', String(s.distance));
     $('sample').setAttribute('cx', 40 + 70*s.x);
     $('sample').setAttribute('cy', 195 - 30*s.y);
     $('assigned-point').setAttribute('visibility', s.assigned === null ? 'hidden' : 'visible');

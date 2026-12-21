@@ -190,7 +190,7 @@ Classical and relativistic momentum agree in the low-speed limit. The two error 
 ::::{tab-item} Interactive demonstration
 ```{raw} html
 <iframe data-auto-size class="interactive-frame" src="../_static/interactives/limits-relativistic-regime.html" title="Classical and relativistic momentum comparison" loading="lazy"></iframe>
-<p><a href="../_static/interactives/limits-relativistic-regime.html">Open the interactive separately</a>.</p>
+<p><a href="../_static/interactives/limits-relativistic-regime.html">Open separately: Classical and relativistic momentum comparison</a>.</p>
 ```
 ::::
 :::::
@@ -260,7 +260,7 @@ Endpoint rectangles bound the mass of the rod. Their summed areas have units of 
 ::::{tab-item} Interactive demonstration
 ```{raw} html
 <iframe data-auto-size class="interactive-frame" src="../_static/interactives/limits-mass-sums.html" title="Nonuniform rod mass bounds" loading="lazy"></iframe>
-<p><a href="../_static/interactives/limits-mass-sums.html">Open the interactive separately</a>.</p>
+<p><a href="../_static/interactives/limits-mass-sums.html">Open separately: Nonuniform rod mass bounds</a>.</p>
 ```
 ::::
 :::::

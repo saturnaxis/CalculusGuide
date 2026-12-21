@@ -198,3 +198,24 @@ Author will verify on deployment; local rendered acceptance deferred. Repository
 
 ### 0.1.08.15 graph-first refinement
 Repository check passed (6 TOC pages), 23 Python tests and 13 JavaScript suites passed, including simulated DOM updates for all 196 slider states and reset. Actual browser rendering and strict Jupyter Book build remain unverified. Public VERSION unchanged.
+
+## 0.1.09.01 — Chapter review source pass
+
+Added unnumbered labeled review and 14 cumulative questions with one answer dropdown; chapter index links to review. Repository checker passed (VERSION 0.1.08, six TOC pages), 23 Python tests and all 13 Node suites passed. Existing section fragments and interactive assets unchanged. Jupyter Book executable unavailable; rendered review anchor, table, dropdown and numbering not verified. Independent mathematical audit scheduled for .02.
+
+## 0.1.09.02 — Review mathematical audit
+
+All 14 review answers confirmed analytically; selected justifications expanded. Repository validation (VERSION 0.1.08, six TOC pages), 30 Python tests and 13 Node suites passed. Seven new test methods cover all review items, including 100 rod subdivision states. No rendered build or browser verification; Jupyter Book executable unavailable. No handoff or deployment.
+
+
+## 0.1.09.03
+
+Source audit of 17 interactives; eight targeted layout refinements. Repository validation, 30 Python tests and 13 JS suites passed. Browser audit incomplete (file navigation blocked; inline fallback timed out). See INTERACTIVE-LAYOUT-AUDIT.md.
+
+## 0.1.09.04 — Cumulative release
+
+Repository validation at VERSION 0.1.09 (six TOC pages), 30 Python tests and 13 JavaScript suites passed. Public baseline checked against every entry in the 0.1.08 cumulative archive; sequential patch overlays verified before final documentation changes. Unit-circle refinement is CSS-only. Prior mathematical and source audits retained. Strict Jupyter Book build unavailable; browser and rendered acceptance deferred by author request. No deployment or handoff.
+
+## 0.1.10.04 — Final source packaging (2026-12-21)
+
+Reconstructed local baseline from prior passes; latest entries from all three 0.1.10 patches and untouched entries from the packaged 0.1.09 archive checked byte-for-byte. Repository validation, 35 Python tests and 13 JavaScript suites passed before and after final documentation updates. No new instructional or interactive changes in this pass. Jupyter Book executable unavailable; hosted strict build and rendered acceptance deferred. No fresh canonical GitHub checkout, deployment or agentic handoff. Cumulative archive contains the union of prior patch paths and final documentation changes; no deletion manifest needed.

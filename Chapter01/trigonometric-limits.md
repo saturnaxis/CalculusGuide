@@ -136,7 +136,7 @@ The oscillation remains between shrinking bounds. Sampling illustrates, but does
 ::::{tab-item} Interactive demonstration
 ```{raw} html
 <iframe data-auto-size class="interactive-frame" src="../_static/interactives/limits-squeeze.html" title="Oscillating function between positive and negative absolute value bounds." loading="lazy"></iframe>
-<p><a href="../_static/interactives/limits-squeeze.html">Open the interactive separately</a>.</p>
+<p><a href="../_static/interactives/limits-squeeze.html">Open separately: Oscillating function between positive and negative absolute value bounds</a>.</p>
 ```
 ::::
 :::::
@@ -383,7 +383,7 @@ Relative errors for four approximations; the horizontal line marks an illustrati
 ::::{tab-item} Interactive demonstration
 ```{raw} html
 <iframe data-auto-size class="interactive-frame" src="../_static/interactives/limits-small-angle-error.html" title="Logarithmic error plot for sine, tangent and two cosine approximations." loading="lazy"></iframe>
-<p><a href="../_static/interactives/limits-small-angle-error.html">Open the interactive separately</a>.</p>
+<p><a href="../_static/interactives/limits-small-angle-error.html">Open separately: Logarithmic error plot for sine, tangent and two cosine approximations</a>.</p>
 ```
 ::::
 :::::

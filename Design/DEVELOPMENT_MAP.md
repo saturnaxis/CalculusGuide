@@ -1,8 +1,8 @@
 # Development roadmap
 
-## Current development: 0.1.08 — Applications of Limits
+## Current development: 0.1.10 — Chapter 1 source acceptance
 
-v0.1.08 packaged at source level. Sections 1.1–1.7 are complete in source; chapter review is next. Rendered verification is deferred to author deployment.
+v0.1.10 packaged at source level. Sections 1.1–1.7 and chapter review are complete in source. Hosted strict build and rendered acceptance remain outstanding before the author-approved 0.2.00 transition; issue corrective minor releases if needed.
 
 ## Foundations minor releases
 

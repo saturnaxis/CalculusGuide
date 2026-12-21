@@ -21,7 +21,7 @@ R_y&=R\sin\theta,& \theta_0&=\tan^{-1}\left(R_y/R_x\right)\quad\text{(before cor
 \end{aligned}
 $$
 
-The inverse direction is defined only for $R>0$. Apply the [quadrant corrections](trig-quadrants), including the axis cases.
+The inverse direction is defined only for $R>0$. Apply the {ref}`quadrant corrections <trig-quadrants>`, including the axis cases.
 
 The signs of the two components determine the quadrant. A compass bearing, measured clockwise from north, is a different angle convention: with $x$ east and $y$ north, a bearing $\beta$ gives $R_x=R\sin\beta$, $R_y=R\cos\beta$. Identify the reference axis before applying a formula.
 
@@ -206,7 +206,7 @@ R&=\sqrt{C^2+D^2},& C&=R\cos\delta,\\
 \end{aligned}
 $$
 
-The phase formula requires $R>0$. Apply the [quadrant corrections](trig-quadrants) to the coefficient pair $(C,D)$. The cosine difference identity then gives
+The phase formula requires $R>0$. Apply the {ref}`quadrant corrections <trig-quadrants>` to the coefficient pair $(C,D)$. The cosine difference identity then gives
 
 $$
 q(\theta)=R\cos(\theta-\delta).

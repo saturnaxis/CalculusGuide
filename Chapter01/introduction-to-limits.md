@@ -125,7 +125,7 @@ Change the side, distance and assigned value. The sample approaches 4 from eithe
 
 ```{raw} html
 <iframe data-auto-size class="interactive-frame" src="../_static/interactives/limit-approach.html" title="Approaching a limit from either side" loading="lazy"></iframe>
-<p><a href="../_static/interactives/limit-approach.html">Open the interactive separately</a>.</p>
+<p><a href="../_static/interactives/limit-approach.html">Open separately: Approaching a limit from either side</a>.</p>
 ```
 ::::
 :::::
@@ -221,14 +221,14 @@ The distinction matters in physical modeling. At an idealized abrupt change in a
 
 
 :::{figure} ../_static/figures/limits-unbounded.png
-:alt: Both branches of one over x squared rise toward zero input.
+:alt: Both branches of 1/x² rise without bound as x approaches zero from either side.
 :width: 560px
 
 The outputs grow without bound as the input approaches zero.
 :::
 
 :::{figure} ../_static/figures/limits-oscillation.png
-:alt: Persistent oscillations above and shrinking oscillations below.
+:alt: Upper graph: persistent oscillations between −1 and 1. Lower graph: oscillations with amplitude tending to zero.
 :width: 560px
 
 Only the lower curve has amplitude tending to zero.
@@ -302,7 +302,7 @@ Let $f(x)=x+1$ for $x<2$ and $f(x)=kx-1$ for $x\ge2$. Find $k$ so the two-sided 
 The left-hand limit is 3 and the right-hand limit is $2k-1$. Equating gives $2k-1=3$, hence $k=2$. The common limit is 3.
 ```
 
-**4. Instantaneous speed**
+**4. Instantaneous velocity**
 
 A particle has position $s(t)=Bt^2+Ct$, with $B=3\,\mathrm{m/s^2}$ and $C=-2\,\mathrm{m/s}$. Find its instantaneous velocity at $t=2\,\mathrm{s}$ using a difference quotient.
 

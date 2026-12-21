@@ -4,7 +4,7 @@ function farError(r){return 100*Math.expm1(1.5*Math.log1p(1/r**2));}
 if(typeof module!=='undefined')module.exports={poleSample,farError};
 if(typeof document!=='undefined')document.addEventListener('DOMContentLoaded',()=>{
  const mode=document.body.dataset.mode, slider=document.getElementById('distance'), side=document.getElementById('side'), power=document.getElementById('power'), stats=document.getElementById('stats'), plot=document.getElementById('plot');
- function update(){const u=Number(slider.value)/100, pole=mode==='pole', d=pole?10**(-3*u):10**(2*u), n=Number(power?.value||1), s=Number(side?.value||1), sample=poleSample(d,s,n); document.getElementById('distance-out').textContent=d.toPrecision(4);
+ function update(){const u=Number(slider.value)/100, pole=mode==='pole', d=pole?10**(-3*u):10**(2*u), n=Number(power?.value||1), s=Number(side?.value||1), sample=poleSample(d,s,n); document.getElementById('distance-out').textContent=d.toPrecision(4); slider.setAttribute('aria-valuetext',d.toPrecision(4));
  const X=x=>pole?170+45*x:40+135*Math.log10(x), Y=y=>pole?100-10*y:30+40*(2-Math.log10(y));
  const paths=pole?[-1,1].map(sign=>Array.from({length:300},(_,i)=>{const x=sign*(.001+2.999*i/299);return `${X(x)},${Y(1/x**n)}`;})): [Array.from({length:300},(_,i)=>{const r=10**(2*i/299);return `${X(r)},${Y(farError(r))}`;})];
  const px=X(pole?sample.x:d), py=Y(pole?sample.y:farError(d));

@@ -51,7 +51,7 @@ y&=\rho\sin\phi, & \phi_0&=\tan^{-1}\left(y/x\right)\quad\text{(before correctio
 \end{aligned}
 $$
 
-At $\rho=0$, the azimuth is undefined. Otherwise choose a principal value, for instance $0\le\phi<2\pi$. Apply the [quadrant corrections](trig-quadrants), including the axis cases.
+At $\rho=0$, the azimuth is undefined. Otherwise choose a principal value, for instance $0\le\phi<2\pi$. Apply the {ref}`quadrant corrections <trig-quadrants>`, including the axis cases.
 :::
 
 Polar curves sometimes allow signed radial values: $(-\rho,\phi)$ represents the same point as $(\rho,\phi+\pi)$. Here use the nonnegative radial convention. A circle centered at the origin is simply $\rho=a$. The line $y=x$ contains two opposite directions, $\phi=\pi/4$ and $5\pi/4$, as well as the origin.
@@ -107,7 +107,7 @@ z&=r\cos\theta, & \phi_0&=\tan^{-1}\left(y/x\right)\quad\text{(before correction
 \end{aligned}
 $$
 
-Apply the [quadrant corrections](trig-quadrants) to the azimuth. The inverse polar-angle formula requires $r>0$. At the origin both angles are undefined; on the nonzero $z$-axis the azimuth is undefined. On the positive axis $\theta=0$; on the negative axis $\theta=\pi$.
+Apply the {ref}`quadrant corrections <trig-quadrants>` to the azimuth. The inverse polar-angle formula requires $r>0$. At the origin both angles are undefined; on the nonzero $z$-axis the azimuth is undefined. On the positive axis $\theta=0$; on the negative axis $\theta=\pi$.
 :::
 
 A sphere centered at the origin is $r=a$. A cone about the positive $z$-axis has constant $\theta$ with $0<\theta<\pi/2$. The equatorial plane away from the origin has $\theta=\pi/2$. Latitude $\lambda$ measured north from that plane corresponds to $\theta=\pi/2-\lambda$.

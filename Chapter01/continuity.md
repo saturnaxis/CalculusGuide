@@ -73,7 +73,7 @@ With this choice the three continuity conditions hold at the joining point. Each
 :::::{tab-set}
 ::::{tab-item} Figure
 :::{figure} ../_static/figures/limits-piecewise-continuity.png
-:alt: Matching and mismatched one-sided values at zero.
+:alt: Two piecewise linear graphs compare equal and unequal one-sided limits at zero.
 :width: 560px
 
 For the separate model $f(x)=x+2$ for $x<0$ and $f(x)=x+2+c$ for $x\ge0$, compare matching and mismatched one-sided values at zero.
@@ -81,8 +81,8 @@ For the separate model $f(x)=x+2$ for $x<0$ and $f(x)=x+2+c$ for $x\ge0$, compar
 ::::
 ::::{tab-item} Interactive demonstration
 ```{raw} html
-<iframe data-auto-size class="interactive-frame" src="../_static/interactives/limits-piecewise-continuity.html" title="Matching and mismatched one-sided values at zero." loading="lazy"></iframe>
-<p><a href="../_static/interactives/limits-piecewise-continuity.html">Open the interactive separately</a>.</p>
+<iframe data-auto-size class="interactive-frame" src="../_static/interactives/limits-piecewise-continuity.html" title="Adjust the right branch offset to test continuity" loading="lazy"></iframe>
+<p><a href="../_static/interactives/limits-piecewise-continuity.html">Open separately: Adjust the right branch offset to test continuity</a>.</p>
 ```
 ::::
 :::::
@@ -356,8 +356,8 @@ A sign-changing bracket for the cubic after two halvings.
 ::::
 ::::{tab-item} Interactive demonstration
 ```{raw} html
-<iframe data-auto-size class="interactive-frame" src="../_static/interactives/limits-bisection.html" title="A sign-changing bracket for the cubic after two halvings." loading="lazy"></iframe>
-<p><a href="../_static/interactives/limits-bisection.html">Open the interactive separately</a>.</p>
+<iframe data-auto-size class="interactive-frame" src="../_static/interactives/limits-bisection.html" title="Explore root bracketing by bisection" loading="lazy"></iframe>
+<p><a href="../_static/interactives/limits-bisection.html">Open separately: Explore root bracketing by bisection</a>.</p>
 ```
 ::::
 :::::
