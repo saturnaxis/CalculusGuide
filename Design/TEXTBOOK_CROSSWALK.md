@@ -63,3 +63,17 @@ Author decision: expand the Preamble trigonometry into three pages, including a 
 | Finite sums and products | OpenStax V1 integration sums and V2 sequences/series (finite algebra preview) | discrete center of mass, work, samples |
 
 Topical locators only; formal limits, integration, series and spatial vector calculus are deferred to the numbered chapters. Physics spherical convention is explicitly defined; do not assume other texts use the same angle notation.
+
+## Chapter 2 approved section-level scope (0.2.01.01)
+
+| Guide | OpenStax V1 topic locator | Boundary |
+|---|---|---|
+| 2.1 The Derivative | 3.1–3.2 | Limit definition, notation, differentiability; no rule-dependent exercises in final section |
+| 2.2 Basic Differentiation Rules | 3.3 | Constant, power, sum, product, quotient |
+| 2.3 Derivatives of Trigonometric Functions | 3.5 | Six trig derivatives; radians and Chapter 1 limits |
+| 2.4 The Chain Rule | 3.6, preview 3.9 | Composite functions; concise exp/log derivative previews |
+| 2.5 Implicit Differentiation | 3.8, preview 3.7 | Implicit slopes; inverse preview only |
+| 2.6 Higher-Order Derivatives | 3.2–3.4 | Repeated derivatives and physical meaning |
+| 2.7 Differentiation in Physics | 3.4 | Physical rates and units, not optimization or related-rate methods |
+
+LH&E Chapter 2 and Stewart late-transcendental Chapter 2 remain chapter-level locators; exact edition-specific section numbers are not asserted. OpenStax locators follow the established V1 chapter mapping and should be checked against the supplied edition during drafting. Chapter 5 retains full exp/log, inverse, inverse trig, hyperbolic calculus and logarithmic differentiation. Chapter 3 retains derivative-based applications (including related rates, extrema and linearization); Chapter 7 retains full L’Hôpital treatment. No change to the 15-chapter sequence.

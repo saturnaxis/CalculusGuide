@@ -1,7 +1,8 @@
 (derivative)=
-# 2. The derivative
+## The Derivative
 
-## Average and instantaneous rates of change
+(derivative-rates)=
+### Average and instantaneous rates of change
 
 Let $f$ be a real-valued function defined on an interval containing $x$. For a nonzero increment $h$ within the domain, the average rate of change between $x$ and $x+h$ is
 
@@ -29,7 +30,8 @@ $$
 
 A function can be continuous without being differentiable. For example, $|x|$ has slopes $-1$ and $+1$ on the two sides of $x=0$. The slope there is not uniquely defined.
 
-## Secant to tangent
+(derivative-secant)=
+### Secant to tangent
 
 For $f(x)=x^2$, the difference quotient simplifies to $2x+h$. At $x=1$, the secant slope is therefore $2+h$, and the tangent slope is $2$. The following graph lets you change $h$ without ever dividing by zero. Move toward zero from either side and compare the slopes.
 
@@ -45,7 +47,8 @@ For $f(x)=x^2$, the difference quotient simplifies to $2x+h$. At $x=1$, the seca
 
 Without the interactive, compare $h=-1,-0.1,0.1,1$: the respective secant slopes are $1,1.9,2.1,3$; the limiting slope is $2$.
 
-## Worked examples
+(derivative-examples)=
+### Worked examples
 
 ```{admonition} Example 2.1 — A derivative from its definition
 :class: example
@@ -75,7 +78,8 @@ $$
 If $s_0=2\,\mathrm{m}$, $v_0=3\,\mathrm{m\,s^{-1}}$, and $a=-1\,\mathrm{m\,s^{-2}}$, then at $t=2\,\mathrm{s}$, the velocity is $1\,\mathrm{m\,s^{-1}}$ and the acceleration is $-1\,\mathrm{m\,s^{-2}}$. The cart is still moving in the positive direction but slowing down.
 ```
 
-## Reference formulas
+(derivative-formulas)=
+### Reference formulas
 
 ```{admonition} Basic differentiation
 :class: formula
@@ -90,7 +94,8 @@ If $s_0=2\,\mathrm{m}$, $v_0=3\,\mathrm{m\,s^{-1}}$, and $a=-1\,\mathrm{m\,s^{-2
 The rules apply where the constituent functions are differentiable. Further rules and proofs will be developed in this chapter.
 ```
 
-## Practice problems
+(derivative-practice)=
+### Practice problems
 
 ```{admonition} Exercises 2.1–2.5
 :class: exercise
@@ -113,7 +118,8 @@ The rules apply where the constituent functions are differentiable. Further rule
 ```
 
 
-## Further viewing
+(derivative-viewing)=
+### Further viewing
 
 ````{admonition} Watch — The paradox of the derivative
 :class: watch-video

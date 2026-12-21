@@ -227,3 +227,7 @@ Removed the chapter review and its seven dedicated test methods; added a referen
 # Verification — 0.2.00 (prepared)
 
 Repository metadata, 31 Python tests and 13 JavaScript suites passed on reconstructed source. Chapter 1 and Foundations unchanged. Strict Jupyter Book build and rendered acceptance pending; see RELEASE-0.2.00.md.
+
+## 0.2.01.01 — Infrastructure
+
+Author confirmed Chapter 1 rendered acceptance on 2026-12-21. Supplied 0.2.00 archive baseline passed repository validation and 31 Python tests. Updated source passes repository validation (7 TOC pages), 32 Python tests and all 13 Node suites. Derivative instructional body and existing media unchanged; only headings and labels changed. Strict Jupyter Book build and post-build checks unavailable locally; native numbering remains to be verified on deployment. No handoff or deployment.

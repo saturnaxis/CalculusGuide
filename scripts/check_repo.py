@@ -176,7 +176,15 @@ def main():
         assert "[Differentiation](Chapter02/index.md)" in (book / "home.md").read_text(encoding="utf-8")
     else:
         assert "Chapter02/index" not in seen
-    assert "Chapter02/derivatives" not in seen, "Prototype must not be a separate published page"
+    assert "Chapter02/derivatives" not in seen, "Section fragment must not be a separate published page"
+    if int(version.split(".")[1]) >= 2:
+        index = (book / "Chapter02/index.md").read_text(encoding="utf-8")
+        section = (book / "Chapter02/derivatives.md").read_text(encoding="utf-8")
+        assert count_include(index, "derivatives.md") == 1
+        assert section.startswith("(derivative)=\n## The Derivative\n")
+        assert len(re.findall(r"^## ", section, re.M)) == 1
+        assert not re.search(r"^# ", section, re.M)
+        assert "[The Derivative](#derivative)" in index
     for page in ("index", "numbers", "algebra", "equations", "functions", "polynomials-rationals", 'exponentials-logarithms', 'trigonometric-functions', 'trigonometric-identities', 'trigonometric-applications', 'analytic-geometry', 'coordinate-systems', 'vectors', 'complex-numbers', 'sums-products', 'mathematical-modeling', 'dimensional-analysis', 'approximations', 'cumulative-practice'):
         if page == "index":
             assert f"Preamble/Foundations/{page}" in seen

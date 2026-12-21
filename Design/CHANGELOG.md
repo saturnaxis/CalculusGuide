@@ -7,6 +7,7 @@ Newest release first. Every minor and milestone version receives a concise title
 - Prepare Chapter 2 introduction and numbered navigation; retain unpublished derivative prototype.
 - Preserve Chapter 1 and Foundations; source acceptance only, hosted rendered acceptance pending.
 - Provide milestone archives and Chapter 2 handoff.
+- Internal 0.2.01.01: record author-confirmed Chapter 1 rendered acceptance; approve Chapter 2 scope and include derivative prototype. VERSION unchanged.
 
 ## 0.1.10 — Chapter 1 source acceptance and polish (2026-12-21)
 

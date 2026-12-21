@@ -65,3 +65,5 @@ See RELEASE-0.2.00.md for actual source checks and remaining hosted acceptance r
 ### Continuation
 
 Begin 0.2.01 using CHAPTER02_HANDOFF.md and reconcile the proposed roadmap with the existing crosswalk.
+
+**Acceptance update (2026-12-21):** Chapter 1 rendered acceptance confirmed by the author. Chapter 2 sequence approved in 0.2.01.01; see SECTION-2.1-PLAN.md.

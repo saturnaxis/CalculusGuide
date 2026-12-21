@@ -17,7 +17,7 @@ class LocalResources(HTMLParser):
 
 class RepositoryIntegrity(unittest.TestCase):
     def test_public_references(self):
-        pages = list((ROOT/'Preamble').rglob('*.md')) + list((ROOT/'Chapter01').glob('*.md')) + [ROOT/'home.md', ROOT/'references.md'] + list((ROOT/'Chapter02').glob('index.md'))
+        pages = list((ROOT/'Preamble').rglob('*.md')) + list((ROOT/'Chapter01').glob('*.md')) + [ROOT/'home.md', ROOT/'references.md'] + list((ROOT/'Chapter02').glob('*.md'))
         texts = {p: p.read_text(encoding='utf-8') for p in pages}
         labels = Counter(label for text in texts.values() for label in re.findall(r'^\(([^)]+)\)=$', text, re.M))
         self.assertTrue(all(n == 1 for n in labels.values()))
@@ -78,3 +78,16 @@ class RepositoryIntegrity(unittest.TestCase):
                 text = page.read_text(encoding='utf-8')
                 self.assertIsNone(re.search(r'^(?:#{1,6}\s+|`{3,}\{admonition\}\s+)(?:Chapter (?:review|summary|glossary)|Glossary|Cumulative chapter practice)\b', text, re.M | re.I), page)
 
+    def test_derivative_section_infrastructure(self):
+        from check_repo import count_include
+        chapter = ROOT / 'Chapter02'
+        index = (chapter / 'index.md').read_text(encoding='utf-8')
+        section = (chapter / 'derivatives.md').read_text(encoding='utf-8')
+        self.assertEqual(count_include(index, 'derivatives.md'), 1)
+        self.assertTrue(section.startswith('(derivative)=\n## The Derivative\n'))
+        self.assertEqual(len(re.findall(r'^## ', section, re.M)), 1)
+        self.assertNotRegex(section, r'(?m)^# ')
+        self.assertIn('[The Derivative](#derivative)', index)
+        self.assertIn('../_static/interactives/secant-tangent.html', section)
+        for match in re.finditer(r'^### ', section, re.M):
+            self.assertRegex(section[:match.start()], r'\(derivative-[^)]*\)=\n$')

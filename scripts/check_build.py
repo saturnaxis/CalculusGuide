@@ -91,6 +91,11 @@ def main():
     if int(read_version().split(".")[1]) >= 2:
         chapter2 = BeautifulSoup((base / "Chapter02/index.html").read_text(encoding="utf-8"), "html.parser")
         assert chapter2.select_one("article.bd-article #chapter-differentiation")
+        section = chapter2.select_one("article.bd-article #derivative")
+        assert section is not None, "Missing derivative section"
+        title = section.find("h2")
+        assert title and title.select_one(".section-number").get_text(strip=True).rstrip(".") == "2.1"
+        assert section.select_one('iframe[src="../_static/interactives/secant-tangent.html"]')
         home2 = BeautifulSoup((base / "home.html").read_text(encoding="utf-8"), "html.parser")
         assert home2.select_one('article.bd-article a[href="Chapter02/index.html"]')
     for excluded in ("Design", "scripts", "media", "book", "README.html", "LICENSE.html"):

@@ -1,4 +1,4 @@
-# Proposed table of contents
+# Planned table of contents
 
 The following is the canonical planned sequence, informed by Larson's traditional organization and broadened by OpenStax. Chapters are assigned stable numbers; the public TOC lists only existing pages in sequence. The Preamble and references are unnumbered. Main calculus parts use continuous automatic numbering.
 
@@ -6,7 +6,7 @@ The following is the canonical planned sequence, informed by Larson's traditiona
 |---|---|
 | Preamble — Mathematical Foundations | Numbers and mathematical notation; algebraic methods; equations and inequalities; functions and graphs; polynomial and rational functions; exponential and logarithmic functions; trigonometric functions; trigonometric identities (dedicated reference); applications of trigonometry; analytic geometry; coordinate systems; vector algebra; complex numbers and Euler form; finite sums and products; mathematical modeling; dimensional analysis; approximations and limiting behavior; cumulative practice |
 | 1. Limits and Continuity | Introduction to Limits; Limit Laws and Analytical Methods; Trigonometric Limits and the Squeeze Theorem; Infinite Limits and Limits at Infinity; Continuity (IVT and EVT); Formal Definition of a Limit; Applications of Limits |
-| 2. Differentiation | Secant and tangent; limit definition; differentiability and continuity; power, product and quotient rules; chain rule; derivatives of trig functions; implicit differentiation; higher derivatives; position, velocity and acceleration |
+| 2. Differentiation | 2.1 The Derivative; 2.2 Basic Differentiation Rules; 2.3 Derivatives of Trigonometric Functions; 2.4 The Chain Rule (brief exponential/logarithmic previews); 2.5 Implicit Differentiation (brief inverse preview); 2.6 Higher-Order Derivatives; 2.7 Differentiation in Physics |
 | 3. Applications of derivatives | Related rates; extrema and critical points; Rolle and mean-value theorems; first/second derivative tests; curve sketching; optimization; linear approximation and differentials; Newton's method; error propagation preview |
 | 4. Integration | Antiderivatives; sums and definite integrals; net change; Fundamental Theorem; substitution; average value; numerical estimates preview |
 | 5. Transcendental and inverse functions | Calculus of exponential/log functions; calculus of inverse functions and inverse trig; hyperbolic functions; log differentiation; growth/decay; L'Hôpital's rule preview |

@@ -11,4 +11,7 @@ $$
 
 The derivative has units of position divided by time. Differentiation rules provide systematic ways to evaluate such limits for many functions without evaluating a difference quotient each time. Subsequent sections will develop these rules, composite and implicit differentiation, higher-order derivatives and physical applications.
 
-The instructional sections of this chapter will be added as they are developed.
+Begin with [The Derivative](#derivative).
+
+```{include} derivatives.md
+```

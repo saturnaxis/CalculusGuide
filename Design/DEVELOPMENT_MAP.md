@@ -1,8 +1,8 @@
 # Development roadmap
 
-## Current development: 0.2.00 — Differentiation milestone preparation
+## Current development: 0.2.01 — The Derivative
 
-Chapter 1 is complete at source level. Hosted strict build and rendered acceptance remain outstanding; confirm before publishing the prepared milestone. Chapter 2 introduction is authored; the prototype remains unpublished.
+Chapter 1 is accepted as complete based on author-confirmed rendered verification (2026-12-21). Chapter 2 development begins with 0.2.01.01; see SECTION-2.1-PLAN.md. Public VERSION remains 0.2.00 during internal passes.
 
 ## Foundations minor releases
 
@@ -43,21 +43,21 @@ Minor release scope is flexible; do not skip verification. X.Y.ZZ uses Y = chapt
 
 Only authored instructional sections enter the numbered TOC. Do not append chapter reviews, summaries, glossaries or cumulative chapter exercises; use section-level practice and searchable reference navigation.
 
-## Chapter 2 — Differentiation (proposed sequence)
+## Chapter 2 — Differentiation (approved sequence)
 
 | Release | Scope |
 |---|---|
 | 0.2.00 | Chapter opening and infrastructure |
 | 0.2.01 | The derivative |
 | 0.2.02 | Basic differentiation rules |
-| 0.2.03 | Trigonometric, exponential and logarithmic derivatives |
-| 0.2.04 | Chain rule |
-| 0.2.05 | Implicit and inverse differentiation |
+| 0.2.03 | Derivatives of trigonometric functions |
+| 0.2.04 | Chain rule; concise exponential/logarithmic previews |
+| 0.2.05 | Implicit differentiation; inverse differentiation preview |
 | 0.2.06 | Higher-order derivatives |
-| 0.2.07 | Applications of differentiation in physics |
+| 0.2.07 | Differentiation in physics |
 | 0.2.08 | Chapter-wide acceptance |
 
-Reconcile the scope of 2.3 and 2.5 with the existing Chapter 5 plan and textbook crosswalk before authoring; avoid duplicating full treatments. This sequence is provisional.
+Approved 2026-12-21. Chapter 5 owns full transcendental and inverse calculus, including logarithmic differentiation. Chapter 3 owns optimization, related rates, linearization and other derivative-based methods; Chapter 7 owns the full treatment of L’Hôpital’s rule. Chapter 2 previews are limited to immediate prerequisites and physical interpretation. See TEXTBOOK_CROSSWALK.md and SECTION-2.1-PLAN.md.
 
 ## Main chapters, in development/publication order
 

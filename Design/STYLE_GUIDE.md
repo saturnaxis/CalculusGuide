@@ -36,7 +36,7 @@ Start from SECTION_TEMPLATE.md. Verify references using the crosswalk, write ori
 
 ## Unified style (0.0.02)
 
-Keep original PHYS 2425 custom.css unchanged. figures.css adds ModernPhysics-inspired wide/tall figures and SPOCK-inspired equation overflow and layout refinements. media.css separates teal interactive and purple video/animation callouts from blue/gold mathematics. Shared interactive.css is loaded only inside standalone frames. See STYLE_DEMO.md for a private presentation fixture; the unpublished derivative prototype demonstrates the original media pattern. The Foundations functions page demonstrates live responsive media.
+Keep original PHYS 2425 custom.css unchanged. figures.css adds ModernPhysics-inspired wide/tall figures and SPOCK-inspired equation overflow and layout refinements. media.css separates teal interactive and purple video/animation callouts from blue/gold mathematics. Shared interactive.css is loaded only inside standalone frames. See STYLE_DEMO.md for a private presentation fixture; the original derivative prototype (now included in Chapter 2) demonstrates the original media pattern. The Foundations functions page demonstrates live responsive media.
 
 In 0.0.03 standalone interactive assets move to _extras/_static/interactives and are copied via html_extra_path. This retains their public URLs while preventing Jupyter Book from injecting iframe-specific CSS/JS into the main page.
 

@@ -31,3 +31,5 @@ Update the specific source-of-truth document when a decision changes. Never sile
 ## Repository publication
 
 Publish the CalculusGuide folder to saturnaxis/CalculusGuide on main; enable Settings → Pages → GitHub Actions. Run scripts/check_repo.py, unit tests and strict Jupyter Book build before pushing. Root README remains reader-facing.
+
+Current Section 2.1 implementation plan: [SECTION-2.1-PLAN.md](SECTION-2.1-PLAN.md).
