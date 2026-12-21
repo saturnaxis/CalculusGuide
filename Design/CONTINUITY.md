@@ -4,7 +4,7 @@ Start each work cycle by reading VERSION, Design/CHANGELOG.md, DEVELOPMENT_MAP.m
 
 As of 0.0.05 the repository root is also the Jupyter Book root, containing VERSION, _config.yml, _toc.yml, home.md and public content folders. The old book/ wrapper is retired; see MIGRATION-0.0.05.md. All development documents live in Design/ and must not be in public navigation. Original upstream CSS stays separate. Reuse shared assets rather than copy/existing chapter repetition. Do not package source textbook PDFs.
 
-Current release: 0.1.10 (source packaged), with corrective patches through 0.1.10.08. Sections 1.1–1.7 complete in source; chapter review removed under the digital-first reference principle. Next: verify hosted build and rendered acceptance against CHAPTER01-ACCEPTANCE-AUDIT.md; correct any findings in a further minor release before author-approved 0.2.00. No deployment performed.
+Current release: 0.2.00 prepared milestone. Chapter 1 source complete; hosted acceptance pending. Chapter 2 introduction published only upon deployment; prototype retained. See CHAPTER02_HANDOFF.md. No deployment performed.
 
 All source ZIPs and changed-files ZIPs extract directly into the repository root (no CalculusGuide/ wrapper); see RELEASE_PROTOCOL.md and scripts/package_source.py. Resolve repository paths relative to the checkout root regardless of its directory name.
 

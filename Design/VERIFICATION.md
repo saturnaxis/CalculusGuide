@@ -223,3 +223,7 @@ Reconstructed local baseline from prior passes; latest entries from all three 0.
 ## 0.1.10.08 — Digital-first reference organization
 
 Removed the chapter review and its seven dedicated test methods; added a reference-organization regression test. Repository validation (six TOC pages), 31 Python tests and 13 JavaScript suites passed. All seven section fragments and Foundations files unchanged. Required deletions are listed in DELETE-0.1.10.08.md. Reconstructed baseline from retained archives; Jupyter Book unavailable, rendered acceptance pending. No deployment or handoff.
+
+# Verification — 0.2.00 (prepared)
+
+Repository metadata, 31 Python tests and 13 JavaScript suites passed on reconstructed source. Chapter 1 and Foundations unchanged. Strict Jupyter Book build and rendered acceptance pending; see RELEASE-0.2.00.md.

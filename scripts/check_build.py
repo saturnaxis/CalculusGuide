@@ -87,8 +87,12 @@ def main():
     base = Path(sys.argv[1]).resolve() if len(sys.argv)>1 else ROOT / "_build/html"
     for name in ("index.html", "home.html", "Preamble/Foundations/index.html", "_static/custom.css", "_static/calculus.css", "_static/figures.css", "_static/media.css", "_static/frame-size.js", "_static/interactives/interactive.css", "_static/interactives/measure-frame.js", "_static/interactives/secant-tangent.html", "_static/interactives/secant-tangent.js", "_static/interactives/function-transform.html", "_static/interactives/function-transform.css", "_static/interactives/function-transform.js", "_static/figures/polynomial-rational.png", '_static/interactives/unit-circle.html', '_static/interactives/sinusoid.html', '_static/interactives/beats.html', '_static/interactives/trigonometry.js', '_static/interactives/trigonometry.css', '_static/figures/exp-log.png', '_static/figures/trig-six-functions.png', '_static/figures/trig-rotations.png', '_static/figures/conic-sections.png', '_static/interactives/vector-addition.html', '_static/interactives/complex-product.html', '_static/interactives/algebra-planes.js', '_static/interactives/algebra-planes.css'):
         assert (base / name).is_file(), f"Missing build output: {name}"
-    if int(read_version().split(".")[1]) < 2:
-        assert not (base / "Chapter02/derivatives.html").exists(), "Chapter 2 draft published before its chapter"
+    assert not (base / "Chapter02/derivatives.html").exists(), "Prototype published separately"
+    if int(read_version().split(".")[1]) >= 2:
+        chapter2 = BeautifulSoup((base / "Chapter02/index.html").read_text(encoding="utf-8"), "html.parser")
+        assert chapter2.select_one("article.bd-article #chapter-differentiation")
+        home2 = BeautifulSoup((base / "home.html").read_text(encoding="utf-8"), "html.parser")
+        assert home2.select_one('article.bd-article a[href="Chapter02/index.html"]')
     for excluded in ("Design", "scripts", "media", "book", "README.html", "LICENSE.html"):
         assert not (base / excluded).exists(), f"Non-public repo content leaked: {excluded}"
     # Verify actual rendered chapter/section numbering, including future parts.

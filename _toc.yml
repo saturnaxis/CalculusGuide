@@ -11,6 +11,7 @@ parts:
     numbered: true
     chapters:
       - file: Chapter01/index
+      - file: Chapter02/index
   - caption: Reference
     numbered: false
     chapters:

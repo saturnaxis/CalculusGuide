@@ -170,8 +170,13 @@ def main():
         assert re.findall(r"^(\d+)\. ", answers, re.M) == [str(i) for i in range(1, 11)]
         home = (book / "home.md").read_text(encoding="utf-8")
         assert "[Limits and Continuity](Chapter01/index.md)" in home, "Missing Chapter 1 home link"
-    if int(version.split(".")[1]) < 2:
-        assert "Chapter02/derivatives" not in seen, "Chapter 2 draft must remain unpublished"
+    if int(version.split(".")[1]) >= 2:
+        assert parts[1]["chapters"][1]["file"] == "Chapter02/index"
+        assert (book / "Chapter02/index.md").read_text(encoding="utf-8").startswith("(chapter-differentiation)=\n# Differentiation\n")
+        assert "[Differentiation](Chapter02/index.md)" in (book / "home.md").read_text(encoding="utf-8")
+    else:
+        assert "Chapter02/index" not in seen
+    assert "Chapter02/derivatives" not in seen, "Prototype must not be a separate published page"
     for page in ("index", "numbers", "algebra", "equations", "functions", "polynomials-rationals", 'exponentials-logarithms', 'trigonometric-functions', 'trigonometric-identities', 'trigonometric-applications', 'analytic-geometry', 'coordinate-systems', 'vectors', 'complex-numbers', 'sums-products', 'mathematical-modeling', 'dimensional-analysis', 'approximations', 'cumulative-practice'):
         if page == "index":
             assert f"Preamble/Foundations/{page}" in seen

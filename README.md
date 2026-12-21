@@ -4,7 +4,7 @@
 
 Billy Quarles · East Texas A&M University
 
-A traditional calculus textbook and reference for students of physics, with mathematical derivations, worked examples, practice problems, interactive figures and supplementary videos. The book is being published chapter by chapter.
+A digital calculus reference companion for students of physics, with mathematical derivations, worked examples, practice problems, interactive figures and supplementary videos. The book is being published chapter by chapter.
 
 [Read the book online](https://saturnaxis.github.io/CalculusGuide/)
 
@@ -13,6 +13,8 @@ Companion texts: [Introductory Physics](https://saturnaxis.github.io/IntroPhysic
 ## Available material
 
 The unnumbered Mathematical Foundations provides precalculus review and reference exercises. Chapter 1, *Limits and Continuity*, covers introduction to limits, limit laws and analytical methods, trigonometric limits and the Squeeze Theorem (including small-angle approximations), infinite limits and limits at infinity (including asymptotes and physical model accuracy), continuity (including discontinuities, continuity laws, the Intermediate and Extreme Value Theorems, bisection and physical matching conditions), the formal definition of a limit (epsilon-delta proofs, one-sided and infinite variants, and physical measurement tolerances), and applications of limits (instantaneous rates, local approximations, relativistic momentum, mass distributions and model validation). Use the search bar, Contents panel and cross-references to consult individual topics. Worked examples and practice problems accompany the relevant sections; chapters do not repeat material in end-of-chapter reviews, summaries or glossaries. Interactive demonstrations use responsive layouts and labeled controls. Open Mathematical Foundations in the book sidebar and use its Contents panel to browse topics; use the chapter Contents panel to navigate numbered sections.
+
+Chapter 2, *Differentiation*, opens with an introduction to instantaneous rates. Its instructional sections will be published progressively.
 
 ## Read locally
 

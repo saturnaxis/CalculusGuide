@@ -15,3 +15,18 @@ h1{font-size:1.15rem;margin:0 0 4px}p{margin:4px 0 12px}svg{display:block;width:
 .graph-first{display:grid;gap:12px}.graph-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.graph-panel{min-width:0}.graph-panel h2{font-size:1rem;margin:0 0 4px}.graph-panel svg{width:100%;max-height:none}.plot-legend{font-size:.85rem;line-height:1.35}.graph-controls{min-width:0}.graph-controls .control{flex-wrap:nowrap;margin:4px 0 8px}.graph-controls input{min-width:0;width:100%}.graph-controls output{min-width:3ch;font-variant-numeric:tabular-nums}.graph-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.graph-stats span{min-width:0;overflow-wrap:anywhere}.graph-stats strong{display:block}.graph-stats .extension{grid-column:1/-1}.graph-panel svg text{font-family:system-ui,sans-serif}
 @media(max-width:620px){.graph-pair{grid-template-columns:minmax(0,1fr)}.graph-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:340px){.graph-stats{grid-template-columns:minmax(0,1fr)}}
+
+/* Wide analytical plots: reserve the full row for the graph, not readouts. */
+.compact-layout.plot-priority,.compact-layout.circle-layout{grid-template-columns:minmax(0,1fr);align-items:start}
+.plot-priority .compact-visual svg{max-height:none;max-width:680px;margin-inline:auto}
+.plot-priority .compact-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:6px 12px;align-items:center}
+.plot-priority .compact-panel > :is(.stats,p,.transform-controls){grid-column:1/-1}
+.plot-priority .compact-panel > button{justify-self:start}
+.plot-priority .compact-panel > input + output{grid-column:2;text-align:right}
+.plot-priority .compact-panel > select{width:100%;font:inherit;color:var(--fg);background:var(--panel);border:1px solid var(--grid);border-radius:5px;padding:5px}
+.plot-priority .compact-panel .transform-controls{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+.circle-layout .trig-plots{grid-template-columns:minmax(0,4fr) minmax(0,6fr)}
+.circle-layout #circle{max-width:370px}
+.circle-layout .compact-panel .trig-controls{grid-template-columns:minmax(0,1fr) minmax(0,3fr)}
+@media(max-width:620px){.circle-layout .trig-plots{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:430px){.plot-priority .compact-panel,.plot-priority .compact-panel .transform-controls,.circle-layout .compact-panel .trig-controls{grid-template-columns:minmax(0,1fr)}.plot-priority .compact-panel > input + output{grid-column:1}.plot-priority .compact-panel > select{min-height:44px}}

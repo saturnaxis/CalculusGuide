@@ -1,8 +1,8 @@
 # Development roadmap
 
-## Current development: 0.1.10 — Chapter 1 source acceptance
+## Current development: 0.2.00 — Differentiation milestone preparation
 
-v0.1.10 packaged at source level. Sections 1.1–1.7 are complete in source; the chapter review was removed in 0.1.10.08. Hosted strict build and rendered acceptance remain outstanding before the author-approved 0.2.00 transition; issue corrective minor releases if needed.
+Chapter 1 is complete at source level. Hosted strict build and rendered acceptance remain outstanding; confirm before publishing the prepared milestone. Chapter 2 introduction is authored; the prototype remains unpublished.
 
 ## Foundations minor releases
 
@@ -42,6 +42,22 @@ Minor release scope is flexible; do not skip verification. X.Y.ZZ uses Y = chapt
 | 0.2.00 | Verified Chapter 1 completion and transition to Chapter 2 |
 
 Only authored instructional sections enter the numbered TOC. Do not append chapter reviews, summaries, glossaries or cumulative chapter exercises; use section-level practice and searchable reference navigation.
+
+## Chapter 2 — Differentiation (proposed sequence)
+
+| Release | Scope |
+|---|---|
+| 0.2.00 | Chapter opening and infrastructure |
+| 0.2.01 | The derivative |
+| 0.2.02 | Basic differentiation rules |
+| 0.2.03 | Trigonometric, exponential and logarithmic derivatives |
+| 0.2.04 | Chain rule |
+| 0.2.05 | Implicit and inverse differentiation |
+| 0.2.06 | Higher-order derivatives |
+| 0.2.07 | Applications of differentiation in physics |
+| 0.2.08 | Chapter-wide acceptance |
+
+Reconcile the scope of 2.3 and 2.5 with the existing Chapter 5 plan and textbook crosswalk before authoring; avoid duplicating full treatments. This sequence is provisional.
 
 ## Main chapters, in development/publication order
 

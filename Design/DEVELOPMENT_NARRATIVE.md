@@ -39,3 +39,29 @@ The supplied 0.0.11 baseline and saved Chapter 1 introduction were recovered aft
 ### Continuation
 
 Use the seven-section Chapter 1 roadmap in DEVELOPMENT_MAP.md. Begin 0.1.01 with Introduction to Limits (finite rates, table/graph approach, one-sided limits). Add only authored pages to the numbered TOC; link back to appropriate Foundations reference material. Continue through the remaining six sections, review practice and integrated chapter audit before advancing to 0.2.00. CHAPTER01_HANDOFF.md provides the next-chat starting instructions.
+
+## 0.2.00 — Chapter 1: Limits and Continuity complete → Chapter 2: Differentiation
+
+Completed chapter: 1
+Entering chapter: 2
+Date: 2026-12-21
+
+### Summary
+
+Chapter 1 has seven completed instructional sections in source. This prepared transition introduces differentiation without publishing unfinished sections. Completion in this entry refers to source content; hosted acceptance remains pending.
+
+### Development decisions
+
+Digital-first reference organization supersedes chapter reviews. Backtick admonitions, contextual mathematical terminology and visualization-first layouts are retained.
+
+### Worked problems and media
+
+Section-level worked and independent practice, 19 Chapter 1 figures and ten Chapter 1 interactive frames remain intact. The derivative prototype and secant-tangent demonstration are retained for the next section.
+
+### Verification
+
+See RELEASE-0.2.00.md for actual source checks and remaining hosted acceptance requirements. No deployment or official release has been performed.
+
+### Continuation
+
+Begin 0.2.01 using CHAPTER02_HANDOFF.md and reconcile the proposed roadmap with the existing crosswalk.

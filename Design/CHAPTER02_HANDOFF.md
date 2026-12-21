@@ -1,0 +1,7 @@
+# Chapter 2 handoff — v0.2.00
+
+Continue A Physicist’s Guide to Calculus from the attached 0.2.00 source ZIP. Verify VERSION, read Design/CONTINUITY.md, DESIGN_PRINCIPLES.md, STYLE_GUIDE.md, DEVELOPMENT_MAP.md, TEXTBOOK_CROSSWALK.md, PHYSICS_DEPENDENCIES.md and RELEASE-0.2.00.md. Confirm hosted acceptance of Chapter 1 before treating the milestone as certified. Do not deploy without authorization.
+
+Use Instant only, four or more focused passes per minor release, ask permission before any agentic handoff. Begin 0.2.01 with Section 2.1 The Derivative; adapt Chapter02/derivatives.md and secant-tangent interactive, not a separate TOC page. Use one chapter index with included H2 fragments and native numbering. Review proposed Chapter 2 scope against existing Chapter 5 and calculus syllabi before committing to overlapping topics.
+
+Preserve Foundations and Chapter 1. Use standard mathematical terminology with contextual explanations, backtick admonitions and longer outer fences for nesting, visualization-first responsive layouts, accessible slider values, section-level worked and independent practice (roughly 35/65), original reproducible figures, optional videos and JS interactives; no PhET. No chapter-end review, summary, glossary or cumulative exercise set. Keep README reader-facing and development records in Design. Run all source tests, strict build and rendered checks where available; disclose blockers. Minor releases use cumulative changed-files ZIPs; subrelease patches incremental; full source only at milestones.

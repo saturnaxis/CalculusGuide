@@ -2,6 +2,12 @@
 
 Newest release first. Every minor and milestone version receives a concise titled entry; chapter-transition milestones also receive a development narrative entry. Version format: X.Y.ZZ (two-digit minor).
 
+## 0.2.00 — Chapter 2 transition (2026-12-21)
+
+- Prepare Chapter 2 introduction and numbered navigation; retain unpublished derivative prototype.
+- Preserve Chapter 1 and Foundations; source acceptance only, hosted rendered acceptance pending.
+- Provide milestone archives and Chapter 2 handoff.
+
 ## 0.1.10 — Chapter 1 source acceptance and polish (2026-12-21)
 
 - Refined velocity terminology and measurement assumptions; improved figure descriptions, links and accessible slider values.

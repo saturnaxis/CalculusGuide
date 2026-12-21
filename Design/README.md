@@ -19,6 +19,8 @@ This directory is the internal editorial and development reference for the Calcu
 | [RELEASE_PROTOCOL.md](RELEASE_PROTOCOL.md) | Version rules, chapter acceptance, automatic releases |
 | [CONTINUITY.md](CONTINUITY.md) | Handoff instructions and current state |
 | [CHAPTER01_HANDOFF.md](CHAPTER01_HANDOFF.md) | Chapter 1 continuation from the 0.1.00 milestone |
+| [CHAPTER02_HANDOFF.md](CHAPTER02_HANDOFF.md) | Chapter 2 continuation |
+| [RELEASE-0.2.00.md](RELEASE-0.2.00.md) | Prepared milestone verification and acceptance gate |
 | [VERIFICATION.md](VERIFICATION.md) | Historical technical checks and limitations |
 | [ACTIVE_RELEASE.md](ACTIVE_RELEASE.md) | Current subrelease status |
 | [CHAPTER01-ACCEPTANCE-AUDIT.md](CHAPTER01-ACCEPTANCE-AUDIT.md) | Chapter 1 acceptance findings |
